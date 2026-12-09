@@ -1,0 +1,10 @@
+{
+  "nos": 1513,
+  "arestas": 3986,
+  "densidade": 0.0034847896711743373,
+  "componentes": 1,
+  "maior_componente": 1513,
+  "grau_medio": 5.269001982815598,
+  "grau_max": 164,
+  "clustering_medio": 0.4804156446748066
+}

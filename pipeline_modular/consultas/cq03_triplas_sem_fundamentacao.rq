@@ -1,0 +1,20 @@
+# CQ03 Há triplas de julgamento SEM fundamentação (sem definição associada)?
+# Resultado esperado: vazio. Sob mundo aberto, vazio aqui não prova que toda tripla do
+# mundo esteja fundamentada; prova que toda tripla DESTE grafo está.
+PREFIX bias: <https://w3id.org/bias-discourse/0.3/>
+PREFIX bd:   <https://w3id.org/bias-discourse/0.3/dados/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?s ?p ?o
+WHERE {
+  VALUES ?p { bias:hasForma bias:hasTipoPenal bias:hasVinculo bias:hasFenomenoDescrito
+              bias:hasSexoAtribuido bias:identifiesMechanism bias:temMarcador }
+  ?s ?p ?o .
+  FILTER NOT EXISTS {
+    ?f bias:fundamentaSujeito ?s ; bias:fundamentaPredicado ?p ; bias:fundamentaObjeto ?o ;
+       bias:segundoDefinicao ?d .
+  }
+}

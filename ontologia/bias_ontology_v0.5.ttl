@@ -1,0 +1,769 @@
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix bias:    <https://w3id.org/bias-discourse/0.3/> .
+
+# ==============================================================================
+# Ontologia de Viés Humano e Discursivo — v0.4.0 (rascunho de trabalho)
+#
+# Changelog em relação à v0.2.0:
+#  [1] TipoPenal separado de FormaDeViolencia e de BiasPhenomenon. Maus-tratos,
+#      lesão corporal e qualificadora de feminicídio são tipos penais, não formas
+#      de violência nem fenômenos de viés.
+#  [2] FormaDeViolencia (Lei 11.340/2006, art. 7º) separada de TipoPenal.
+#  [3] Participante (pessoa no evento) com sexo atribuído pelo texto, base de
+#      inferência e idade aproximada. Sexo atribuído não é identidade de gênero.
+#  [4] DescribedEvent (o que aconteceu) com perpetrador, vítima, vínculo, forma e
+#      tipo penal. Afirmação passa a descrever evento (CQ de "o quê").
+#  [5] RelacaoDeVinculo com os vínculos do art. 5º da Lei 11.340/2006.
+#  [6] AplicabilidadeLegal como nó próprio, com status (aplicavel, a_verificar,
+#      nao_aplicavel) e fundamento. Aplicabilidade não é inferida automaticamente.
+#  [7] StatusInterpretacao (candidato, confirmado, contestado). A cadeia de
+#      propriedades que deduzia hasMechanism de qualquer interpretação foi removida:
+#      hasMechanism passa a ser derivado por consulta sobre interpretações
+#      confirmadas, e não assertado diretamente.
+#  [8] Matricidio e Feminicidio ficam como fenômenos descritivos (ViolenciaDescrita).
+#      A qualificadora penal de feminicídio é TipoPenal separado.
+#  [9] Indivíduos nomeados para formas, tipos penais, vínculos, sexo, base de
+#      inferência, status e marcos jurídicos.
+# [10] Disjunções ampliadas para as novas entidades centrais.
+# [11] Artigos penais e de lei citados nas notas: a verificar antes de publicação.
+# ---- v0.4.0 ----
+# [12] Violência doméstica descritiva (relacional, ampla) separada do conceito legal
+#      da Lei 11.340/2006 (ação baseada no gênero contra a mulher). O primeiro é
+#      fenômeno; o segundo é juízo de AplicabilidadeLegal.
+# [13] MausTratosIntrafamiliar como subtipo de ViolenciaDomesticaFamiliar (fenômeno,
+#      proteção de criança, adolescente e pessoa idosa).
+# [14] FormaMaustratos e subformas (AbusoEmocional, Negligencia) como segundo esquema
+#      de formas, separado do art. 7º da Lei 11.340/2006.
+# [15] Lugar não é condição necessária: o vínculo define o contexto. Um ataque em via
+#      pública entre mãe e filha é violência doméstica e familiar no sentido descritivo.
+# [16] Versão do IRI continua /0.3/ até a publicação; registrar no w3id antes de publicar.
+# ---- v0.5.0 ----
+# [17] Feminicídio: a Lei 14.994/2024 tornou o feminicídio crime autônomo (CP, art. 121-A)
+#      e revogou o art. 121, §2º, VI. Novo tipo bias:FeminicidioTipoPenal; a antiga
+#      QualificadoraFeminicidio fica como owl:deprecated (só para textos que relatam a
+#      tipificação anterior). Novo tipo bias:Homicidio (CP, art. 121).
+# [18] Removida a declaração duplicada de bias:fen_MausTratosIntrafamiliar.
+# [19] bias:hasFenomenoDescrito (DescribedEvent -> ViolenciaDescrita). hasPhenomenonType tem
+#      domínio BiasInterpretation; usá-lo em eventos faria o reasoner inferir que o evento é
+#      uma interpretação, o que colide com a disjunção da seção 12.
+# [20] MÓDULO DE DEFINIÇÕES (seção 13): toda tripla de julgamento (forma, tipo penal, vínculo,
+#      fenômeno, mecanismo, marcador) ganha um nó bias:Fundamentacao que diz SEGUNDO QUAL
+#      DEFINIÇÃO (bias:Definicao) e COM QUAL EVIDÊNCIA a tripla foi afirmada. A definição aponta
+#      para a fonte (bias:Referencia: lei, artigo, guia de anotação) via prov:wasDerivedFrom.
+# [21] Documento, papel da afirmação no documento e marcadores linguísticos automáticos.
+# ==============================================================================
+
+# ==============================================================================
+# 1. METADADOS
+# ==============================================================================
+bias: a owl:Ontology ;
+    rdfs:label "Ontologia de Viés Humano e Discursivo"@pt-BR ,
+               "Ontology of Human and Discursive Bias"@en ;
+    rdfs:comment "Ontologia modular para representar manifestações textuais de viés humano e discursivo, com violência doméstica e familiar como estudo de caso."@pt-BR ;
+    owl:versionInfo "0.5.0" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:creator "Ghivvago Damas Saraiva" .
+
+# ==============================================================================
+# 2. EVIDÊNCIA TEXTUAL, FONTE E CONTEXTO
+# ==============================================================================
+bias:TextualAssertion a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Afirmação textual"@pt-BR, "Textual assertion"@en ;
+    rdfs:comment "Trecho contextualizado (título, lead, legenda ou transcrição) analisado. Não é interpretação."@pt-BR .
+
+bias:Document a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Documento"@pt-BR, "Document"@en .
+
+bias:DiscourseContext a owl:Class ;
+    rdfs:label "Contexto discursivo"@pt-BR, "Discourse context"@en ;
+    rdfs:comment "Condições de produção e recepção do texto (ex.: notícia policial, post de perfil de notícias)."@pt-BR .
+
+bias:Source a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Fonte"@pt-BR, "Source"@en .
+
+bias:NewsPortal a owl:Class ;
+    rdfs:subClassOf bias:Source ;
+    rdfs:label "Portal de notícias"@pt-BR, "News portal"@en .
+
+bias:InstagramPost a owl:Class ;
+    rdfs:subClassOf bias:Source ;
+    rdfs:label "Publicação do Instagram"@pt-BR, "Instagram post"@en .
+
+bias:YouTubeVideo a owl:Class ;
+    rdfs:subClassOf bias:Source ;
+    rdfs:label "Vídeo do YouTube"@pt-BR, "YouTube video"@en .
+
+bias:SocialGroup a owl:Class ;
+    rdfs:label "Grupo social"@pt-BR, "Social group"@en ;
+    rdfs:comment "Entidade coletiva mencionada ou representada no texto."@pt-BR .
+
+# ==============================================================================
+# 3. EVENTO DESCRITO E PARTICIPANTES (O QUE ACONTECEU, E QUEM)
+# ==============================================================================
+bias:DescribedEvent a owl:Class ;
+    rdfs:label "Evento descrito"@pt-BR, "Described event"@en ;
+    rdfs:comment "Ato ou situação relatada no texto, com perpetrador, vítima, vínculo, forma e tipo penal. Separado da interpretação: o evento é o que o texto relata; a interpretação é o que se conclui sobre ele."@pt-BR .
+
+bias:Participante a owl:Class ;
+    rdfs:label "Participante"@pt-BR, "Participant"@en ;
+    rdfs:comment "Pessoa mencionada no evento. Não é prov:Agent (que é o anotador ou modelo)."@pt-BR .
+
+bias:SexoAtribuido a owl:Class ;
+    rdfs:label "Sexo atribuído pelo texto"@pt-BR, "Sex attributed by the text"@en ;
+    rdfs:comment "Sexo que o texto atribui ao participante, inferido de termos, concordância ou menção explícita. NÃO é identidade de gênero, que não é inferida de texto."@pt-BR .
+
+bias:BaseDeInferenciaSexo a owl:Class ;
+    rdfs:label "Base de inferência do sexo"@pt-BR, "Basis for sex inference"@en ;
+    rdfs:comment "Sinal textual que sustenta a atribuição de sexo ou idade."@pt-BR .
+
+bias:RelacaoDeVinculo a owl:Class ;
+    rdfs:label "Relação de vínculo"@pt-BR, "Relationship bond"@en ;
+    rdfs:comment "Vínculo entre perpetrador e vítima, conforme art. 5º, I a III, da Lei 11.340/2006."@pt-BR .
+
+bias:hasPerpetrator a owl:ObjectProperty ;
+    rdfs:domain bias:DescribedEvent ;
+    rdfs:range bias:Participante ;
+    rdfs:label "tem perpetrador"@pt-BR, "has perpetrator"@en .
+
+bias:hasVictim a owl:ObjectProperty ;
+    rdfs:domain bias:DescribedEvent ;
+    rdfs:range bias:Participante ;
+    rdfs:label "tem vítima"@pt-BR, "has victim"@en .
+
+bias:hasVinculo a owl:ObjectProperty ;
+    rdfs:domain bias:DescribedEvent ;
+    rdfs:range bias:RelacaoDeVinculo ;
+    rdfs:label "tem vínculo"@pt-BR, "has bond"@en .
+
+bias:hasSexoAtribuido a owl:ObjectProperty ;
+    rdfs:domain bias:Participante ;
+    rdfs:range bias:SexoAtribuido ;
+    rdfs:label "tem sexo atribuído pelo texto"@pt-BR, "has sex attributed by text"@en .
+
+bias:hasBaseSexo a owl:ObjectProperty ;
+    rdfs:domain bias:Participante ;
+    rdfs:range bias:BaseDeInferenciaSexo ;
+    rdfs:label "tem base de inferência do sexo"@pt-BR, "has sex inference basis"@en ;
+    rdfs:comment "Pode haver mais de uma base. Registrar todas as que sustentam a atribuição."@pt-BR .
+
+bias:hasBaseIdade a owl:ObjectProperty ;
+    rdfs:domain bias:Participante ;
+    rdfs:range bias:BaseDeInferenciaSexo ;
+    rdfs:label "tem base de inferência da idade"@pt-BR, "has age inference basis"@en .
+
+bias:idadeAproximada a owl:DatatypeProperty ;
+    rdfs:domain bias:Participante ;
+    rdfs:range xsd:integer ;
+    rdfs:label "idade aproximada"@pt-BR, "approximate age"@en .
+
+# Relações do art. 5º da Lei 11.340/2006 (indivíduos nomeados, abaixo)
+
+# ==============================================================================
+# 4. FORMAS DE VIOLÊNCIA (Lei 11.340/2006, art. 7º) — NÃO são tipos penais
+# ==============================================================================
+bias:FormaDeViolencia a owl:Class ;
+    rdfs:label "Forma de violência"@pt-BR, "Form of violence"@en ;
+    rdfs:comment "Categoria da Lei 11.340/2006, art. 7º. Descreve a natureza da violência. Um evento pode ter mais de uma forma."@pt-BR .
+
+bias:ViolenciaFisica a owl:Class ; rdfs:subClassOf bias:FormaDeViolencia ;
+    rdfs:label "Violência física"@pt-BR, "Physical violence"@en ;
+    rdfs:comment "Qualquer conduta que ofenda a integridade ou a saúde corporal (art. 7º, I)."@pt-BR .
+bias:ViolenciaPsicologica a owl:Class ; rdfs:subClassOf bias:FormaDeViolencia ;
+    rdfs:label "Violência psicológica"@pt-BR, "Psychological violence"@en .
+bias:ViolenciaSexual a owl:Class ; rdfs:subClassOf bias:FormaDeViolencia ;
+    rdfs:label "Violência sexual"@pt-BR, "Sexual violence"@en .
+bias:ViolenciaPatrimonial a owl:Class ; rdfs:subClassOf bias:FormaDeViolencia ;
+    rdfs:label "Violência patrimonial"@pt-BR, "Patrimonial violence"@en .
+bias:ViolenciaMoral a owl:Class ; rdfs:subClassOf bias:FormaDeViolencia ;
+    rdfs:label "Violência moral"@pt-BR, "Moral violence"@en .
+
+bias:hasForma a owl:ObjectProperty ;
+    rdfs:domain bias:DescribedEvent ;
+    rdfs:range bias:FormaDeViolencia ;
+    rdfs:label "tem forma de violência"@pt-BR, "has form of violence"@en .
+
+# Formas da taxonomia de proteção (maus-tratos intrafamiliar). São outro esquema:
+# não estão no art. 7º da Lei 11.340/2006. Um evento pode ter formas dos dois esquemas.
+# Abuso físico reutiliza bias:ViolenciaFisica; abuso emocional tem correspondência
+# com bias:ViolenciaPsicologica, mas são conceitos de esquemas diferentes e não são
+# declarados equivalentes.
+bias:FormaMaustratos a owl:Class ; rdfs:subClassOf bias:FormaDeViolencia ;
+    rdfs:label "Maus-tratos (forma de proteção)"@pt-BR, "Maltreatment (protection form)"@en ;
+    rdfs:comment "Forma da taxonomia de proteção à criança, adolescente e pessoa idosa. Não é forma do art. 7º da Lei 11.340/2006 nem tipo penal. Fontes de referência: Leeb et al. (2008), definições uniformes do CDC para maus-tratos infantis (a verificar); ECA, art. 5º e art. 18-A (Lei 13.010/2014) (a verificar); Estatuto da Pessoa Idosa, art. 99 (a verificar)."@pt-BR .
+bias:AbusoEmocional a owl:Class ; rdfs:subClassOf bias:FormaMaustratos ;
+    rdfs:label "Abuso emocional"@pt-BR, "Emotional abuse"@en .
+bias:Negligencia a owl:Class ; rdfs:subClassOf bias:FormaMaustratos ;
+    rdfs:label "Negligência"@pt-BR, "Neglect"@en ;
+    rdfs:comment "Omissão de cuidados necessários ao desenvolvimento ou à saúde (ECA, art. 5º, 'negligência' (a verificar))."@pt-BR .
+
+# ==============================================================================
+# 5. TIPOS PENAIS — classificação de crime, separada de forma e de fenômeno
+# ==============================================================================
+bias:TipoPenal a owl:Class ;
+    rdfs:label "Tipo penal"@pt-BR, "Criminal offence"@en ;
+    rdfs:comment "Classificação de crime relatada no texto. Registra a tipificação informada (ex.: policial), não a classificação judicial, que deve ser verificada separadamente."@pt-BR .
+
+bias:Maustratos a owl:Class ; rdfs:subClassOf bias:TipoPenal ;
+    rdfs:label "Maus-tratos"@pt-BR, "Mistreatment"@en ;
+    rdfs:comment "Código Penal, art. 136 (a verificar). Crime de perigo, distinto de lesão corporal."@pt-BR .
+bias:LesaoCorporal a owl:Class ; rdfs:subClassOf bias:TipoPenal ;
+    rdfs:label "Lesão corporal"@pt-BR, "Bodily injury"@en ;
+    rdfs:comment "Código Penal, art. 129 (a verificar), incluindo o §9º para contexto doméstico (a verificar)."@pt-BR .
+bias:QualificadoraFeminicidio a owl:Class ; rdfs:subClassOf bias:TipoPenal ;
+    owl:deprecated true ;
+    rdfs:label "Qualificadora de feminicídio (histórica)"@pt-BR, "Femicide qualifier (historical)"@en ;
+    rdfs:comment "Código Penal, art. 121, §2º, VI (Lei 13.104/2015), REVOGADO pela Lei 14.994/2024. Usar só quando o texto relata a tipificação anterior; para fatos e textos atuais usar bias:FeminicidioTipoPenal."@pt-BR .
+bias:FeminicidioTipoPenal a owl:Class ; rdfs:subClassOf bias:TipoPenal ;
+    rdfs:label "Feminicídio (tipo penal)"@pt-BR, "Femicide (criminal offence)"@en ;
+    rdfs:comment "Crime autônomo do Código Penal, art. 121-A, incluído pela Lei 14.994/2024. Distinto do fenômeno descritivo bias:Feminicidio."@pt-BR .
+bias:Homicidio a owl:Class ; rdfs:subClassOf bias:TipoPenal ;
+    rdfs:label "Homicídio"@pt-BR, "Homicide"@en ;
+    rdfs:comment "Código Penal, art. 121 (a verificar)."@pt-BR .
+bias:Infanticidio a owl:Class ; rdfs:subClassOf bias:TipoPenal ;
+    rdfs:label "Infanticídio"@pt-BR, "Infanticide"@en ;
+    rdfs:comment "Código Penal, art. 123 (a verificar)."@pt-BR .
+
+bias:hasTipoPenal a owl:ObjectProperty ;
+    rdfs:domain bias:DescribedEvent ;
+    rdfs:range bias:TipoPenal ;
+    rdfs:label "tem tipo penal relatado"@pt-BR, "has reported criminal offence"@en .
+
+# ==============================================================================
+# 6. FENÔMENOS DE VIÉS (O QUÊ DESCRITIVO E ATITUDINAL)
+# ==============================================================================
+bias:BiasMechanism a owl:Class ;
+    rdfs:label "Mecanismo de viés"@pt-BR, "Bias mechanism"@en ;
+    rdfs:comment "Estratégia discursiva pela qual o texto constrói a leitura de viés. Não é fenômeno."@pt-BR .
+
+bias:AgencyErasure a owl:Class ; rdfs:subClassOf bias:BiasMechanism ;
+    rdfs:label "Apagamento de agência"@pt-BR, "Agency erasure"@en ;
+    rdfs:comment "Atenuação da responsabilidade do agente por estrutura passiva ou escolha lexical assimétrica. Critério relacional: a assimetria é entre o mesmo item lexical ou o mesmo registro aplicado a casos análogos com perpetradores de sexos diferentes. A concordância gramatical de gênero (suspeita/suspeito) não conta como assimetria por si só."@pt-BR .
+bias:Framing a owl:Class ; rdfs:subClassOf bias:BiasMechanism ;
+    rdfs:label "Enquadramento distorcido"@pt-BR, "Distorted framing"@en ;
+    rdfs:comment "Eufemismo, patologização ou vitimização da agressora que suaviza a responsabilidade."@pt-BR .
+bias:Essentialization a owl:Class ; rdfs:subClassOf bias:BiasMechanism ;
+    rdfs:label "Essencialização"@pt-BR, "Essentialization"@en ;
+    rdfs:comment "Comportamento contingente apresentado como inerente a um grupo."@pt-BR .
+bias:StereotypicalAssociation a owl:Class ; rdfs:subClassOf bias:BiasMechanism ;
+    rdfs:label "Associação estereotipada"@pt-BR, "Stereotypical association"@en .
+bias:Overgeneralization a owl:Class ; rdfs:subClassOf bias:BiasMechanism ;
+    rdfs:label "Generalização excessiva"@pt-BR, "Overgeneralization"@en .
+
+bias:BiasPhenomenon a owl:Class ;
+    rdfs:label "Fenômeno de viés"@pt-BR, "Bias phenomenon"@en ;
+    rdfs:comment "Categoria do fenômeno descrito ou expresso. Não é tipo penal nem forma de violência."@pt-BR .
+
+bias:ViolenciaDescrita a owl:Class ; rdfs:subClassOf bias:BiasPhenomenon ;
+    rdfs:label "Violência descrita"@pt-BR, "Described violence"@en .
+
+bias:ViolenciaDomesticaFamiliar a owl:Class ; rdfs:subClassOf bias:ViolenciaDescrita ;
+    rdfs:label "Violência doméstica e familiar"@pt-BR, "Domestic and family violence"@en ;
+    rdfs:comment "Conceito descritivo, amplo e relacional: violência ocorrida entre pessoas ligadas por vínculo doméstico, familiar ou íntimo de afeto, independentemente do sexo ou da idade dos envolvidos e do lugar onde ocorre. Fontes: Lei 11.340/2006, art. 5º, I a III (como referência de vínculo); Convenção de Belém do Pará, art. 2º, a (violência no âmbito da família); literatura de saúde pública e de violência intrafamiliar. Não é o conceito legal da Lei 11.340, que exige ação baseada no gênero contra a mulher (ver AplicabilidadeLegal)."@pt-BR .
+
+bias:Feminicidio a owl:Class ; rdfs:subClassOf bias:ViolenciaDescrita ;
+    rdfs:label "Feminicídio (fenômeno descritivo)"@pt-BR, "Femicide (descriptive)"@en ;
+    rdfs:comment "Homicídio de mulher por razões da condição de sexo feminino. Se a autora é mulher, a aplicação é objeto de debate doutrinário; o guia registra o caso como fenômeno a anotar, sem decidir a tese."@pt-BR .
+
+bias:Matricidio a owl:Class ; rdfs:subClassOf bias:ViolenciaDescrita ;
+    rdfs:label "Matricídio"@pt-BR, "Matricide"@en ;
+    rdfs:comment "Homicídio da própria mãe. Categoria descritiva, não tipo penal autônomo."@pt-BR .
+
+bias:MausTratosIntrafamiliar a owl:Class ; rdfs:subClassOf bias:ViolenciaDomesticaFamiliar ;
+    rdfs:label "Maus-tratos intrafamiliar"@pt-BR, "Intrafamily maltreatment"@en ;
+    rdfs:comment "Abuso ou negligência por pessoa com vínculo de cuidado ou autoridade contra criança, adolescente ou pessoa idosa, no âmbito familiar. Conceito de proteção (psicologia do desenvolvimento, sociologia da família, ECA, Estatuto da Pessoa Idosa). Não é tipo penal: o tipo penal de maus-tratos (CP, art. 136) é outra categoria (ver bias:Maustratos)."@pt-BR .
+
+bias:AtitudeOuExpressao a owl:Class ; rdfs:subClassOf bias:BiasPhenomenon ;
+    rdfs:label "Atitude ou expressão"@pt-BR, "Attitude or expression"@en .
+
+bias:Preconceito a owl:Class ; rdfs:subClassOf bias:AtitudeOuExpressao ;
+    rdfs:label "Preconceito"@pt-BR, "Prejudice"@en .
+bias:Discriminacao a owl:Class ; rdfs:subClassOf bias:AtitudeOuExpressao ;
+    rdfs:label "Discriminação"@pt-BR, "Discrimination"@en ;
+    rdfs:comment "Tratamento diferenciado descrito ou prescrito com base em pertencimento a grupo."@pt-BR .
+bias:Toxicidade a owl:Class ; rdfs:subClassOf bias:AtitudeOuExpressao ;
+    rdfs:label "Toxicidade"@pt-BR, "Toxicity"@en ;
+    rdfs:comment "Propriedade da forma linguística (ofensa explícita). Não equivale a viés estrutural."@pt-BR .
+bias:DiscursoDeOdio a owl:Class ; rdfs:subClassOf bias:AtitudeOuExpressao ;
+    rdfs:label "Discurso de ódio"@pt-BR, "Hate speech"@en ;
+    rdfs:comment "Hostilidade contra grupo protegido. Categoria normativa."@pt-BR .
+
+# ==============================================================================
+# 7. INTERPRETAÇÃO, STATUS, EVIDÊNCIA E APLICABILIDADE LEGAL
+# ==============================================================================
+bias:BiasInterpretation a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Interpretação de viés"@pt-BR, "Bias interpretation"@en ;
+    rdfs:comment "Leitura fundamentada que liga afirmação, mecanismos, fenômenos, aplicabilidade legal e evidência. Tem status."@pt-BR .
+
+bias:StatusInterpretacao a owl:Class ;
+    rdfs:label "Status da interpretação"@pt-BR, "Interpretation status"@en .
+
+bias:Candidato a owl:NamedIndividual, bias:StatusInterpretacao ;
+    rdfs:label "candidato"@pt-BR ; rdfs:comment "Proposta de análise ainda não validada."@pt-BR .
+bias:Confirmado a owl:NamedIndividual, bias:StatusInterpretacao ;
+    rdfs:label "confirmado"@pt-BR ; rdfs:comment "Validada pelo protocolo de anotação (acordo ou revisão)."@pt-BR .
+bias:Contestado a owl:NamedIndividual, bias:StatusInterpretacao ;
+    rdfs:label "contestado"@pt-BR ; rdfs:comment "Há alternativa plausível não resolvida."@pt-BR .
+
+bias:hasStatus a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range bias:StatusInterpretacao ;
+    rdfs:label "tem status"@pt-BR, "has status"@en .
+
+bias:InterpretationAlternative a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Interpretação alternativa"@pt-BR, "Alternative interpretation"@en .
+
+bias:Evidence a owl:Class ;
+    rdfs:label "Evidência"@pt-BR, "Evidence"@en ;
+    rdfs:comment "Span de texto exato que sustenta ou contesta uma interpretação."@pt-BR .
+
+bias:Annotation a owl:Class ;
+    rdfs:subClassOf prov:Activity ;
+    rdfs:label "Anotação"@pt-BR, "Annotation"@en .
+
+bias:LegalFramework a owl:Class ;
+    rdfs:label "Marco jurídico"@pt-BR, "Legal framework"@en .
+
+bias:AplicabilidadeLegal a owl:Class ;
+    rdfs:label "Aplicabilidade legal"@pt-BR, "Legal applicability"@en ;
+    rdfs:comment "Juízo de aplicabilidade de um marco jurídico a uma interpretação, com fundamento. Não é inferido automaticamente a partir do sexo da vítima."@pt-BR .
+
+bias:hasLegalApplicability a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range bias:AplicabilidadeLegal ;
+    rdfs:label "tem aplicabilidade legal"@pt-BR, "has legal applicability"@en .
+
+bias:aplicaMarco a owl:ObjectProperty ;
+    rdfs:domain bias:AplicabilidadeLegal ;
+    rdfs:range bias:LegalFramework ;
+    rdfs:label "aplica o marco"@pt-BR, "applies framework"@en .
+
+bias:statusAplicabilidade a owl:DatatypeProperty ;
+    rdfs:domain bias:AplicabilidadeLegal ;
+    rdfs:range xsd:string ;
+    rdfs:label "status da aplicabilidade"@pt-BR ;
+    rdfs:comment "Valores controlados: 'aplicavel', 'a_verificar', 'nao_aplicavel'."@pt-BR .
+
+bias:fundamento a owl:DatatypeProperty ;
+    rdfs:domain bias:AplicabilidadeLegal ;
+    rdfs:range xsd:string ;
+    rdfs:label "fundamento"@pt-BR, "rationale"@en .
+
+# ==============================================================================
+# 8. PROPRIEDADES DE INTERPRETAÇÃO
+# ==============================================================================
+bias:hasInterpretation a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:BiasInterpretation ;
+    rdfs:label "tem interpretação"@pt-BR, "has interpretation"@en .
+
+bias:interpretsAssertion a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range bias:TextualAssertion ;
+    rdfs:label "interpreta afirmação"@pt-BR, "interprets assertion"@en .
+
+bias:hasInterpretation owl:inverseOf bias:interpretsAssertion .
+
+bias:describesEvent a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:DescribedEvent ;
+    rdfs:label "descreve evento"@pt-BR, "describes event"@en .
+
+bias:identifiesMechanism a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range bias:BiasMechanism ;
+    rdfs:label "identifica mecanismo"@pt-BR, "identifies mechanism"@en .
+
+bias:hasPhenomenonType a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range bias:BiasPhenomenon ;
+    rdfs:label "tem tipo de fenômeno"@pt-BR, "has phenomenon type"@en .
+
+# hasMechanism é derivado, não assertado. Sem cadeia de propriedades: a inferência
+# automática não distinguiria candidatos de confirmados. Derivar por consulta
+# SPARQL sobre interpretações com status bias:Confirmado.
+bias:hasMechanism a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:BiasMechanism ;
+    rdfs:label "tem mecanismo (derivado)"@pt-BR, "has mechanism (derived)"@en ;
+    rdfs:comment "Não assertar diretamente. Derivar por consulta sobre interpretações confirmadas."@pt-BR .
+
+bias:supportedBy a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range bias:Evidence ;
+    rdfs:label "é suportada por"@pt-BR, "supported by"@en .
+
+bias:challengesInterpretation a owl:ObjectProperty ;
+    rdfs:domain bias:InterpretationAlternative ;
+    rdfs:range bias:BiasInterpretation ;
+    rdfs:label "contesta interpretação"@pt-BR, "challenges interpretation"@en .
+
+bias:spanOf a owl:ObjectProperty ;
+    rdfs:domain bias:Evidence ;
+    rdfs:range bias:TextualAssertion ;
+    rdfs:label "é trecho de"@pt-BR, "span of"@en .
+
+bias:hasSource a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:Source ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:label "tem fonte"@pt-BR, "has source"@en .
+
+bias:occursInDocument a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:Document ;
+    rdfs:label "ocorre no documento"@pt-BR, "occurs in document"@en .
+
+bias:hasContext a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:DiscourseContext ;
+    rdfs:label "tem contexto"@pt-BR, "has context"@en .
+
+bias:targetsGroup a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:SocialGroup ;
+    rdfs:label "tem como alvo o grupo"@pt-BR, "targets group"@en .
+
+bias:annotatedBy a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf prov:wasAttributedTo ;
+    rdfs:label "anotado por"@pt-BR, "annotated by"@en .
+
+bias:producedBy a owl:ObjectProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range bias:Annotation ;
+    rdfs:subPropertyOf prov:wasGeneratedBy ;
+    rdfs:label "produzida pela anotação"@pt-BR, "produced by annotation"@en .
+
+# ==============================================================================
+# 9. PROPRIEDADES DE DADO
+# ==============================================================================
+bias:hasText a owl:DatatypeProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range xsd:string ;
+    rdfs:label "tem texto"@pt-BR, "has text"@en .
+
+bias:hasSpanText a owl:DatatypeProperty ;
+    rdfs:domain bias:Evidence ;
+    rdfs:range xsd:string ;
+    rdfs:label "texto do span"@pt-BR, "span text"@en .
+
+bias:hasConfidence a owl:DatatypeProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "confiança"@pt-BR, "confidence"@en ;
+    rdfs:comment "Intervalo [0, 1]."@pt-BR .
+
+bias:hasNote a owl:DatatypeProperty ;
+    rdfs:domain bias:BiasInterpretation ;
+    rdfs:range xsd:string ;
+    rdfs:label "observação"@pt-BR, "note"@en .
+
+# ==============================================================================
+# 10. INDIVÍDUOS NOMEADOS (VOCABULÁRIOS CONTROLADOS)
+# ==============================================================================
+
+# --- Mecanismos ---------------------------------------------------------------
+bias:mec_Overgeneralization a owl:NamedIndividual, bias:Overgeneralization ; rdfs:label "generalização excessiva"@pt-BR .
+bias:mec_StereotypicalAssociation a owl:NamedIndividual, bias:StereotypicalAssociation ; rdfs:label "associação estereotipada"@pt-BR .
+bias:mec_Essentialization a owl:NamedIndividual, bias:Essentialization ; rdfs:label "essencialização"@pt-BR .
+bias:mec_AgencyErasure a owl:NamedIndividual, bias:AgencyErasure ; rdfs:label "apagamento de agência"@pt-BR .
+bias:mec_Framing a owl:NamedIndividual, bias:Framing ; rdfs:label "enquadramento distorcido"@pt-BR .
+
+# --- Fenômenos ----------------------------------------------------------------
+bias:fen_ViolenciaDomesticaFamiliar a owl:NamedIndividual, bias:ViolenciaDomesticaFamiliar ; rdfs:label "violência doméstica e familiar"@pt-BR .
+bias:fen_Feminicidio a owl:NamedIndividual, bias:Feminicidio ; rdfs:label "feminicídio"@pt-BR .
+bias:fen_Matricidio a owl:NamedIndividual, bias:Matricidio ; rdfs:label "matricídio"@pt-BR .
+bias:fen_MausTratosIntrafamiliar a owl:NamedIndividual, bias:MausTratosIntrafamiliar ; rdfs:label "maus-tratos intrafamiliar"@pt-BR .
+bias:fen_Preconceito a owl:NamedIndividual, bias:Preconceito ; rdfs:label "preconceito"@pt-BR .
+bias:fen_Discriminacao a owl:NamedIndividual, bias:Discriminacao ; rdfs:label "discriminação"@pt-BR .
+bias:fen_Toxicidade a owl:NamedIndividual, bias:Toxicidade ; rdfs:label "toxicidade"@pt-BR .
+bias:fen_DiscursoDeOdio a owl:NamedIndividual, bias:DiscursoDeOdio ; rdfs:label "discurso de ódio"@pt-BR .
+
+# --- Formas de violência ------------------------------------------------------
+bias:forma_Fisica a owl:NamedIndividual, bias:ViolenciaFisica ; rdfs:label "física"@pt-BR .
+bias:forma_Psicologica a owl:NamedIndividual, bias:ViolenciaPsicologica ; rdfs:label "psicológica"@pt-BR .
+bias:forma_Sexual a owl:NamedIndividual, bias:ViolenciaSexual ; rdfs:label "sexual"@pt-BR .
+bias:forma_Patrimonial a owl:NamedIndividual, bias:ViolenciaPatrimonial ; rdfs:label "patrimonial"@pt-BR .
+bias:forma_Moral a owl:NamedIndividual, bias:ViolenciaMoral ; rdfs:label "moral"@pt-BR .
+bias:forma_MausTratos a owl:NamedIndividual, bias:FormaMaustratos ; rdfs:label "maus-tratos (forma de proteção)"@pt-BR .
+bias:forma_AbusoEmocional a owl:NamedIndividual, bias:AbusoEmocional ; rdfs:label "abuso emocional"@pt-BR .
+bias:forma_Negligencia a owl:NamedIndividual, bias:Negligencia ; rdfs:label "negligência"@pt-BR .
+
+# --- Tipos penais -------------------------------------------------------------
+bias:tp_Maustratos a owl:NamedIndividual, bias:Maustratos ; rdfs:label "maus-tratos"@pt-BR .
+bias:tp_LesaoCorporal a owl:NamedIndividual, bias:LesaoCorporal ; rdfs:label "lesão corporal"@pt-BR .
+bias:tp_QualificadoraFeminicidio a owl:NamedIndividual, bias:QualificadoraFeminicidio ; rdfs:label "qualificadora de feminicídio (histórica)"@pt-BR .
+bias:tp_Feminicidio a owl:NamedIndividual, bias:FeminicidioTipoPenal ; rdfs:label "feminicídio (CP, art. 121-A)"@pt-BR .
+bias:tp_Homicidio a owl:NamedIndividual, bias:Homicidio ; rdfs:label "homicídio"@pt-BR .
+bias:tp_Infanticidio a owl:NamedIndividual, bias:Infanticidio ; rdfs:label "infanticídio"@pt-BR .
+
+# --- Vínculos do art. 5º, Lei 11.340/2006 ------------------------------------
+bias:vinculo_UnidadeDomestica a owl:NamedIndividual, bias:RelacaoDeVinculo ;
+    rdfs:label "unidade doméstica (art. 5º, I)"@pt-BR .
+bias:vinculo_Familiar a owl:NamedIndividual, bias:RelacaoDeVinculo ;
+    rdfs:label "família, indivíduos aparentados ou que se consideram aparentados (art. 5º, II)"@pt-BR .
+bias:vinculo_AfetivaIntima a owl:NamedIndividual, bias:RelacaoDeVinculo ;
+    rdfs:label "relação íntima de afeto (art. 5º, III)"@pt-BR .
+bias:vinculo_Ausente a owl:NamedIndividual, bias:RelacaoDeVinculo ;
+    rdfs:label "sem vínculo doméstico, familiar ou afetivo"@pt-BR .
+
+# --- Sexo atribuído pelo texto ------------------------------------------------
+bias:sexo_Feminino a owl:NamedIndividual, bias:SexoAtribuido ; rdfs:label "feminino (atribuído pelo texto)"@pt-BR .
+bias:sexo_Masculino a owl:NamedIndividual, bias:SexoAtribuido ; rdfs:label "masculino (atribuído pelo texto)"@pt-BR .
+bias:sexo_Indeterminado a owl:NamedIndividual, bias:SexoAtribuido ; rdfs:label "indeterminado"@pt-BR .
+
+# --- Bases de inferência ------------------------------------------------------
+bias:base_ExplicitoNoTexto a owl:NamedIndividual, bias:BaseDeInferenciaSexo ;
+    rdfs:label "explícito (ex.: 'uma mulher', 'meninas')"@pt-BR .
+bias:base_TermoDeParentesco a owl:NamedIndividual, bias:BaseDeInferenciaSexo ;
+    rdfs:label "termo de parentesco (ex.: mãe, filha, pai, filho)"@pt-BR .
+bias:base_ConcordanciaGramatical a owl:NamedIndividual, bias:BaseDeInferenciaSexo ;
+    rdfs:label "concordância gramatical com referente individualizado"@pt-BR ;
+    rdfs:comment "Só conta com referente individualizado. O masculino genérico ('suspeito' para grupo misto) não é base."@pt-BR .
+bias:base_Nenhuma a owl:NamedIndividual, bias:BaseDeInferenciaSexo ;
+    rdfs:label "nenhuma base textual"@pt-BR .
+
+# --- Marcos jurídicos ---------------------------------------------------------
+bias:lei_MariaDaPenha a owl:NamedIndividual, bias:LegalFramework ;
+    rdfs:label "Lei Maria da Penha (Lei 11.340/2006)"@pt-BR ;
+    rdfs:comment "Art. 2º inclui idade entre os fatores que não afastam a proteção. Art. 5º exige ação baseada no gênero em contexto doméstico, familiar ou afetivo. Aplicação a meninas: verificar jurisprudência."@pt-BR .
+bias:lei_ECA a owl:NamedIndividual, bias:LegalFramework ;
+    rdfs:label "Estatuto da Criança e do Adolescente (Lei 8.069/1990)"@pt-BR .
+bias:lei_EstatutoDaPessoaIdosa a owl:NamedIndividual, bias:LegalFramework ;
+    rdfs:label "Estatuto da Pessoa Idosa (Lei 10.741/2003)"@pt-BR .
+bias:lei_Feminicidio a owl:NamedIndividual, bias:LegalFramework ;
+    rdfs:label "Lei do Feminicídio (Lei 13.104/2015)"@pt-BR ;
+    rdfs:comment "Criou a qualificadora do art. 121, §2º, VI, revogada pela Lei 14.994/2024."@pt-BR .
+bias:lei_14994 a owl:NamedIndividual, bias:LegalFramework ;
+    rdfs:label "Lei 14.994/2024 (feminicídio como crime autônomo, CP art. 121-A)"@pt-BR .
+
+# --- Status (ver seção 10) ----------------------------------------------------
+# bias:Candidato, bias:Confirmado, bias:Contestado: declarados na seção 7.
+
+# ==============================================================================
+# 11. CLASSE DEFINIDA (INFERÊNCIA)
+# ==============================================================================
+bias:GeneralizationBasedBiasInterpretation a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bias:BiasInterpretation
+            [
+                a owl:Restriction ;
+                owl:onProperty bias:identifiesMechanism ;
+                owl:someValuesFrom bias:Overgeneralization
+            ]
+        )
+    ] ;
+    rdfs:label "Interpretação baseada em generalização"@pt-BR, "Generalization-based bias interpretation"@en ;
+    rdfs:comment "Classe inferida: interpretação que identifica Overgeneralization. Vale para qualquer status; filtrar por bias:Confirmado nas consultas."@pt-BR .
+
+# ==============================================================================
+# 12. DISJUNÇÕES
+# ==============================================================================
+bias:BiasMechanism owl:disjointWith bias:BiasPhenomenon .
+bias:TipoPenal owl:disjointWith bias:BiasPhenomenon .
+bias:FormaDeViolencia owl:disjointWith bias:BiasPhenomenon .
+bias:TipoPenal owl:disjointWith bias:FormaDeViolencia .
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bias:TextualAssertion
+        bias:DescribedEvent
+        bias:Participante
+        bias:BiasInterpretation
+        bias:Evidence
+        bias:InterpretationAlternative
+        bias:Source
+        bias:Document
+        bias:SocialGroup
+        bias:DiscourseContext
+        bias:AplicabilidadeLegal
+        bias:LegalFramework
+        bias:RelacaoDeVinculo
+        bias:SexoAtribuido
+        bias:BaseDeInferenciaSexo
+        bias:StatusInterpretacao
+        bias:Definicao
+        bias:Referencia
+        bias:Fundamentacao
+        bias:MarcadorLinguistico
+        bias:TipoDeDefinicao
+    ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( bias:NewsPortal bias:InstagramPost bias:YouTubeVideo ) .
+
+# Não declarados disjuntos, por desenho:
+#  - mecanismos entre si (uma afirmação pode ter vários);
+#  - famílias de fenômeno entre si (um texto pode descrever violência e expressar atitude);
+#  - tipos penais entre si (um evento pode ter mais de um);
+#  - formas de violência entre si (física e moral podem coexistir).
+
+# ==============================================================================
+# NOTAS DE MODELAGEM (não são axiomas)
+#  - Sexo e idade são atribuídos pelo texto, com base registrada. Não são
+#    verificados e não são identidade de gênero.
+#  - Aplicabilidade da Lei 11.340/2006 é juízo registrado com fundamento e status,
+#    nunca derivado automaticamente do sexo da vítima.
+#  - Para contar mecanismos confirmados, consultar interpretações com
+#    bias:hasStatus bias:Confirmado e seus identifiesMechanism.
+# ==============================================================================
+
+# ==============================================================================
+# 13. MÓDULO DE DEFINIÇÕES ("definitions" em cada tripla)  — v0.5
+#
+# Ideia: uma tripla de julgamento, por exemplo
+#     bd:evento_07  bias:hasForma  bias:forma_Fisica .
+# só é verdadeira SEGUNDO alguma definição de "violência física" (a da Lei 11.340,
+# art. 7º, I, que exige vítima mulher, ou a definição descritiva do projeto, que não
+# exige). O nó bias:Fundamentacao torna isso explícito:
+#
+#     bd:fund_0001 a bias:Fundamentacao ;
+#         bias:fundamentaSujeito   bd:evento_07 ;
+#         bias:fundamentaPredicado bias:hasForma ;
+#         bias:fundamentaObjeto    bias:forma_Fisica ;
+#         bias:segundoDefinicao    bias:def_desc_fisica ;
+#         bias:trechoEvidencia     "matou a própria mãe a facadas" ;
+#         prov:wasAttributedTo     bd:anotador_A .
+#     bias:def_desc_fisica a bias:Definicao ;
+#         bias:defineConceito bias:forma_Fisica ;
+#         bias:textoDefinicao "..." ;
+#         prov:wasDerivedFrom bias:ref_guia ;  bias:localizador "seção 3.2" .
+#
+# É o padrão n-ário (equivalente à reificação RDF / triple terms do RDF 1.2), escolhido
+# porque continua OWL 2 DL e consultável em SPARQL 1.1 sem extensões.
+# A tripla direta é mantida ao lado do nó, para consultas e redes simples.
+# ==============================================================================
+bias:Definicao a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Definição"@pt-BR, "Definition"@en ;
+    rdfs:comment "Enunciado que fixa o significado de um conceito do vocabulário controlado (forma, tipo penal, vínculo, fenômeno, mecanismo, marcador), com fonte e localizador. Um mesmo conceito pode ter várias definições concorrentes (legal, acadêmica, operacional)."@pt-BR .
+
+bias:Referencia a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Referência"@pt-BR, "Reference"@en ;
+    rdfs:comment "Fonte de onde a definição foi tirada: lei, artigo científico, livro, guia de anotação."@pt-BR .
+
+bias:TipoDeDefinicao a owl:Class ;
+    rdfs:label "Tipo de definição"@pt-BR, "Definition type"@en .
+bias:DefinicaoLegal a owl:NamedIndividual, bias:TipoDeDefinicao ; rdfs:label "legal"@pt-BR .
+bias:DefinicaoAcademica a owl:NamedIndividual, bias:TipoDeDefinicao ; rdfs:label "acadêmica"@pt-BR .
+bias:DefinicaoOperacional a owl:NamedIndividual, bias:TipoDeDefinicao ; rdfs:label "operacional (guia de anotação)"@pt-BR .
+
+bias:Fundamentacao a owl:Class ;
+    rdfs:label "Fundamentação de tripla"@pt-BR, "Triple grounding"@en ;
+    rdfs:comment "Nó n-ário que registra, para uma tripla de julgamento (sujeito, predicado, objeto), a definição que a licencia, o trecho que serve de evidência e quem a afirmou."@pt-BR .
+
+bias:MarcadorLinguistico a owl:Class ;
+    rdfs:label "Marcador linguístico"@pt-BR, "Linguistic marker"@en ;
+    rdfs:comment "Padrão textual detectado automaticamente e de forma determinística (ex.: voz passiva sem agente, 'durante uma discussão'). É indício, não interpretação: não implica mecanismo de viés."@pt-BR .
+
+bias:defineConceito a owl:ObjectProperty ;
+    rdfs:domain bias:Definicao ;
+    rdfs:label "define o conceito"@pt-BR, "defines concept"@en ;
+    rdfs:comment "Liga a definição ao indivíduo nomeado do vocabulário controlado (ex.: bias:forma_Fisica, bias:mec_AgencyErasure)."@pt-BR .
+
+bias:tipoDefinicao a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain bias:Definicao ;
+    rdfs:range bias:TipoDeDefinicao ;
+    rdfs:label "tipo de definição"@pt-BR .
+
+bias:textoDefinicao a owl:DatatypeProperty ;
+    rdfs:subPropertyOf skos:definition ;
+    rdfs:domain bias:Definicao ;
+    rdfs:range xsd:string ;
+    rdfs:label "texto da definição"@pt-BR .
+
+bias:localizador a owl:DatatypeProperty ;
+    rdfs:domain bias:Definicao ;
+    rdfs:range xsd:string ;
+    rdfs:label "localizador na fonte"@pt-BR ;
+    rdfs:comment "Artigo, inciso, página ou seção (ex.: 'art. 7º, I')."@pt-BR .
+
+bias:criterioInclusao a owl:DatatypeProperty ;
+    rdfs:domain bias:Definicao ; rdfs:range xsd:string ;
+    rdfs:label "critério de inclusão"@pt-BR .
+
+bias:criterioExclusao a owl:DatatypeProperty ;
+    rdfs:domain bias:Definicao ; rdfs:range xsd:string ;
+    rdfs:label "critério de exclusão"@pt-BR .
+
+bias:statusVerificacao a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "status de verificação da fonte"@pt-BR ;
+    rdfs:comment "Valores controlados: 'verificado' (texto conferido na fonte oficial) ou 'a_verificar'."@pt-BR .
+
+bias:urlFonte a owl:DatatypeProperty ;
+    rdfs:domain bias:Referencia ; rdfs:range xsd:anyURI ;
+    rdfs:label "URL da fonte"@pt-BR .
+
+bias:fundamentaSujeito a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain bias:Fundamentacao ;
+    rdfs:label "fundamenta o sujeito"@pt-BR .
+
+bias:fundamentaPredicado a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain bias:Fundamentacao ;
+    rdfs:label "fundamenta o predicado"@pt-BR ;
+    rdfs:comment "O objeto é o IRI de uma propriedade usado como indivíduo (punning do OWL 2)."@pt-BR .
+
+bias:fundamentaObjeto a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain bias:Fundamentacao ;
+    rdfs:label "fundamenta o objeto"@pt-BR .
+
+bias:segundoDefinicao a owl:ObjectProperty ;
+    rdfs:domain bias:Fundamentacao ;
+    rdfs:range bias:Definicao ;
+    rdfs:label "segundo a definição"@pt-BR, "according to definition"@en .
+
+bias:trechoEvidencia a owl:DatatypeProperty ;
+    rdfs:domain bias:Fundamentacao ;
+    rdfs:range xsd:string ;
+    rdfs:label "trecho de evidência"@pt-BR .
+
+# ==============================================================================
+# 14. DOCUMENTO, EVENTO E MARCADORES — v0.5
+# ==============================================================================
+bias:relataEvento a owl:ObjectProperty ;
+    rdfs:domain bias:Document ;
+    rdfs:range bias:DescribedEvent ;
+    rdfs:label "relata o evento"@pt-BR, "reports event"@en .
+
+bias:hasFenomenoDescrito a owl:ObjectProperty ;
+    rdfs:domain bias:DescribedEvent ;
+    rdfs:range bias:ViolenciaDescrita ;
+    rdfs:label "tem fenômeno descrito"@pt-BR, "has described phenomenon"@en .
+
+bias:temMarcador a owl:ObjectProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range bias:MarcadorLinguistico ;
+    rdfs:label "tem marcador"@pt-BR, "has marker"@en .
+
+bias:papelNoDocumento a owl:DatatypeProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range xsd:string ;
+    rdfs:label "papel no documento"@pt-BR ;
+    rdfs:comment "titulo, subtitulo, lead, corpo, legenda ou transcricao."@pt-BR .
+
+bias:ordemNoDocumento a owl:DatatypeProperty ;
+    rdfs:domain bias:TextualAssertion ;
+    rdfs:range xsd:integer ;
+    rdfs:label "ordem no documento"@pt-BR .
+
+bias:eventoTemAplicabilidade a owl:ObjectProperty ;
+    rdfs:domain bias:DescribedEvent ;
+    rdfs:range bias:AplicabilidadeLegal ;
+    rdfs:label "evento tem aplicabilidade legal"@pt-BR ;
+    rdfs:comment "Juízo de aplicabilidade de um marco jurídico ao evento. hasLegalApplicability continua reservado a interpretações."@pt-BR .

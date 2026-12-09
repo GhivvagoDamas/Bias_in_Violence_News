@@ -1,0 +1,4670 @@
+# Saídas do LLM como interpretações 'Candidato'.
+@prefix bias: <https://w3id.org/bias-discourse/0.3/> .
+@prefix bd: <https://w3id.org/bias-discourse/0.3/dados/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+bd:agente_llm_mock
+    a prov:SoftwareAgent ;
+    rdfs:label "mock:" .
+
+bd:llm_B0_sint-001-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-001-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-002-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-002-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-002-a03_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a03 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-002-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-003-a01_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a01 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-003-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-003-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-003-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-003-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-004-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-006-a01_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a01 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-006-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-006-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-008-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-008-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-008-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-008-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-010-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-010-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-011-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-011-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-011-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-012-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-013-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-013-a03_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a03 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-013-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-015-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-015-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-015-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-016-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-016-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-016-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-018-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-018-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-019-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-019-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-020-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-020-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-020-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-020-a05_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a05 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-022-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-022-a03_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a03 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-024-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-024-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-025-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-027-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-027-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-028-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-028-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-028-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-029-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-029-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-032-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-032-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-032-a06_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a06 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-034-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-034-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-034-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-034-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-035-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-035-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-036-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-036-a04_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a04 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-037-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-037-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-037-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-039-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-039-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-040-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-040-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-041-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-041-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-042-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-043-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-043-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-044-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-044-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-046-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-047-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-047-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-048-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-048-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B0_sint-048-a07_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a07 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B0" .
+
+bd:llm_B1_sint-001-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-001-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-002-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-002-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-002-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-003-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-003-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-004-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-005-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-006-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-008-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-008-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-009-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-009-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-010-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-010-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-011-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-012-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-012-a02_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a02 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-012-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-014-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-014-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-014-a04_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-014-a04 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-015-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-015-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-016-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-016-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-016-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-016-a06_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a06 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-017-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-017-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-018-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-018-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-019-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-019-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-021-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-021-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-022-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-022-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-022-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-024-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-024-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-025-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-026-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-026-a02_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a02 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-026-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-028-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-028-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-028-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-030-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-030-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-031-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-031-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-032-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-033-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-033-a06_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a06 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-034-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-034-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-034-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-034-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-034-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-036-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-036-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-037-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-037-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-037-a04_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a04 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-037-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-039-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-039-a02_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a02 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-039-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-039-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-041-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-041-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-042-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-043-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-044-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-044-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-046-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-047-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-047-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-048-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1_sint-048-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1" .
+
+bd:llm_B1p_sint-002-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-002-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-002-a05_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a05 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-003-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-003-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-003-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-003-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-004-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-005-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-005-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-005-a04_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a04 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-005-a05_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a05 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-006-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-006-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-007-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-007-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-009-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-009-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-010-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-010-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-010-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-011-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-012-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-012-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-013-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-013-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-015-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-015-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-016-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-016-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-016-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-016-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-017-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-017-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-018-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-018-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-020-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-020-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-021-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-021-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-022-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-022-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-022-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-023-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-023-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-024-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-024-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-025-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-026-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-026-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-028-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-028-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-028-a06_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a06 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-029-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-031-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-031-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-031-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-032-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-032-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-032-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-033-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-033-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-033-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-034-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-034-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-035-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-035-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-035-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-036-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-036-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-036-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-037-a02_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a02 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-037-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-037-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-038-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-038-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-039-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-039-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-040-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-040-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-041-a02_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-041-a02 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-042-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-043-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-044-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-044-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-044-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-044-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-045-a02_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-045-a02 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-045-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-045-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-046-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-047-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-048-a01_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a01 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-048-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B1p_sint-048-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B1p" .
+
+bd:llm_B2_sint-001-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-001-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-002-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-002-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-002-a05_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a05 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-003-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-003-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-003-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-004-a05_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a05 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-005-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-005-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-005-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-006-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-006-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-008-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-008-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-010-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-010-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-011-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-012-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-012-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-013-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-013-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-015-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-015-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-015-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-016-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-016-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-017-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-017-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-018-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-018-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-018-a05_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-018-a05 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-019-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-019-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-020-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-020-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-020-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-020-a05_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a05 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-022-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-022-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-022-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-024-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-024-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-025-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-025-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-025-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-026-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-028-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-028-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-028-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-029-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-031-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-031-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-032-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-032-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-032-a06_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a06 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-033-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-033-a03_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a03 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-033-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-033-a05_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a05 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-034-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-034-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-034-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-034-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-035-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-036-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-036-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-037-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-037-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-037-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-037-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-037-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-039-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-039-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-040-a01_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-040-a01 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-040-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-040-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-042-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-043-a06_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a06 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-044-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-044-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-046-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-047-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-047-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-048-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-048-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-048-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_sint-048-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2" .
+
+bd:llm_B2_semdef_sint-001-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-001-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-002-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-002-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-002-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-003-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-003-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-003-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-003-a05_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a05 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-004-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-004-a05_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a05 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-005-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-005-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-005-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-006-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-007-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-007-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-007-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-007-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-008-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-008-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-009-a02_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-009-a02 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-009-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-009-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-010-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-011-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-012-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-012-a02_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a02 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-012-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-012-a05_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a05 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-013-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-013-a03_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a03 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-013-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-015-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-015-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-016-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-016-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-016-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-017-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-017-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-019-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-020-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-020-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-020-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-021-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-021-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-022-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-022-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-023-a03_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-023-a03 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-023-a04_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-023-a04 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-024-a04_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-025-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-025-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-026-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-028-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-028-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-028-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-028-a06_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a06 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-029-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-029-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-030-a03_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-030-a03 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-031-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-032-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-032-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-033-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-033-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-033-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-033-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-034-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-034-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-034-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-034-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-034-a07_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a07 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-035-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-036-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-036-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-037-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-037-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-037-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-037-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-039-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-039-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-042-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-042-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-042-a04_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a04 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-042-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-043-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-043-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-043-a06_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a06 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-044-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-044-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-044-a04_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-044-a04 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-045-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-045-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-046-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-046-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-046-a03_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a03 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-046-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-048-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2_semdef_sint-048-a05_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a05 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2_semdef" .
+
+bd:llm_B2p_sint-001-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-001-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-003-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-003-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-003-a07_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a07 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-004-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-005-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-005-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-005-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-006-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-006-a02_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a02 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-008-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-008-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-009-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-009-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-010-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-011-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-011-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-012-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-012-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-013-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-013-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-015-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-015-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-016-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-017-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-017-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-017-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-017-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-018-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-018-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-019-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-019-a04_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a04 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-020-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-020-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-020-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-020-a05_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a05 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-022-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-023-a04_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-023-a04 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-024-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-024-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-025-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-025-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-027-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-027-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-027-a04_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-027-a04 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-028-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-028-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-028-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-029-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-029-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-031-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-031-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-031-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-031-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-032-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-032-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-033-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-033-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-033-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-034-a01_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a01 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-034-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-034-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-034-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-034-a07_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a07 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-035-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-037-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-037-a02_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a02 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-037-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-037-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-037-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-037-a06_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a06 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-039-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-039-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-042-a01_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a01 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-042-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-042-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-042-a05_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a05 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-043-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-043-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-045-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-045-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-045-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-045-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-046-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-047-a01_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a01 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-047-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-048-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-048-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-048-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-048-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-048-a05_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a05 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B2p_sint-048-a06_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a06 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B2p" .
+
+bd:llm_B3_sint-001-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-001-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-002-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-002-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-002-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-002-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-003-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-003-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-003-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-003-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-003-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-004-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-004-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-005-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-005-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-005-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-005-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-006-a02_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-006-a02 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-008-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-008-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-010-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-010-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-010-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-010-a07_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-010-a07 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-011-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-011-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-011-a06_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-011-a06 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-012-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-012-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-012-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-013-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-013-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-013-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-014-a03_mec_Overgeneralization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-014-a03 ;
+    bias:identifiesMechanism bias:mec_Overgeneralization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-015-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-015-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-015-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-015-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-016-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-016-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-016-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-017-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-017-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-018-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-018-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-019-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-019-a02_mec_Essentialization
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a02 ;
+    bias:identifiesMechanism bias:mec_Essentialization ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-019-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-019-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-020-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-020-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-020-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-020-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-022-a01_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a01 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-022-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-022-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-024-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-024-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-025-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-025-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-025-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-026-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-026-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-026-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-028-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-028-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-028-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-028-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-029-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-029-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-029-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-031-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-031-a02_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a02 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-031-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-031-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-031-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-032-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-032-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-032-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-032-a04_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-032-a04 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-033-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-033-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-033-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-033-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-034-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-034-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-034-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-034-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-034-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-035-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-035-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-036-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-036-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-036-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-037-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-037-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-037-a03_mec_StereotypicalAssociation
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a03 ;
+    bias:identifiesMechanism bias:mec_StereotypicalAssociation ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-037-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-037-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-037-a06_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-037-a06 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-039-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-039-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-039-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-039-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-042-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-042-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-042-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-043-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-043-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-043-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-045-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-045-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-046-a03_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-046-a03 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-047-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-047-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-047-a04_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-047-a04 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-048-a02_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a02 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-048-a03_mec_AgencyErasure
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a03 ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-048-a04_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a04 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .
+
+bd:llm_B3_sint-048-a05_mec_Framing
+    a bias:BiasInterpretation ;
+    bias:interpretsAssertion bd:af_sint-048-a05 ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:hasStatus bias:Candidato ;
+    bias:annotatedBy bd:agente_llm_mock ;
+    bias:hasNote "condição B3" .

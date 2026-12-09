@@ -1,0 +1,424 @@
+{
+  "title": "Registro de conteúdo coletado (notícias, Instagram, YouTube)",
+  "version": "1.1.0",
+  "$comment": "v1.1.0 = schema original v1 + extensões ADITIVAS e opcionais (nenhuma propriedade removida, nenhum 'required' adicionado). Ver README, seção 'Extensões do schema'.",
+  "type": "object",
+  "properties": {
+    "identificacao": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "portal": {
+          "type": "string"
+        },
+        "fonte": {
+          "type": "string"
+        },
+        "dominio": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "url_canonica": {
+          "type": "string"
+        },
+        "idioma": {
+          "type": "string"
+        },
+        "pais": {
+          "type": "string"
+        },
+        "regiao": {
+          "type": "string"
+        },
+        "categoria": {
+          "type": "string"
+        },
+        "secao": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "portal",
+        "url"
+      ],
+      "additionalProperties": false
+    },
+    "metadados_editoriais": {
+      "type": "object",
+      "properties": {
+        "titulo": {
+          "type": "string"
+        },
+        "subtitulo": {
+          "type": "string"
+        },
+        "descricao": {
+          "type": "string"
+        },
+        "resumo": {
+          "type": "string"
+        },
+        "autor": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "editor": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "datas": {
+      "type": "object",
+      "properties": {
+        "data_publicacao": {
+          "type": "string"
+        },
+        "data_atualizacao": {
+          "type": "string"
+        },
+        "timestamp_coleta": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "conteudo": {
+      "type": "object",
+      "properties": {
+        "conteudo_completo": {
+          "type": "string"
+        },
+        "texto_limpo": {
+          "type": "string"
+        },
+        "html_original": {
+          "type": "string"
+        },
+        "paragrafos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "subtitulos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "citacoes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "transcricao_midia": {
+          "type": "string",
+          "description": "EXTENSÃO v1.1. Transcrição original (legenda preexistente ou áudio transcrito) de vídeo/Reel, sem correções. Ausente = não obtida (não significa que não haja fala)."
+        },
+        "transcricao_segmentos": {
+          "type": "array",
+          "description": "EXTENSÃO v1.1. Segmentos com timestamps (segundos) quando a fonte os fornece.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "inicio": {
+                "type": "number"
+              },
+              "fim": {
+                "type": "number"
+              },
+              "texto": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "inicio",
+              "texto"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "texto_consolidado_analise": {
+          "type": "string",
+          "description": "EXTENSÃO v1.1. Texto DERIVADO para NLP: blocos rotulados (Título/Legenda/Transcrição...) sem reescrita. Os campos originais permanecem separados."
+        }
+      },
+      "additionalProperties": false
+    },
+    "estatisticas": {
+      "type": "object",
+      "properties": {
+        "numero_palavras": {
+          "type": "integer"
+        },
+        "numero_caracteres": {
+          "type": "integer"
+        },
+        "numero_paragrafos": {
+          "type": "integer"
+        },
+        "tempo_estimado_leitura": {
+          "type": "number"
+        },
+        "metricas_publicas": {
+          "type": "object",
+          "description": "EXTENSÃO v1.1. Métricas públicas informadas pela plataforma (ex.: visualizacoes, curtidas, comentarios). Ausente = indisponível.",
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "duracao_midia_segundos": {
+          "type": "number",
+          "description": "EXTENSÃO v1.1. Duração do vídeo/áudio informada pela fonte."
+        }
+      },
+      "additionalProperties": false
+    },
+    "midias": {
+      "type": "object",
+      "properties": {
+        "imagem_principal": {
+          "type": "string"
+        },
+        "imagens": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "videos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "audios": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "links_internos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "links_externos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "entidades_nomeadas": {
+      "type": "object",
+      "properties": {
+        "pessoas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "organizacoes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "empresas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "localizacoes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "eventos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "classificacao": {
+      "type": "object",
+      "properties": {
+        "tema_principal": {
+          "type": "string"
+        },
+        "subtemas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tipo_noticia": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "informacoes_semanticas": {
+      "type": "object",
+      "properties": {
+        "resumo_executivo": {
+          "type": "string"
+        },
+        "fatos_principais": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "eventos_principais": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fontes_citadas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sentimento": {
+      "type": "object",
+      "properties": {
+        "sentimento": {
+          "type": "string"
+        },
+        "polaridade": {
+          "type": "number"
+        },
+        "emocao_predominante": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "embeddings": {
+      "type": "object",
+      "properties": {
+        "embedding_model": {
+          "type": "string"
+        },
+        "embedding_dim": {
+          "type": "integer"
+        },
+        "embedding": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "proveniencia": {
+      "type": "object",
+      "properties": {
+        "metodo_extracao": {
+          "type": "string"
+        },
+        "biblioteca_extracao": {
+          "type": "string"
+        },
+        "codigo_http": {
+          "type": "integer"
+        },
+        "tempo_extracao": {
+          "type": "number"
+        },
+        "hash_documento": {
+          "type": "string"
+        },
+        "tipo_conteudo": {
+          "type": "string",
+          "description": "EXTENSÃO v1.1. Ex.: artigo, video, short, reel, publicacao, igtv."
+        },
+        "status_extracao": {
+          "type": "string",
+          "enum": [
+            "completo",
+            "parcial"
+          ],
+          "description": "EXTENSÃO v1.1. 'parcial' = algum componente esperado não foi obtido (ver 'avisos')."
+        },
+        "origem_transcricao": {
+          "type": "string",
+          "enum": [
+            "legenda_original",
+            "legenda_automatica",
+            "api_transcricao",
+            "outro"
+          ],
+          "description": "EXTENSÃO v1.1. Procedência de conteudo.transcricao_midia."
+        },
+        "modelo_transcricao": {
+          "type": "string",
+          "description": "EXTENSÃO v1.1. Modelo/mecanismo usado quando a transcrição foi gerada pelo pipeline."
+        },
+        "avisos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "EXTENSÃO v1.1. Limitações e eventos da extração, no formato 'codigo: mensagem'."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "identificacao",
+    "metadados_editoriais",
+    "datas",
+    "conteudo"
+  ],
+  "additionalProperties": false
+}

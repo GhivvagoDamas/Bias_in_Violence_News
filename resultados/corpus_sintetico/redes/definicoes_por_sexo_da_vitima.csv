@@ -1,0 +1,17 @@
+definicao,vitima_sexo,n_triplas
+def_cp_121,sexo_Feminino,22
+def_cp_121,sexo_Masculino,23
+def_cp_121A,sexo_Feminino,3
+def_desc_fisica,sexo_Feminino,25
+def_desc_fisica,sexo_Masculino,23
+def_feminicidio_desc,sexo_Feminino,3
+def_lmp_fisica,sexo_Feminino,6
+def_matricidio,sexo_Feminino,10
+def_sexo_textual,sexo_Feminino,50
+def_sexo_textual,sexo_Masculino,46
+def_vdf_descritiva,sexo_Feminino,25
+def_vdf_descritiva,sexo_Masculino,23
+def_vinc_afetiva,sexo_Feminino,6
+def_vinc_afetiva,sexo_Masculino,1
+def_vinc_familiar,sexo_Feminino,19
+def_vinc_familiar,sexo_Masculino,22

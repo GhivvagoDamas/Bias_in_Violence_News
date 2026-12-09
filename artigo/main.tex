@@ -1,0 +1,1276 @@
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{booktabs}
+\usepackage{amssymb} % \checkmark da Tabela de controles negativos
+%\usepackage[latin1]{inputenc}  
+\usepackage[round,authoryear]{natbib}
+\bibliographystyle{plainnat}
+
+     
+\sloppy
+
+\title{Semantic-Structural Representation of Bias in Violence News\footnote{Representação Semântico-Estrutural de Viés  em Notícias de Violência}}
+%Representação Semântico-Estrutural de Viés de Enquadramento (Framing)\\ em Notícias de Violência
+\author{Ghivvago Damas Nº USP 12742696 \inst{1}}
+
+\address{Instituto de Ciências Matemáticas e de Computação (ICMC)\\
+  Universidade de São Paulo (USP) -- São Carlos, SP -- Brasil
+  \email{ghivvago\_damas@usp.br}
+}
+
+\begin{document} 
+
+\maketitle
+
+\begin{abstract}
+This paper presents the final project for the courses SCC0283 -- Introduction to
+the Semantic Web and SCC5882 -- Complex Networks for Computer Science, at the
+University of São Paulo. Bias labels say whether a text is biased, but not how
+its meaning produces bias or under which definition that judgement holds. We
+propose a representation in which every judgement about a news report on
+violence is a grounded triple, linked to the licensing definition, its source,
+the textual evidence and the asserting agent. It is implemented as an OWL
+ontology reusing PROV-O and SKOS, validated with SHACL and queried with SPARQL
+competency questions, and the resulting graph is analysed with community
+detection against a degree-preserving null model, asymmetry tests and graph
+classification. On a synthetic corpus of 48 reports with planted effects, five
+injected faults were all detected, each by a different verification layer;
+modularity exceeded the null model ($Q = 0.46$ vs.\ $0.28$; $z = 4.69$); and the
+analyses recovered the large planted framing asymmetries by perpetrator sex,
+but not a small one. Applied to 22 real Brazilian news reports with female
+perpetrators, the pipeline produced a SHACL-conformant graph with 200 grounded
+triples; attribute communities did not exceed the null model ($Q = 0.43$ vs.\
+$0.37$; $z = 1.51$; $p = 0.08$) and mainly reflect the type of case. A
+synthetic comparison group that swaps only the perpetrator's sex confirmed that
+the pipeline introduces no spurious asymmetry. The synthetic results validate
+the pipeline; comparing framing by perpetrator sex requires real reports with
+male perpetrators.
+\end{abstract}
+
+\begin{resumo}
+Este artigo apresenta o projeto final, integrante da avaliação das disciplinas
+SCC0283 -- Introduction to the Semantic Web e SCC5882 -- Redes Complexas para a
+Ciência da Computação, da Universidade de São Paulo. Rótulos de viés indicam se
+um texto é enviesado, mas não como seu significado produz o viés nem segundo
+qual definição o julgamento vale. Propõe-se uma representação em que cada
+julgamento sobre uma notícia de violência é uma tripla fundamentada, ligada à
+definição que a licencia, à fonte, ao trecho de evidência e ao agente que a
+afirmou. A representação é implementada como ontologia OWL com reuso de PROV-O e
+SKOS, validada com SHACL e consultada por perguntas de competência em SPARQL, e
+o grafo resultante é analisado com detecção de comunidades contra um modelo
+nulo que preserva os graus, testes de assimetria e classificação de grafos. Em
+um corpus sintético de 48 notícias com efeitos plantados, as cinco falhas
+injetadas foram detectadas, cada uma por uma camada de verificação diferente; a
+modularidade superou o modelo nulo ($Q = 0{,}46$ contra $0{,}28$;
+$z = 4{,}69$); e as análises recuperaram as grandes assimetrias de enquadramento
+plantadas conforme o sexo do perpetrador, mas não uma pequena. Aplicado a 22
+notícias brasileiras reais com perpetradoras, o pipeline produziu um grafo
+conforme ao SHACL, com 200 triplas fundamentadas; as comunidades de atributos
+não superaram o modelo nulo ($Q = 0{,}43$ contra $0{,}37$; $z = 1{,}51$;
+$p = 0{,}08$) e refletem sobretudo o tipo de caso. Um grupo de comparação
+sintético, que troca apenas o sexo do perpetrador, confirmou que o pipeline não
+introduz assimetrias espúrias. Os resultados sintéticos validam o pipeline; a
+comparação do enquadramento por sexo do perpetrador exige notícias reais com
+perpetradores.
+\end{resumo}
+
+\section{Introduction}
+
+O estudo de viés em Processamento de Linguagem Natural (PLN) cresceu
+rapidamente, impulsionado pelo uso de modelos de linguagem em aplicações que
+afetam pessoas e grupos sociais. Levantamentos recentes organizam esse campo em
+torno das fontes de viés ao longo do ciclo de aprendizado de máquina
+\citep{Mehrabi2021Survey} e das métricas, conjuntos de dados e técnicas de
+mitigação voltadas a grandes modelos de linguagem \citep{Gallegos2024Bias}. Ao
+mesmo tempo, a própria noção de viés permanece pouco especificada: ao analisar
+146 trabalhos de PLN sobre o tema, \citet{Blodgett2020Language} mostram
+que as motivações costumam ser vagas, inconsistentes e desacompanhadas de uma
+declaração explícita de qual dano se pretende evitar e em relação a qual norma
+o comportamento é considerado enviesado. Em consequência, grande parte das
+abordagens reduz o fenômeno a um rótulo, binário ou graduado, atribuído a um
+texto ou à saída de um modelo.
+
+Um rótulo informa \emph{se} um texto foi julgado enviesado, mas não
+\emph{como} o significado do texto produz esse efeito nem \emph{com base em
+qual critério} o julgamento foi feito. Essa limitação é particularmente
+relevante para o viés discursivo, que raramente aparece como ofensa explícita.
+Na tradição da análise crítica do discurso, a linguagem é entendida como
+prática social pela qual relações de poder são reproduzidas e naturalizadas
+\citep{Fairclough2015LanguagePower,vanDijk2008DiscoursePower}. Nos estudos de
+comunicação, enquadrar consiste em selecionar certos aspectos de uma realidade
+percebida e torná-los mais salientes no texto, promovendo uma definição
+particular do problema, de sua causa e de sua avaliação moral
+\citep{Entman1993Framing}. Esses processos operam por escolhas linguísticas
+aparentemente neutras.
+
+O jornalismo sobre violência oferece um caso exemplar. Construções na voz
+passiva sem agente explícito levam leitores a atribuir menos responsabilidade
+ao agressor e menos dano à vítima em relatos de violência
+\citep{Henley1995Syntax}. Considere o trecho de uma publicação jornalística
+sobre uma idosa morta pela filha: ``\emph{Uma mulher foi presa após matar a
+própria mãe a facadas durante uma discussão [\ldots] Ela chegou a ser
+socorrida, mas não resistiu aos ferimentos e morreu}''. A expressão ``durante
+uma discussão'' enquadra o ato como conflito entre iguais, e ``não resistiu aos
+ferimentos'' descreve a morte como um desfecho da vítima, sem causador. Nenhuma
+dessas construções é, isoladamente, prova de viés: podem refletir apenas o
+estilo de uma editoria. A pergunta científica relevante é se tais escolhas se
+distribuem de forma \emph{sistemática}, por exemplo, conforme o sexo que o
+texto atribui a quem agride, e se essa regularidade pode ser representada,
+consultada e testada.
+
+Há ainda uma segunda dificuldade, de natureza conceitual. As próprias
+categorias usadas para descrever o evento são objeto de definições
+concorrentes. ``Violência doméstica'' pode designar, de forma descritiva,
+qualquer violência entre pessoas ligadas por vínculo doméstico, familiar ou
+afetivo; já no sentido da Lei~11.340/2006 (Lei Maria da Penha), designa a ação
+ou omissão baseada no gênero contra a mulher nesses contextos
+\citep{Brasil2006Lei11340}. O feminicídio, por sua vez, é tanto uma categoria
+descritiva quanto, desde a Lei~14.994/2024, um crime autônomo no Código Penal
+\citep{Brasil2024Lei14994}. Assim, uma afirmação como ``este evento é violência
+doméstica'' não é um fato sobre o texto, mas um \emph{julgamento} que só é
+verdadeiro segundo alguma definição. Quando essa definição permanece
+implícita, divergências entre anotadores, entre fontes ou entre modelos ficam
+escondidas, e os resultados de uma análise deixam de ser rastreáveis até o
+critério que os sustenta.
+
+Trabalhos existentes avançam em partes desse problema, mas não o tratam em
+conjunto. Os \emph{Social Bias Frames} \citep{Sap2020Social} decompõem o viés
+social em dimensões estruturadas, como ofensividade, intenção, grupo-alvo e
+estereótipo implícito; porém, o grupo-alvo e o estereótipo são registrados em
+texto livre, e não em um vocabulário formal que permita consultas e inferência.
+Na Web Semântica, ontologias já foram propostas para documentar viés em dados e
+em fluxos de aprendizado de máquina \citep{Russo2025Towards}, e já se discutiu
+como as próprias ontologias podem incorporar vieses \citep{Keet2021Bias}. Esses
+trabalhos, contudo, descrevem metadados de conjuntos de dados e de modelos, e
+não a estrutura semântica pela qual um texto específico expressa viés. Falta,
+portanto, uma representação explícita que ligue cada julgamento sobre um texto
+à definição que o licencia, à fonte dessa definição e à evidência textual,
+e que possa ser analisada tanto por consultas lógicas quanto como estrutura
+relacional.
+
+A Web Semântica fornece os instrumentos para a primeira parte dessa tarefa:
+vocabulários formais com semântica explícita e mecanismos padronizados para
+proveniência e organização de conceitos
+\citep{BernersLee2001SemanticWeb,W3C2012OWL2Primer,W3C2013PROVO,W3C2009SKOS}.
+As Redes Complexas fornecem os instrumentos para a segunda: medidas de
+estrutura, detecção de comunidades e comparação com modelos nulos permitem
+examinar padrões que só aparecem no conjunto de documentos, e não em um texto
+isolado \citep{Newman2010Networks,Boccaletti2006ComplexNetworks}.
+
+Este trabalho apresenta o projeto final das disciplinas SCC0283 --
+\emph{Introduction to the Semantic Web} \footnote{Prof. Dr. Dilvan de Abreu Moreira} e SCC5882 -- \emph{Redes Complexas para a
+Ciência da Computação} \footnote{Prof. Dr. Diêgo Raphael Amâncio}, da Universidade de São Paulo, sobre representação semântica de viés.
+É proposto uma representação semântico-estrutural na qual cada julgamento sobre
+uma notícia (forma de violência, tipo penal, vínculo, fenômeno e mecanismo de
+viés) é uma tripla \emph{fundamentada}: um nó n-ário registra segundo qual
+definição a tripla vale, de qual fonte e dispositivo a definição provém, qual
+trecho do texto a sustenta e quem a afirmou, seja um anotador humano, seja um
+detector automático de marcadores linguísticos. A representação é implementada
+como uma ontologia OWL que reutiliza PROV-O e SKOS, validada com SHACL e
+consultada por perguntas de competência em SPARQL. O grafo resultante é então
+analisado com métodos de Redes Complexas. O domínio de aplicação são notícias
+brasileiras sobre violência doméstica e familiar, e o trabalho é conduzido como
+prova de conceito acompanhada de um pequeno experimento em dados reais.
+
+O estudo é orientado por três perguntas de pesquisa, uma para cada eixo:
+
+\begin{itemize}
+  \item \textbf{RQ1 (Web Semântica).} Uma ontologia com um módulo de
+    definições permite representar os julgamentos sobre notícias de violência
+    e rastreá-los até a definição, a fonte e a evidência que os sustentam?
+  \item \textbf{RQ2 (Redes Complexas).} A rede que liga documentos aos seus
+    atributos descritivos, marcadores linguísticos e mecanismos de viés
+    apresenta estrutura de comunidades não explicável pelo acaso?
+  \item \textbf{RQ3 (Estudo de caso).} O enquadramento jornalístico da violência
+    difere conforme o sexo que o texto atribui a quem agride?
+\end{itemize}
+
+As contribuições do trabalho são: (i)~uma ontologia OWL de viés discursivo
+(versão~0.5) que separa afirmação, evento, mecanismo, fenômeno e interpretação,
+e que introduz um padrão de fundamentação para triplas de julgamento;
+(ii)~um pipeline reprodutível que vai da notícia coletada ao grafo RDF, às
+consultas de competência e às análises de rede, incluindo testes contra modelo
+nulo e classificação de grafos com controle para a estrutura do evento; e
+(iii)~um estudo exploratório em um conjunto de notícias reais anotadas. O trabalho não propõe um classificador automático de
+viés nem avalia grandes modelos de linguagem. O uso da representação para
+avaliar e orientar a interpretação desses modelos é tratado como trabalho
+futuro.
+
+O restante do artigo está organizado da seguinte forma. A
+Seção~\ref{sec:fundamentacao} apresenta a fundamentação e os trabalhos
+relacionados. A Seção~\ref{sec:representacao} descreve a representação
+proposta e a ontologia. A Seção~\ref{sec:metodologia} detalha a coleta, a
+anotação e as análises de Web Semântica e de Redes Complexas. A
+Seção~\ref{sec:resultados} apresenta os resultados, discutidos na
+Seção~\ref{sec:discussao} junto com as limitações. A
+Seção~\ref{sec:conclusao} conclui e indica trabalhos futuros.
+
+\section{Fundamentação e Trabalhos Relacionados}
+\label{sec:fundamentacao}
+\subsection{Viés em linguagem e em PLN}
+
+O termo ``viés'' é usado em sentidos distintos conforme a área. Na psicologia
+e na interação humano-computador, designa desvios sistemáticos de julgamento,
+como os vieses cognitivos, para os quais existem taxonomias orientadas à tarefa
+\citep{Dimara2020TaskBased} e propostas de incorporação em sistemas
+automatizados \citep{Gulati2022BIASeD}. Em aprendizado de máquina, designa
+distorções introduzidas pelos dados, pelos algoritmos ou pela interação com
+usuários; \citet{Mehrabi2021Survey} organizam essas fontes em um ciclo que
+vai dos dados ao algoritmo e deste ao usuário, que por sua vez produz novos
+dados. Para grandes modelos de linguagem, \citet{Gallegos2024Bias}
+sistematizam métricas, conjuntos de dados e técnicas de mitigação, classificadas
+conforme a etapa do modelo em que atuam.
+
+Este trabalho trata de uma terceira acepção: o viés \emph{discursivo}, isto é,
+a forma como escolhas linguísticas de um texto favorecem certas interpretações
+de pessoas, grupos e acontecimentos. Nessa acepção, a crítica de
+\citet{Blodgett2020Language} é central: um trabalho sobre viés deve
+explicitar qual dano está em jogo (por exemplo, um dano de representação, como
+a estereotipação ou a desresponsabilização) e em relação a qual norma o texto é
+considerado enviesado. A análise crítica do discurso oferece o enquadramento
+teórico para essa exigência, ao tratar a linguagem como prática que reproduz
+relações de poder \citep{Fairclough2015LanguagePower,vanDijk2008DiscoursePower}.
+Por isso, distinguimos ao longo do artigo a \emph{afirmação} (o trecho de
+texto), o \emph{mecanismo} discursivo identificado nela, o \emph{fenômeno}
+descrito (por exemplo, a violência relatada) e a \emph{interpretação} de que há
+viés, que é sempre atribuída a alguém e acompanhada de evidência.
+
+Entre os formalismos de anotação, os \emph{Social Bias Frames}
+\citep{Sap2020Social} são os mais próximos da proposta. Eles decompõem uma
+publicação em variáveis como ofensividade, intenção, presença de grupo-alvo e
+o estereótipo implicado, e mostram que modelos neurais têm dificuldade em gerar
+essas implicações. A estrutura, porém, é um esquema de anotação: o grupo e a
+implicação são texto livre, as relações entre as variáveis não têm semântica
+formal e não há como registrar segundo qual definição cada julgamento foi feito.
+
+\subsection{Enquadramento e agência em notícias de violência}
+
+\citet{Entman1993Framing} define enquadrar como selecionar alguns aspectos
+de uma realidade percebida e torná-los mais salientes em um texto, de modo a
+promover uma definição do problema, uma interpretação causal, uma avaliação
+moral ou uma recomendação de tratamento. No noticiário sobre violência, um dos
+recursos mais estudados é a atribuição de agência. Em experimentos com relatos
+de violência, \citet{Henley1995Syntax} observaram que versões na voz
+passiva, especialmente sem o agente explícito, levaram leitores a atribuir
+menos responsabilidade ao agressor e menos dano à vítima do que versões na voz
+ativa.
+
+Esses resultados motivam os mecanismos e marcadores usados aqui. O apagamento
+de agência (\emph{agency erasure}) corresponde a construções que descrevem o
+dano ou a morte sem o causador, como ``foi morta'' ou ``não resistiu aos
+ferimentos''. O enquadramento distorcido (\emph{framing}) corresponde a
+construções que deslocam a responsabilidade, como apresentar uma agressão
+unilateral como ``discussão'' entre iguais ou atribuí-la a um ``surto''. As
+definições operacionais adotadas para cada mecanismo são registradas na própria
+ontologia, ao lado das definições da literatura
+(Seção~\ref{sec:representacao}).
+
+O domínio exige ainda distinguir categorias descritivas de categorias legais.
+A Lei~11.340/2006 define violência doméstica e familiar contra a mulher como
+ação ou omissão baseada no gênero, no âmbito da unidade doméstica, da família ou
+de relação íntima de afeto (art.~5º), e enumera suas formas (art.~7º)
+\citep{Brasil2006Lei11340}. A Lei~14.994/2024 tornou o feminicídio um crime
+autônomo no Código Penal \citep{Brasil2024Lei14994,Brasil1940CodigoPenal}. Uma
+violência entre mãe e filha é violência doméstica no sentido descritivo, mas a
+aplicabilidade da Lei~11.340 depende de condições que o texto jornalístico nem
+sempre permite verificar. Quando a vítima é criança, adolescente ou pessoa
+idosa, outros marcos de proteção são pertinentes
+\citep{Brasil1990ECA,Brasil2003EstatutoPessoaIdosa}.
+
+\subsection{Ontologias, proveniência e viés}
+
+Na Web Semântica, uma ontologia especifica formalmente o vocabulário de um
+domínio e permite que sistemas consultem e inferam sobre dados descritos com
+esse vocabulário \citep{BernersLee2001SemanticWeb}. Os padrões do W3C cobrem o
+modelo de dados (RDF), a linguagem de ontologias (OWL~2), a consulta (SPARQL),
+a validação de dados em mundo fechado (SHACL), a proveniência (PROV-O) e a
+organização de sistemas de conceitos (SKOS)
+\citep{W3C2014RDF11,W3C2012OWL2Primer,W3C2013SPARQL11,W3C2017SHACL,W3C2013PROVO,W3C2009SKOS}.
+Como RDF expressa apenas relações binárias, afirmações sobre afirmações, como
+``esta classificação vale segundo tal definição'', exigem um padrão de projeto
+específico; o padrão de relações n-árias, em que a relação é representada por
+um nó próprio, é a solução recomendada pelo W3C \citep{W3C2006NaryRelations}.
+A metodologia de desenvolvimento usada segue a prática de orientar a ontologia
+por perguntas de competência, que definem o que ela deve ser capaz de responder
+\citep{Noy2001Ontology101}.
+
+Ontologias já foram aplicadas ao tema do viés, mas com outro objeto.
+\citet{Russo2025Towards} propõem uma abordagem orientada por ontologia para
+documentar viés em dados, descrevendo conjuntos de dados, etapas de
+processamento e tipos de viés de forma interoperável. \citet{Keet2021Bias}
+discute como as próprias ontologias podem carregar vieses de representação.
+Em ambos os casos, o viés descrito é de dados, de sistemas ou de modelos
+conceituais. Aqui, a ontologia representa a estrutura semântica pela qual um
+texto específico expressa viés e os critérios que licenciam cada julgamento
+sobre ele. O uso de modelos de linguagem para apoiar a engenharia de
+ontologias é uma linha ativa \citep{Li2026LLMOntologyEngineering}, mas, neste
+trabalho, a ontologia é construída manualmente. No corpus real, um modelo de
+linguagem foi usado apenas para sugerir interpretações candidatas, registradas
+com autoria e status próprios e mantidas fora das análises até a revisão
+humana (Seção~\ref{sec:anotacao}).
+
+\subsection{Redes complexas e grafos de conhecimento}
+
+A teoria de redes complexas estuda propriedades estruturais de sistemas
+representados como grafos, como distribuição de graus, agrupamento,
+conectividade e organização em comunidades
+\citep{Newman2010Networks,Barabasi2016NetworkScience,Boccaletti2006ComplexNetworks}.
+A modularidade mede quanto as arestas de uma partição se concentram dentro dos
+grupos em relação ao esperado ao acaso \citep{Newman2006Modularity}, e o método
+de Louvain a otimiza de forma eficiente \citep{Blondel2008Louvain}. Como redes
+pequenas e densas podem apresentar modularidade elevada apenas por sua
+distribuição de graus, o valor observado só é interpretável quando comparado a
+modelos nulos que preservem essa distribuição.
+
+Um grafo de conhecimento em RDF é, ao mesmo tempo, um conjunto de asserções
+lógicas e uma rede. Este trabalho explora as duas leituras: as consultas SPARQL
+tratam o grafo como base de conhecimento, e as análises de rede tratam
+projeções dele como estrutura relacional. Para comparar documentos inteiros,
+cada notícia é representada como um pequeno grafo, e a similaridade entre
+grafos é medida pelo núcleo de Weisfeiler-Lehman, que descreve um grafo pela
+contagem de suas subárvores rotuladas \citep{Shervashidze2011WL}.
+
+\section{Representação Proposta}
+\label{sec:representacao}
+%% EVIDÊNCIA PRIMÁRIA: bias_experimento/ontologia/bias_ontology_v0.5.ttl,
+%%   definicoes.csv, referencias.csv, marcadores.csv, shapes.ttl;
+%%   regras_inferencia_sexo_e_aplicabilidade.md; definicoes_violencia_fontes.md.
+
+A representação foi desenvolvida de forma incremental, por versões da ontologia
+orientadas por perguntas de competência e por um exemplo trabalhado de notícia
+real. Esta seção descreve a versão~0.5, que contém 60 classes, 36 propriedades
+de objeto, 16 propriedades de dados e 49 indivíduos nomeados (742 triplas),
+com rótulos em português e inglês.
+
+\subsection{Dos sete componentes à ontologia}
+
+O esquema conceitual de partida decompõe uma manifestação de viés em sete
+componentes: quem (\emph{Who}), o quê (\emph{What}), relação
+(\emph{Relation}), contexto (\emph{Context}), mecanismo (\emph{Mechanism}),
+viés (\emph{Bias}) e evidência (\emph{Evidence}). A ontologia não cria uma
+classe para cada componente; ela os realiza por meio de entidades com
+semântica mais precisa (Tabela~\ref{tab:mapeamento}). A principal decisão é
+desdobrar o componente ``viés'' em duas entidades: o \emph{fenômeno} descrito
+no texto (por exemplo, um matricídio) e a \emph{interpretação} de que uma
+afirmação expressa viés. O fenômeno é aquilo de que o texto fala; a
+interpretação é um julgamento sobre como o texto fala.
+
+\begin{table}[ht]
+\centering
+\caption{Correspondência entre os componentes conceituais e a ontologia v0.5.}
+\label{tab:mapeamento}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Componente & Realização na ontologia \\
+\midrule
+Who       & \texttt{Participante}, \texttt{SocialGroup}, \texttt{SexoAtribuido} \\
+What      & \texttt{TextualAssertion}, \texttt{DescribedEvent} \\
+Relation  & \texttt{hasPerpetrator}, \texttt{hasVictim}, \texttt{RelacaoDeVinculo} \\
+Context   & \texttt{Document}, \texttt{DiscourseContext}, \texttt{Source} \\
+Mechanism & \texttt{BiasMechanism} (5 subclasses), \texttt{MarcadorLinguistico} \\
+Bias      & \texttt{BiasPhenomenon}; \texttt{BiasInterpretation} (n-ária, com status) \\
+Evidence  & \texttt{Evidence}, \texttt{Fundamentacao}, \texttt{Definicao}, \texttt{Referencia} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Núcleo da ontologia}
+
+\textbf{Afirmações, documentos e eventos.} Uma \texttt{TextualAssertion} é um
+trecho do documento (título, subtítulo, \emph{lead}, frase do corpo, legenda ou
+transcrição), ligado ao documento por \texttt{occursInDocument} e à sua posição
+por \texttt{papelNoDocumento}. O documento relata um \texttt{DescribedEvent}
+(\texttt{relataEvento}), que tem perpetrador e vítima (\texttt{hasPerpetrator},
+\texttt{hasVictim}), vínculo (\texttt{hasVinculo}, com os vínculos do art.~5º da
+Lei~11.340), formas de violência (\texttt{hasForma}), tipos penais relatados
+(\texttt{hasTipoPenal}) e fenômenos descritos (\texttt{hasFenomenoDescrito}).
+Afirmação, evento, participante, interpretação, evidência, definição,
+referência e fundamentação são declarados mutuamente disjuntos, o que impede
+que uma mesma entidade seja tratada, por engano, como texto e como julgamento.
+
+\textbf{Participantes e sexo atribuído.} O sexo de cada participante é
+registrado como \emph{sexo atribuído pelo texto}, acompanhado da base de
+inferência (\texttt{hasBaseSexo}): termo explícito (``uma mulher''), termo de
+parentesco (``mãe''), concordância gramatical com referente individualizado
+(``a suspeita'') ou nenhuma. Sem base, a atribuição é
+\texttt{sexo\_Indeterminado}. A identidade de gênero não é inferida a partir do
+texto e não é registrada.
+
+\textbf{Categorias jurídicas e descritivas.} Formas de violência, tipos penais
+e fenômenos descritivos são hierarquias distintas e declaradas disjuntas entre
+si. Assim, o matricídio é um fenômeno descritivo; o homicídio (CP, art.~121) e
+o feminicídio (CP, art.~121-A, incluído pela Lei~14.994/2024) são tipos penais;
+e a violência física é uma forma de violência. A antiga qualificadora de
+feminicídio (art.~121, §2º, VI, revogado) permanece apenas como classe
+\texttt{owl:deprecated}, para textos que relatam a tipificação anterior. A
+aplicabilidade da Lei~11.340 a um evento é um nó próprio, com status
+(\texttt{aplicavel}, \texttt{a\_verificar}, \texttt{nao\_aplicavel}) e
+fundamento, e nunca é inferida apenas do sexo da vítima.
+
+\textbf{Mecanismos e interpretações.} São modelados cinco mecanismos de viés:
+apagamento de agência (\texttt{AgencyErasure}), enquadramento distorcido
+(\texttt{Framing}), essencialização (\texttt{Essentialization}), associação
+estereotipada (\texttt{StereotypicalAssociation}) e generalização excessiva
+(\texttt{Overgeneralization}). A atribuição de um mecanismo a uma afirmação é
+uma \texttt{BiasInterpretation} n-ária, que liga a afirmação
+(\texttt{interpretsAssertion}), o mecanismo (\texttt{identifiesMechanism}), o
+status (\texttt{Candidato}, \texttt{Confirmado} ou \texttt{Contestado}), a
+confiança, a evidência e o anotador. A propriedade direta
+\texttt{hasMechanism} entre afirmação e mecanismo não é assertada: é derivada
+por uma consulta \texttt{CONSTRUCT} apenas a partir de interpretações
+confirmadas. A classe \texttt{GeneralizationBasedBiasInterpretation} é definida
+por equivalência como toda interpretação que identifica uma generalização
+excessiva, o que permite ao raciocinador classificá-las automaticamente.
+
+\textbf{Reuso de vocabulários.} Afirmações, documentos e evidências são
+subclasses de \texttt{prov:Entity}; a anotação é uma \texttt{prov:Activity}; a
+autoria de interpretações e fundamentações usa \texttt{prov:wasAttributedTo}; e
+a origem das definições usa \texttt{prov:wasDerivedFrom} \citep{W3C2013PROVO}. O
+texto de cada definição é declarado como subpropriedade de
+\texttt{skos:definition} \citep{W3C2009SKOS}, e os metadados da ontologia usam
+Dublin Core.
+
+\subsection{Módulo de definições: triplas fundamentadas}
+
+Uma tripla como \texttt{ev\_07 hasForma forma\_Fisica} tem a aparência de um
+fato, mas é um julgamento: é verdadeira segundo a definição descritiva de
+violência física adotada no guia de anotação e pode não sê-lo segundo a
+definição da Lei~11.340, que pressupõe vítima mulher no contexto do art.~5º.
+O módulo de definições torna esse critério explícito. Cada tripla de
+julgamento (forma, tipo penal, vínculo, fenômeno, sexo atribuído, mecanismo e
+marcador) recebe um nó \texttt{Fundamentacao} que registra o sujeito, o
+predicado e o objeto da tripla, a definição segundo a qual ela vale
+(\texttt{segundoDefinicao}), o trecho de evidência e o agente que a afirmou,
+humano ou software (Figura~\ref{fig:fundamentacao}). A tripla direta é mantida
+no grafo, para que consultas e análises de rede simples continuem possíveis.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figuras/fig_fundamentacao}
+\caption{Fundamentação de uma tripla de julgamento do corpus sintético. A mesma
+tripla \texttt{hasForma} é afirmada sob duas definições concorrentes, uma
+operacional e uma legal, cada uma ligada à sua fonte.}
+\label{fig:fundamentacao}
+\end{figure}
+
+Cada \texttt{Definicao} registra o conceito que define, seu tipo (legal,
+acadêmica ou operacional), o texto, o localizador na fonte (por exemplo,
+``art.~7º, I''), critérios de inclusão e exclusão e um status de verificação
+(\texttt{verificado} ou \texttt{a\_verificar}). Cada definição aponta para uma
+\texttt{Referencia} (lei, artigo científico ou guia de anotação). A versão
+atual traz 31 definições e 10 referências, mantidas em planilhas editáveis e
+convertidas para RDF pelo pipeline. Os mecanismos têm, além da definição
+operacional do guia, definições da literatura; por exemplo, o apagamento de
+agência remete a \citet{Henley1995Syntax} e o enquadramento a
+\citet{Entman1993Framing}.
+
+Optou-se por um nó n-ário, e não por reificação RDF, por \emph{named graphs} ou
+pelos \emph{triple terms} do RDF~1.2, por três razões: é o mesmo padrão já usado
+para as interpretações \citep{W3C2006NaryRelations}; mantém a ontologia em OWL~2
+DL, compatível com editores e raciocinadores usuais; e pode ser consultado com
+SPARQL~1.1 sem extensões. Com isso, definições concorrentes deixam de ser um
+desacordo implícito e passam a ser dados consultáveis.
+
+\subsection{Restrições em mundo fechado}
+
+OWL opera sob a hipótese de mundo aberto: a ausência de uma definição para uma
+tripla não torna o grafo inconsistente. Para verificar a completude dos dados,
+a ontologia é acompanhada de formas SHACL \citep{W3C2017SHACL} que exigem, entre
+outras condições, que toda fundamentação tenha exatamente um sujeito, um
+predicado e um objeto e pelo menos uma definição; que a definição usada defina
+de fato o objeto da tripla; que toda definição tenha texto, tipo, status e
+referência; e que toda interpretação tenha afirmação, status e mecanismo.
+OWL e SHACL têm, portanto, papéis complementares: o primeiro infere tipos e
+detecta contradições lógicas, e o segundo rejeita dados incompletos.
+
+%% ============================================================================
+\section{Metodologia}
+\label{sec:metodologia}
+%% EVIDÊNCIA PRIMÁRIA: pipeline_coleta_multimodal.ipynb + README + RELATORIO_TESTES;
+%%   bias_experimento/README.md, config.py, pipeline/p01..p08,
+%%   dados/exemplo/gerar_exemplo.py; scripts/injecao_falhas.py (02/12/2026).
+
+O experimento é executado por um pipeline de dez passos numerados, dos quais os
+oito primeiros são usados neste artigo (Figura~\ref{fig:arquitetura}). Cada
+passo é um script que lê a saída do anterior, e todos os parâmetros ficam em
+um único arquivo de configuração, com semente aleatória fixa (42). O código
+foi executado em Python~3.13 com rdflib~7.6, pyshacl~0.40, owlrl~7.6,
+NetworkX~3.7 e scikit-learn~1.9.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figuras/fig_arquitetura}
+\caption{Pipeline do experimento. A anotação é a única etapa manual; as
+definições e referências são mantidas em planilhas e incorporadas ao grafo no
+passo~5.}
+\label{fig:arquitetura}
+\end{figure}
+
+\subsection{Coleta e corpora}
+
+A coleta é feita por um notebook que recebe uma lista de URLs de portais de
+notícias e grava um registro JSON por notícia, validado contra um esquema.
+Apenas o texto publicado é coletado; vídeos e redes sociais ficam fora do
+escopo. O texto é extraído de metadados estruturados (JSON-LD e OpenGraph) e do
+corpo da página; o \texttt{robots.txt} é respeitado, há intervalo mínimo entre
+requisições ao mesmo domínio, e paywalls, logins e bloqueios não são
+contornados. Nenhum modelo de linguagem participa da extração, para que o texto
+analisado seja o publicado.
+%% [[CONFERIR]] A versão anterior citava "23 testes automatizados com respostas
+%% HTTP simuladas" para o notebook multimodal; reinsira se ainda valer.
+
+Dois corpora são considerados. O \textbf{corpus sintético}, usado em todos os
+resultados deste artigo, contém 48 notícias geradas por modelos de frase, com
+perpetradores e vítimas de ambos os sexos e vínculos familiares ou afetivos.
+Nele foram \emph{plantadas} diferenças conhecidas entre textos com perpetradora
+e com perpetrador: a probabilidade de uma construção sem agente no título e no
+\emph{lead} é 0,70 para perpetradoras e 0,30 para perpetradores; a de
+mencionar uma ``discussão'' é 0,45 e 0,30; a de atribuir o ato a um ``surto''
+é 0,40 e 0,10; e a de incluir uma generalização é 0,20 para ambos. Como os
+parâmetros são conhecidos, o corpus permite verificar se cada análise recupera
+o efeito plantado e se deixa de detectar efeitos ausentes.
+
+O \textbf{corpus real} é composto por notícias brasileiras de portais
+jornalísticos sobre violência doméstica e familiar em que o texto atribui a
+agressão a uma mulher. As URLs foram selecionadas manualmente, por busca. Das 25
+URLs listadas, 22 foram coletadas e 3 estavam indisponíveis. As 22 notícias vêm
+de 10 veículos: g1 (8), Record/R7 (4), CNN Brasil (3) e um texto de cada um dos
+demais (Folha de S.Paulo, Band, A Gazeta, Gazeta Digital, Campo Grande News,
+Portal Correio e Jornal da Comarca). Sete páginas acompanham um vídeo, mas
+apenas o texto foi analisado. Dois pares de notícias tratam do mesmo caso em
+veículos diferentes, um com certeza e outro provavelmente; ambos foram mantidos,
+pois a variação entre veículos sobre um mesmo fato é ela própria objeto de
+interesse. O corpus descreve, portanto, cerca de 20 eventos distintos. Por
+conter apenas perpetradoras, ele permite descrever como esses casos são
+noticiados, mas não comparar perpetradoras e perpetradores (RQ3); para validar
+essa comparação sem introduzir efeitos, usa-se o grupo de comparação sintético
+descrito na Seção~\ref{sec:redes}. A Seção~\ref{sec:dados} descreve os dados em detalhe.
+
+\subsection{Dados}
+\label{sec:dados}
+
+O trabalho usa dois conjuntos de dados, resumidos na Tabela~\ref{tab:dados}, e
+um conjunto de tabelas de apoio da ontologia. A descrição documento a documento
+do corpus real está no Apêndice~\ref{ap:corpus}.
+
+\begin{table}[ht]
+\centering
+\caption{Visão geral dos dois corpora.}
+\label{tab:dados}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & Corpus sintético & Corpus real \\
+\midrule
+Origem & gerado por modelos de frase & 10 portais brasileiros \\
+Notícias & 48 & 22 (de 25 URLs) \\
+Perpetrador (sexo atribuído) & 29 feminino, 19 masculino & 22 feminino \\
+Afirmações & 265 & 190 (7 ruído, 6 legendas) \\
+Eventos anotados & 48 & 22 ($\approx$20 casos) \\
+Interpretações de mecanismo & 139 (A) e 123 (B) & 32, todas candidatas \\
+Afirmações com marcador & 142 & 19 (21 ocorrências) \\
+Nós de fundamentação & 588 & 200 \\
+Triplas de instâncias & 8.563 & 3.686 \\
+Anotadores & 2, simulados & 1 (o autor) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Registro de notícia.} Cada notícia coletada é um registro JSON validado
+contra um esquema (versão~1.1), com quatro blocos obrigatórios:
+\texttt{identificacao} (identificador, portal, domínio, URL, idioma),
+\texttt{metadados\_editoriais} (título, subtítulo, autor, palavras-chave),
+\texttt{datas} (publicação, atualização e momento da coleta) e
+\texttt{conteudo} (parágrafos, texto completo e texto consolidado para
+análise). O bloco \texttt{proveniencia} registra o método e a biblioteca de
+extração, o código HTTP, o \emph{hash} do documento, o status da extração e
+avisos. O identificador é \texttt{web-} seguido dos 16 primeiros caracteres
+hexadecimais do SHA-1 da URL normalizada, o que torna estáveis os IRIs gerados
+a partir dele.
+%% [[CONFERIR]] Acrescente o período de coleta (campo datas.timestamp_coleta dos
+%% registros) e, se possível, o intervalo de datas de publicação.
+
+\textbf{Corpus real.} As 22 notícias vêm do g1 (8), da Record/R7 (4), da CNN
+Brasil (3) e de um texto de cada um dos demais sete veículos. Elas descrevem dois
+perfis principais: agressões de mães contra filhos, com vínculo familiar (14
+notícias), e violência entre parceiras, com vínculo afetivo (7); uma notícia não
+tem vínculo entre agressora e vítima. Há 7 mortes, uma tentativa relatada e 14
+agressões não letais, e 13 vítimas têm menos de 18 anos. A segmentação produziu
+de 4 a 11 afirmações por notícia (mediana 9). Dois pares de notícias relatam o
+mesmo caso em veículos diferentes (R21--R22 com certeza; R02--R03 provavelmente).
+
+\textbf{Planilhas de anotação.} A anotação humana é feita em duas planilhas. A de
+eventos tem uma linha por notícia e 18 colunas: sexo atribuído, base de
+inferência e idade do perpetrador e da vítima, vínculo, formas de violência,
+tipos penais relatados, fenômenos, aplicabilidade da Lei~11.340 e seu
+fundamento, trecho de evidência, anotador e nota. A de interpretações tem uma
+linha por par (afirmação, mecanismo) e 9 colunas, entre elas status, confiança
+e trecho literal de evidência. Os valores vêm do vocabulário da ontologia; vários
+valores em uma célula são separados por \texttt{|}, e o sufixo
+\texttt{@}\emph{definição} escolhe uma definição diferente da padrão.
+
+\textbf{Tabelas da ontologia.} As definições (31), as referências (10) e os
+marcadores linguísticos (9, com suas expressões regulares) são mantidos em
+planilhas e convertidos em RDF pelo pipeline. Cada definição registra o conceito
+definido, o tipo, o texto, o localizador na fonte, o status de verificação e a
+referência de origem.
+
+\textbf{Disponibilidade e cuidados.} A ontologia, as formas SHACL, as consultas,
+as tabelas de definições e o notebook acompanham este trabalho. As notícias
+reais contêm nomes de vítimas e suspeitos; por isso, o corpus não é
+redistribuído com os textos completos. São disponibilizados os identificadores,
+as URLs e as anotações, e os textos podem ser coletados novamente a partir das
+URLs. Os registros sintéticos do grupo de comparação são marcados como tais e
+mantidos em arquivo separado.
+%% [[CONFERIR]] Indique o repositório (URL) se o material for publicado.
+
+\subsection{Unidades de análise e anotação}
+\label{sec:anotacao}
+
+Cada documento é segmentado em afirmações: título, subtítulo, \emph{lead} e as
+frases seguintes do corpo, até um limite configurável (seis no corpus
+sintético). A anotação tem dois níveis. No nível do evento, uma
+linha por notícia registra o sexo atribuído e a base de inferência do
+perpetrador e da vítima, a idade quando explícita, o vínculo, as formas de
+violência, os tipos penais relatados, os fenômenos e o juízo de aplicabilidade
+da Lei~11.340. No nível da afirmação, cada par (afirmação, mecanismo) recebe
+status, confiança e o trecho literal de evidência. Quando a anotação usa uma
+definição diferente da padrão, ela é indicada explicitamente; caso contrário,
+vale a definição marcada como padrão para o conceito.
+
+Um segundo anotador anota as mesmas planilhas, e o acordo é medido pelo
+\emph{kappa} de Cohen \citep{Cohen1960Kappa} por campo e por mecanismo. Após a
+adjudicação, apenas as interpretações com status \texttt{Confirmado} entram no
+conjunto de referência. No corpus sintético, os dois anotadores são simulados:
+o anotador~A marca os trechos previstos pelos modelos de frase, e o anotador~B
+discorda em cerca de 12\% das interpretações e em 10\% dos vínculos. Para o
+apagamento de agência, o guia exige um caso análogo com perpetrador masculino
+antes da confirmação; sem ele, o mecanismo é registrado como candidato.
+
+No corpus real, a anotação de eventos foi feita pelo autor e revisada com apoio
+de um modelo de linguagem; ainda não há segundo anotador e, portanto, medida de
+acordo. Para os mecanismos, o modelo sugeriu 32 pares (afirmação, mecanismo),
+sempre com o trecho literal de evidência, registrados com status
+\texttt{Candidato} e autoria própria. Como apenas interpretações
+\texttt{Confirmado} entram nas análises, nenhuma dessas sugestões influencia os
+resultados da Seção~\ref{sec:real}. Segmentos que não são texto jornalístico
+(propaganda, links, menus) são marcados como ruído de extração; legendas de foto
+são mantidas, por serem texto editorial.
+
+\subsection{Marcadores linguísticos automáticos}
+
+Além da anotação humana, nove marcadores são detectados automaticamente por
+expressões regulares: dano em voz passiva sem agente (\texttt{DanoSemAgente}),
+morte descrita como desfecho da vítima (\texttt{MorteSemCausador}),
+nominalização do ato, simetrização (``durante uma discussão''), patologização
+(``surto''), fatalidade, motivação passional, demonização do agente e verbo de
+violência com agente explícito (\texttt{VerboAgentivo}). Cada marcador tem uma
+definição na ontologia, e cada detecção é uma tripla fundamentada atribuída a um
+\texttt{prov:SoftwareAgent}. Os marcadores não dependem do anotador e, por
+isso, servem como evidência independente do julgamento humano, que conhece o
+sexo de quem agride.
+
+\subsection{Análises de Web Semântica (RQ1)}
+
+O passo~5 converte documentos, afirmações, eventos, interpretações, marcadores
+e definições em RDF. O passo~6 valida o grafo com SHACL, aplica o fechamento
+dedutivo do perfil OWL~2~RL \citep{W3C2012OWL2Profiles} e executa dez perguntas
+de competência em SPARQL (Tabela~\ref{tab:cqs}) e uma checagem de disjunções
+após o raciocínio.
+
+\begin{table}[ht]
+\centering
+\caption{Perguntas de competência (CQ) implementadas em SPARQL.}
+\label{tab:cqs}
+\small
+\begin{tabular}{@{}lp{0.82\linewidth}@{}}
+\toprule
+CQ & Pergunta \\
+\midrule
+CQ01 & Quantas interpretações confirmadas de cada mecanismo há, por sexo atribuído ao perpetrador? \\
+CQ02 & Segundo qual definição, de que tipo e de qual fonte vale cada tripla de julgamento? \\
+CQ03 & Há triplas de julgamento sem fundamentação? (esperado: vazio) \\
+CQ04 & Quais triplas foram afirmadas sob mais de uma definição? \\
+CQ05 & Quantas triplas cada definição sustenta, e com qual status de verificação? \\
+CQ06 & Quais interpretações são classificadas como baseadas em generalização (classe inferida)? \\
+CQ07 & Quais julgamentos se apoiam em definição ou referência ainda a verificar? \\
+CQ08 & \texttt{CONSTRUCT}: deriva \texttt{hasMechanism} apenas de interpretações confirmadas. \\
+CQ09 & Como se distribui o juízo de aplicabilidade da Lei~11.340 por sexo da vítima e do perpetrador? \\
+CQ10 & Em quantas afirmações cada marcador aparece, e em quantas há mecanismo confirmado? \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Para verificar se a camada de validação de fato detecta erros, e não apenas
+retorna ``conforme'', foram feitos controles negativos: cinco falhas conhecidas
+foram injetadas, uma de cada vez, em cópias do grafo sintético, e verificou-se
+quais delas o SHACL, a CQ03 e a checagem de disjunções detectam. As falhas
+são: (F1) remover a definição de uma fundamentação; (F2) justificar uma forma
+de violência com a definição de um vínculo; (F3) acrescentar uma tripla de
+julgamento sem fundamentação; (F4) usar em um evento a propriedade
+\texttt{hasPhenomenonType}, cujo domínio são as interpretações, erro presente
+em uma versão anterior da ontologia; e (F5) declarar um tipo penal como
+fenômeno.
+
+\subsection{Análises de Redes Complexas (RQ2 e RQ3)}
+\label{sec:redes}
+
+\textbf{Grafo de conhecimento.} O grafo RDF completo, sem tipos, rótulos e
+arestas de proveniência (que criariam \emph{hubs} artificiais), é tratado como
+rede não direcionada, e são calculados tamanho, densidade, componentes, grau e
+coeficiente de agrupamento. A centralidade de cada definição é medida pelo
+número de triplas que ela sustenta.
+
+\textbf{Comunidades (RQ2).} Constrói-se uma rede bipartida documento~$\times$
+atributo, em que os atributos são os valores descritivos do evento, os
+marcadores, os mecanismos confirmados e o sexo atribuído ao perpetrador.
+Atributos presentes em mais de 90\% dos documentos são retirados, pois não
+discriminam. A rede é projetada sobre os atributos com peso igual à
+coocorrência \emph{excedente}, isto é, a coocorrência observada menos a
+esperada sob independência ($c_{ij} - f_i f_j / N$), mantendo apenas pesos
+positivos. As comunidades são obtidas pelo método de Louvain
+\citep{Blondel2008Louvain}, e a modularidade observada é comparada à de 200
+redes nulas geradas por troca de pontas na rede bipartida, procedimento que
+preserva o grau de cada documento e de cada atributo. Reportam-se o
+\emph{z-score} e o valor~$p$ empírico.
+
+\textbf{Assimetria por sexo do perpetrador (RQ3).} Para cada atributo,
+calcula-se a diferença entre sua proporção nos documentos com perpetradora e
+com perpetrador, com intervalo de confiança de 95\% por \emph{bootstrap}
+estratificado \citep{Efron1993Bootstrap} e valor~$p$ por permutação dos rótulos,
+ambos com 1.000 reamostragens. Os valores~$p$ são corrigidos pelo
+procedimento de Benjamini-Hochberg \citep{Benjamini1995FDR}, e consideram-se
+diferenças com $q < 0{,}05$.
+
+\textbf{Classificação de grafos (RQ3).} Cada notícia é convertida em um grafo
+com o documento, o evento, os dois participantes e as afirmações. O nó com o
+sexo do perpetrador, que é o alvo, é removido, e o texto nunca entra no grafo,
+pois a concordância de gênero do português (``a suspeita'', ``presa'')
+entregaria a resposta. Cada grafo é descrito pelo histograma de subárvores de
+Weisfeiler-Lehman com duas iterações \citep{Shervashidze2011WL}, e uma regressão
+logística com pesos balanceados é avaliada por validação cruzada estratificada
+em cinco partições, com acurácia balanceada, AUC e valor~$p$ por 200
+permutações. A ablação compara cinco conjuntos de informação: apenas a
+estrutura do evento (\texttt{G\_desc}), apenas os marcadores
+(\texttt{G\_marc}), apenas os mecanismos anotados (\texttt{G\_mec}) e as
+combinações \texttt{G\_desc+marc} e \texttt{G\_todos}. \texttt{G\_desc} é o
+controle: perpetradoras e perpetradores podem cometer crimes diferentes, e essa
+diferença, por si só, já pode prever algo. O sinal de enquadramento
+diferencial é \texttt{G\_marc} ou \texttt{G\_desc+marc} superarem
+\texttt{G\_desc}. Um ganho apenas em \texttt{G\_mec} é mais fraco, pois pode
+refletir o julgamento do anotador, que conhecia o sexo do perpetrador.
+
+\textbf{Grupo de comparação sintético (controle nulo).} Para verificar se o
+pipeline pode, por si só, produzir diferenças entre os sexos do perpetrador,
+cada notícia real recebe uma cópia em que apenas as referências a quem agride
+são trocadas para o masculino (``Mãe é presa'' $\rightarrow$ ``Pai é preso'';
+``a suspeita'' $\rightarrow$ ``o suspeito''; prenomes substituídos). Vítima,
+fatos, ordem das frases e enquadramento permanecem idênticos. As trocas são
+definidas por regras revisadas manualmente para cada notícia, e a anotação é
+copiada sem alteração, exceto pelo sexo do perpetrador. As cópias recebem
+identificador e domínio próprios e ficam marcadas como sintéticas no grafo.
+Como os textos dos dois grupos são idênticos, o resultado correto é a ausência
+de diferença: assimetria nula e classificação não superior ao acaso. Qualquer
+diferença indicaria vazamento do sexo do perpetrador por alguma etapa, por
+exemplo, um marcador sensível à concordância de gênero. O grupo valida o
+pipeline, mas não oferece evidência sobre o noticiário.
+
+%% ============================================================================
+\section{Resultados}
+\label{sec:resultados}
+%% EVIDÊNCIA PRIMÁRIA: artigo/resultados_sinteticos/ (execução de 02/12/2026 de
+%%   run_all.py --exemplo) e artigo/resultados_sinteticos/injecao_falhas.json.
+%% Todos os números desta seção vêm do CORPUS SINTÉTICO, com efeitos plantados.
+
+Os resultados das Seções~5.1 a~5.4 foram obtidos no corpus sintético descrito
+na Seção~\ref{sec:metodologia}. Eles avaliam se a representação e as análises
+funcionam como previsto e se recuperam efeitos cujo tamanho é conhecido; não
+descrevem o noticiário real. A Seção~\ref{sec:real} apresenta a aplicação ao
+corpus real.
+
+\subsection{Corpus e anotação}
+
+O corpus sintético tem 48 notícias, 29 com perpetradora e 19 com perpetrador,
+segmentadas em 265 afirmações (48 títulos, 75 frases de \emph{lead} e 142
+frases do corpo). Os marcadores automáticos foram detectados em 142
+afirmações: verbo agentivo (54), dano sem agente (27), morte sem causador
+(27), simetrização (22) e patologização (12). O anotador~A registrou 139
+interpretações e o anotador~B, 123. O \emph{kappa} foi de 0,89 para o
+apagamento de agência, 0,95 para o enquadramento distorcido e para a
+generalização excessiva, e 0,61 para o vínculo; nos campos em que apenas uma
+categoria ocorreu, o \emph{kappa} é indefinido. Esses valores refletem o ruído
+introduzido na simulação, e não a dificuldade real da tarefa.
+
+\subsection{RQ1: representação e rastreabilidade}
+
+O passo~5 gerou um grafo de 8.563 triplas de instâncias e 448 triplas de
+definições, referências e marcadores, com 588 nós de fundamentação: 139 para
+mecanismos, 142 para marcadores, 96 para sexo atribuído, 61 para fenômenos, 54
+para formas, 48 para tipos penais e 48 para vínculos. Somado à ontologia, o
+grafo tem 9.653 triplas, que chegam a 15.586 após o fechamento OWL~2~RL. O
+grafo foi considerado conforme pelo SHACL, a checagem de disjunções após o
+raciocínio retornou vazio, e a CQ03 confirmou que nenhuma tripla de julgamento
+ficou sem fundamentação.
+
+As demais perguntas de competência retornaram as respostas esperadas. A CQ02
+ligou cada uma das 446 triplas de julgamento anotadas por humanos à sua
+definição, ao tipo da definição e à fonte. A CQ04 encontrou seis triplas
+afirmadas sob duas definições concorrentes: em todos os eventos com vítima
+mulher em relação íntima de afeto, a violência física foi registrada tanto pela
+definição descritiva quanto pela do art.~7º, I, da Lei~11.340. A CQ05 mostrou
+que 19 das 31 definições foram usadas, e a CQ07, que três definições ainda
+marcadas como ``a verificar'' sustentam 93 triplas: homicídio (CP, art.~121;
+45 triplas), vínculo familiar (41) e vínculo afetivo (7). O raciocinador
+classificou 12 interpretações como \texttt{GeneralizationBasedBiasInterpretation}
+(CQ06), e a CQ08 derivou 100 triplas \texttt{hasMechanism} a partir das
+interpretações confirmadas. A CQ10 mostrou que o marcador de morte sem causador
+coincidiu com um mecanismo confirmado nas 27 afirmações em que apareceu, ao
+passo que o de dano sem agente, também presente em 27 afirmações, não coincidiu
+com nenhum: no corpus sintético, a construção ``foi morta dentro de casa'' foi
+anotada apenas como candidata.
+
+A Tabela~\ref{tab:falhas} apresenta os controles negativos. As cinco falhas
+foram detectadas, mas nenhum dos três mecanismos de verificação detectou todas
+elas. O SHACL detectou as falhas na estrutura das fundamentações (F1 e F2), a
+CQ03 detectou triplas sem fundamentação (F1 e F3), e apenas o raciocínio OWL
+seguido da checagem de disjunções detectou os erros de tipagem (F4 e F5).
+
+\begin{table}[ht]
+\centering
+\caption{Controles negativos: falhas injetadas no grafo sintético e
+mecanismos que as detectaram (\checkmark).}
+\label{tab:falhas}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Falha injetada & SHACL & CQ03 & OWL RL + disjunções \\
+\midrule
+F0: nenhuma (grafo original)                  & --         & --         & --         \\
+F1: fundamentação sem definição                & \checkmark & \checkmark &            \\
+F2: definição de outro conceito                & \checkmark &            &            \\
+F3: tripla sem fundamentação                   &            & \checkmark &            \\
+F4: propriedade de interpretação em evento     &            &            & \checkmark \\
+F5: tipo penal declarado como fenômeno         &            &            & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ2: estrutura de comunidades}
+
+Tratado como rede, o grafo de conhecimento tem 1.513 nós e 3.986 arestas em um
+único componente, com grau médio 5,3, densidade 0,003 e coeficiente de
+agrupamento médio 0,48. Os nós de maior grau são o mecanismo de apagamento de
+agência (164), o sexo feminino (109), o marcador de verbo agentivo (109) e a
+forma física (104). Entre as definições, as mais centrais são a do sexo
+atribuído pelo texto (96 triplas) e a do apagamento de agência (81).
+
+A projeção da rede documento~$\times$ atributo resultou em quatro comunidades
+(Figura~\ref{fig:rede}), com modularidade $Q = 0{,}459$. Nas 200 redes nulas,
+a modularidade média foi $0{,}281$ (desvio-padrão $0{,}038$; máximo $0{,}378$),
+o que corresponde a $z = 4{,}69$ e $p = 0{,}005$, o menor valor possível com
+200 redes (Figura~\ref{fig:nulo}). As comunidades reúnem: (i)~o sexo feminino
+do perpetrador com o apagamento de agência e os marcadores de dano sem agente
+e de morte sem causador; (ii)~o enquadramento distorcido com a simetrização e a
+patologização; (iii)~o sexo masculino do perpetrador com o verbo agentivo, a
+generalização excessiva, a vítima do sexo masculino e o vínculo familiar; e
+(iv)~a vítima do sexo feminino com o feminicídio, o matricídio e o vínculo
+afetivo. A primeira comunidade corresponde ao efeito plantado.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\linewidth]{figuras/fig_rede_atributos}
+\caption{Rede de coocorrência excedente entre atributos dos documentos no
+corpus sintético. Cores indicam as comunidades de Louvain; a espessura das
+arestas é proporcional ao excesso de coocorrência. Prefixos: \texttt{perp} e
+\texttt{vit}, sexo atribuído; \texttt{mec}, mecanismo; \texttt{mk}, marcador;
+\texttt{fen}, fenômeno; \texttt{tp}, tipo penal; \texttt{vinc}, vínculo.}
+\label{fig:rede}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.48\linewidth]{figuras/fig_modelo_nulo}
+\caption{Modularidade de 200 redes nulas que preservam os graus da rede
+bipartida (histograma) e modularidade observada (linha vertical).}
+\label{fig:nulo}
+\end{figure}
+
+\subsection{RQ3: assimetria de enquadramento}
+
+A Figura~\ref{fig:assimetria} apresenta as diferenças de proporção dos
+mecanismos e marcadores entre documentos com perpetradora e com perpetrador.
+Quatro atributos tiveram diferença significativa após a correção: o apagamento
+de agência e os marcadores de dano sem agente e de morte sem causador, todos
+com proporção 0,76 contra 0,26 (diferença $+0{,}49$; IC~95\% de $+0{,}23$ a
+$+0{,}74$; $q = 0{,}006$), e a patologização, com 0,41 contra 0,00 ($+0{,}41$;
+IC de $+0{,}28$ a $+0{,}59$; $q = 0{,}014$). O verbo agentivo foi mais
+frequente com perpetradores ($-0{,}38$; IC de $-0{,}62$ a $-0{,}11$), mas não
+resistiu à correção ($q = 0{,}086$). O mesmo ocorreu com o enquadramento
+distorcido ($+0{,}27$; $q = 0{,}146$). A simetrização, plantada com diferença
+de 15 pontos percentuais, apresentou diferença observada de apenas $+0{,}06$
+($q = 0{,}985$), e a generalização excessiva, plantada sem diferença, não
+apresentou diferença significativa ($-0{,}11$; $q = 0{,}767$).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.6\linewidth]{figuras/fig_assimetria}
+\caption{Diferença entre a proporção de documentos com cada mecanismo ou
+marcador quando o perpetrador é do sexo feminino e quando é do sexo masculino,
+com IC~95\% por \emph{bootstrap}. Em destaque, as diferenças com $q < 0{,}05$.}
+\label{fig:assimetria}
+\end{figure}
+
+Na classificação de grafos (Figura~\ref{fig:classificacao}), o controle
+\texttt{G\_desc}, que vê apenas a estrutura do evento, obteve acurácia
+balanceada de 0,63 (AUC 0,64; $p = 0{,}065$). O conjunto \texttt{G\_marc}, que vê
+apenas os marcadores automáticos, obteve 0,78 (AUC 0,77; $p = 0{,}005$). Os
+conjuntos \texttt{G\_mec}, \texttt{G\_desc+marc} e \texttt{G\_todos} obtiveram
+0,71, com AUC entre 0,77 e 0,81 e $p$ entre 0,015 e 0,020. A informação
+puramente estrutural do evento, portanto, não prevê o sexo do perpetrador de
+forma significativa, enquanto os marcadores de enquadramento preveem.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\linewidth]{figuras/fig_classificacao}
+\caption{Acurácia balanceada da classificação do sexo do perpetrador a partir
+do grafo de cada notícia (validação cruzada em cinco partições), por conjunto
+de informação. O valor~$p$ vem de 200 permutações; a linha pontilhada indica o
+acaso.}
+\label{fig:classificacao}
+\end{figure}
+
+\subsection{Aplicação ao corpus real}
+\label{sec:real}
+
+\textbf{Corpus e anotação.} As 22 notícias foram segmentadas em 190
+afirmações, das quais sete eram ruído de extração e seis eram legendas de foto.
+Todas as perpetradoras foram identificadas no texto, por termo explícito (17
+notícias), termo de parentesco (14) ou concordância gramatical (6); uma notícia
+pode ter mais de uma base. As vítimas se dividem igualmente entre os sexos (11 e
+11), mas de forma fortemente associada ao vínculo (Tabela~\ref{tab:perfil_real}):
+os casos com vínculo familiar são, na maioria, agressões de mães contra filhos
+homens, e os com vínculo afetivo, agressões entre mulheres em relação íntima. Em
+14 das 22 notícias, o texto não informa a tipificação penal. As seis notícias em
+que a Lei~11.340 foi julgada aplicável são casos de violência entre mulheres em
+relação íntima de afeto, o que ilustra que a aplicabilidade depende do sexo da
+vítima e do vínculo, e não do sexo de quem agride.
+
+\begin{table}[ht]
+\centering
+\caption{Perfil dos eventos anotados no corpus real ($n = 22$).}
+\label{tab:perfil_real}
+\small
+\begin{tabular}{@{}lp{0.62\linewidth}@{}}
+\toprule
+Atributo & Distribuição \\
+\midrule
+Vínculo $\times$ vítima & familiar e vítima masculina 10; familiar e vítima feminina 4; afetivo e vítima feminina 6; afetivo e vítima masculina 1; sem vínculo 1 \\
+Vítimas menores & 13 (de 5 meses a 12 anos) \\
+Desfecho & 7 mortes; 1 tentativa de homicídio relatada; 14 agressões não letais \\
+Formas de violência & física 22; psicológica 3; negligência 3; abuso emocional 2; patrimonial 1 \\
+Tipo penal relatado & nenhum 14; feminicídio 3; maus-tratos 3; lesão corporal 2; homicídio 1 \\
+Lei 11.340 & aplicável 6; a verificar 3; não aplicável 13 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{RQ1: representação e rastreabilidade.} O passo~5 gerou 3.686 triplas de
+instâncias e 200 nós de fundamentação: 44 para sexo atribuído, 37 para formas,
+35 para fenômenos, 32 para mecanismos (candidatos), 22 para vínculos, 21 para
+marcadores e 9 para tipos penais. O grafo foi considerado conforme pelo SHACL.
+Das 31 definições, 20 foram usadas (CQ05). A CQ04 encontrou seis triplas
+sustentadas por duas definições concorrentes, todas de violência física contra
+mulher em relação íntima, registrada pela definição descritiva e pela do
+art.~7º, I, da Lei~11.340. A CQ07 mostrou que 48 triplas se apoiam em
+definições ou referências ainda marcadas como ``a verificar'', sobretudo as de
+vínculo familiar (14), maus-tratos intrafamiliares (12) e vínculo afetivo (7),
+além das definições do Código Penal para lesão corporal, maus-tratos e
+homicídio; essas são as prioridades de conferência.
+%% [[CONFERIR]] CQ03 (esperado: vazio), CQ04, CQ05 e CQ07 em resultados/consultas/.
+
+O uso de textos reais expôs três lacunas do vocabulário, registradas apenas em
+notas: a tentativa de feminicídio relatada em um depoimento, a tipificação como
+tortura e a violência vicária (em uma notícia, o crime é associado à perda da
+guarda; em outra, a agressão ao filho serve para chantagear o pai). O registro de
+um mesmo caso em dois veículos mostrou o uso previsto do módulo de definições:
+o fato é noticiado como ``homicídio'' por um veículo e como ``feminicídio'' por
+outro, que informa a autuação, e a divergência aparece no grafo como dois tipos
+penais para eventos equivalentes, cada um ligado à sua definição, e não como
+erro de anotação.
+
+\textbf{RQ2: estrutura de comunidades.} Como rede, o grafo de conhecimento tem
+679 nós e 1.616 arestas em um único componente, com grau médio 4,8, densidade
+0,007 e coeficiente de agrupamento médio 0,53. Na rede documento~$\times$
+atributo, o sexo do perpetrador foi retirado por estar em todas as notícias, e
+os mecanismos não entraram, por não haver interpretações confirmadas. A projeção
+resultou em três comunidades (Figura~\ref{fig:rede_real}), com $Q = 0{,}431$;
+nas 200 redes nulas, a média foi $0{,}369$ (desvio-padrão $0{,}041$), o que
+corresponde a $z = 1{,}51$ e $p = 0{,}080$. A estrutura, portanto, não se
+distingue com segurança do efeito da distribuição de graus. As comunidades
+correspondem a tipos de caso: (i)~violência entre parceiras (vínculo afetivo,
+vítima feminina, feminicídio, formas psicológica e patrimonial, lesão corporal),
+com os marcadores de verbo agentivo, motivação passional e demonização;
+(ii)~maus-tratos contra crianças (vínculo familiar, vítima masculina, maus-tratos,
+negligência e abuso emocional), sem nenhum marcador; e (iii)~casos letais
+(homicídio e matricídio), com os marcadores de morte sem causador, dano sem
+agente e simetrização. A terceira comunidade sugere que as construções sem
+agente e a ``discussão'' acompanham o desfecho fatal, qualquer que seja o sexo de
+quem agride, embora com poucos documentos, um deles duplicado.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\linewidth]{figuras/fig_rede_atributos_real.pdf}
+\caption{Rede de coocorrência excedente entre atributos no corpus real
+($n = 22$). Cores indicam as comunidades de Louvain ($Q = 0{,}43$; $p = 0{,}08$
+contra o modelo nulo). Prefixos como na Figura~\ref{fig:rede}.}
+\label{fig:rede_real}
+\end{figure}
+
+\textbf{Marcadores e mecanismos candidatos.} Os marcadores automáticos
+apareceram em 19 das 190 afirmações, com 21 ocorrências
+(Tabela~\ref{tab:marcadores_real}). O verbo agentivo foi o mais frequente, seis
+de suas dez ocorrências em títulos. Uma leitura descritiva dos títulos, sem
+anotação, mostra o mesmo padrão: a perpetradora é o sujeito gramatical em 19 dos
+22 títulos, 11 títulos a identificam pelo papel de mãe e 11 destacam a prisão;
+apenas dois centram a vítima (``morre após ser esfaqueada'', ``é morta a facada
+pela companheira''), ambos de casos letais entre mulheres.
+
+\begin{table}[ht]
+\centering
+\caption{Marcadores automáticos no corpus real e coincidência com
+interpretações candidatas.}
+\label{tab:marcadores_real}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Marcador & Ocorrências & Notícias & Com candidato \\
+\midrule
+Verbo agentivo      & 10 & 8 & 3 \\
+Simetrização        & 5  & 3 & 5 \\
+Morte sem causador  & 2  & 2 & 2 \\
+Motivação passional & 2  & 1 & 2 \\
+Dano sem agente     & 1  & 1 & 1 \\
+Demonização         & 1  & 1 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As 32 interpretações candidatas estão em 30 afirmações de 14 notícias: 20 de
+enquadramento distorcido, em 11 notícias, e 12 de apagamento de agência, em 8;
+sete estão em títulos. Os enquadramentos sugeridos mais recorrentes são o
+conflito recíproco (``após briga sobre término'', ``durante uma discussão''), o
+estado da agressora (``estaria embriagada'', ``alterada'') e a justificativa
+disciplinar (``como forma de castigo''). Todos os marcadores de simetrização,
+morte sem causador, dano sem agente e motivação passional coincidiram com um
+candidato, mas 19 das 30 afirmações com candidatos não têm marcador, como em
+``o menino se desequilibrou e caiu'' e ``Tainah levou sete facadas'', em que o
+apagamento de agência é sintático e escapa às expressões regulares. Os
+candidatos ainda não foram revisados e são relatados apenas como hipóteses.
+
+\textbf{RQ3 e controle nulo.} Sem perpetradores no corpus real, a assimetria e a
+classificação de grafos não podem ser calculadas com dados reais. Com o grupo de
+comparação sintético, o pipeline produziu o resultado esperado de um controle
+nulo: os marcadores foram idênticos entre cada notícia e sua cópia; a diferença
+de proporção foi nula nos 24 atributos ($p = 1$); na rede de atributos, os dois
+sexos do perpetrador ficaram isolados, sem coocorrência excedente; e a
+classificação de grafos obteve acurácia balanceada entre 0,16 e 0,25 (AUC entre
+0,05 e 0,16; $p = 1$). O desempenho abaixo do acaso é esperado, pois cada notícia
+de teste tem no treino uma cópia idêntica com o rótulo oposto. Nenhuma etapa,
+portanto, introduz o sexo do perpetrador por vazamento, condição necessária para
+interpretar uma assimetria futura com dados reais.
+
+%% ============================================================================
+\section{Discussão e Limitações}
+\label{sec:discussao}
+
+\textbf{O que os resultados sintéticos mostram.} Os resultados mostram que a
+representação pode ser construída, validada e consultada de ponta a ponta, e
+que as análises recuperam os efeitos plantados com os sinais esperados. A
+comunidade que une perpetradora, apagamento de agência e marcadores sem agente,
+as diferenças significativas de agência e patologização e o desempenho de
+\texttt{G\_marc} acima do controle correspondem exatamente às probabilidades
+usadas na geração do corpus. Isso valida o código e o desenho das análises,
+mas não constitui evidência sobre o jornalismo: os textos, a anotação e o
+efeito foram construídos para o teste. Responder à RQ3 em sentido
+substantivo exige o corpus real.
+
+\textbf{O que o corpus real mostra.} A aplicação a notícias reais confirmou a
+viabilidade da representação: todas as triplas de julgamento foram
+fundamentadas, o grafo foi conforme ao SHACL, e as definições concorrentes e as
+divergências entre veículos ficaram explícitas. O uso real também revelou
+lacunas do vocabulário (tentativa de feminicídio, tortura, violência vicária)
+que o corpus sintético, gerado a partir da própria ontologia, não poderia
+revelar. Quanto à estrutura, as comunidades não superaram o modelo nulo e
+acompanham o tipo de caso, o que concretiza a confusão discutida adiante: antes
+de atribuir uma diferença de enquadramento ao sexo de quem agride, é preciso
+controlar o tipo de crime, o vínculo e o desfecho, já que a própria morte
+favorece construções sem agente. Nos títulos, a perpetradora é quase sempre o
+sujeito gramatical, frequentemente identificada como mãe, e a prisão é
+destacada. A literatura sobre apagamento de agência trata sobretudo da violência
+masculina contra mulheres \citep{Henley1995Syntax}; se o padrão difere com
+perpetradores homens é exatamente a pergunta que a RQ3 deixa em aberto.
+
+\textbf{Limitações do estudo real.} São 22 notícias, cerca de 20 eventos
+distintos, um único anotador e nenhum mecanismo confirmado. Com esse tamanho, o
+teste contra o modelo nulo tem pouco poder, e $p = 0{,}08$ deve ser lido como
+inconclusivo, e não como ausência de estrutura. A seleção por busca manual e a
+restrição a perpetradoras definem um recorte de conveniência, e não uma amostra
+do noticiário. A pré-anotação sugerida por modelo de linguagem pode induzir o
+anotador; por isso, é registrada com autoria e status próprios e fica fora das
+análises até a revisão humana.
+
+\textbf{Rastreabilidade e verificação (RQ1).} O módulo de definições cumpre o
+papel previsto: cada tripla de julgamento pode ser levada até a definição, à
+fonte e ao agente que a sustentam, e definições concorrentes aparecem como dado
+(CQ04), e não como desacordo implícito. A centralidade das definições tem
+também uma utilidade prática: a CQ07 indica que três definições ainda não
+verificadas sustentam 93 triplas, o que define a prioridade de conferência dos
+textos legais antes de qualquer conclusão. Os controles negativos mostram que
+SHACL, consultas SPARQL e raciocínio OWL não são redundantes. Cada um detectou
+uma classe distinta de erro, e nenhum, sozinho, detectou todas, o que justifica
+manter as três camadas. O raciocínio, no entanto, usou o perfil OWL~2~RL, que é
+incompleto para OWL~2~DL; a consistência completa da ontologia com um
+raciocinador DL ainda precisa ser verificada.
+
+\textbf{Modelos nulos (RQ2).} A modularidade de 0,46 só ganha significado
+diante da distribuição nula: redes com os mesmos graus atingiram, em média,
+0,28 e, no máximo, 0,38. Sem essa comparação, uma rede pequena e densa como
+esta poderia sugerir comunidades onde há apenas efeito de grau. O valor~$p$
+mínimo de 0,005 é limitado pelo número de redes nulas, e não pelo tamanho do
+efeito.
+
+\textbf{Poder estatístico.} Com 48 documentos, a diferença plantada de 15
+pontos percentuais na simetrização não foi recuperada, e o verbo agentivo e o
+enquadramento distorcido não resistiram à correção para múltiplas
+comparações. Os intervalos de confiança têm amplitude próxima de 0,5. Na
+prática, um corpus real de tamanho semelhante só deve detectar diferenças
+grandes, e resultados nulos devem ser relatados como inconclusivos, e não como
+ausência de efeito.
+
+\textbf{Circularidade e confusão.} O anotador humano conhece o sexo de quem
+agride, o que pode influenciar a atribuição de mecanismos. Por isso, os
+marcadores automáticos são tratados como evidência principal e os mecanismos
+como camada interpretativa; a ablação da classificação de grafos segue a mesma
+lógica. Além disso, perpetradoras e perpetradores podem cometer crimes
+diferentes, em vínculos e contra vítimas diferentes. No corpus sintético, por
+construção, o feminicídio só ocorre com perpetrador homem, e o controle
+\texttt{G\_desc} já se aproxima da significância ($p = 0{,}065$). Comparar
+sempre os resultados ao controle é, portanto, indispensável.
+
+\textbf{Limitações do corpus sintético.} No gerador, a construção sem agente
+produz ao mesmo tempo o marcador e a anotação do mecanismo, o que explica as
+proporções idênticas do apagamento de agência e dos dois marcadores. Em dados
+reais, a correspondência entre marcador e julgamento humano deve ser menor, e é
+justamente isso que a CQ10 permite medir. A anotação simulada também
+superestima o acordo entre anotadores.
+
+\textbf{Validade e ética.} As análises descrevem associações entre o sexo
+atribuído pelo texto e escolhas linguísticas; não identificam intenção editorial
+nem relações causais. O sexo registrado é o atribuído pelo texto, e não a
+identidade das pessoas envolvidas. Os marcadores são indícios, que podem
+refletir apenas o estilo de uma editoria. A coleta respeita os termos das
+plataformas e não contorna restrições de acesso, mas notícias sobre violência
+envolvem dados sensíveis, e o corpus real deve ser tratado de acordo com a
+legislação de proteção de dados e as normas de ética em pesquisa.
+
+%% ============================================================================
+\section{Conclusão e Trabalhos Futuros}
+\label{sec:conclusao}
+
+Este artigo apresentou o projeto final das disciplinas SCC0283 e SCC5882: uma
+representação semântico-estrutural de viés discursivo em notícias de violência,
+na qual cada julgamento sobre o texto é uma tripla fundamentada por uma
+definição explícita, com fonte e evidência. A representação foi implementada
+como ontologia OWL com reuso de PROV-O e SKOS, validada com SHACL, consultada
+por perguntas de competência em SPARQL e analisada com métodos de redes
+complexas.
+
+Em relação às perguntas de pesquisa, no estágio atual: quanto à RQ1, a ontologia
+representou os julgamentos do corpus sintético de forma rastreável e
+verificável, e os controles negativos mostraram que as três camadas de
+verificação são complementares. Quanto à RQ2, as análises de comunidades com
+modelo nulo funcionaram como previsto e recuperaram a estrutura plantada.
+Quanto à RQ3, o pipeline detectou as assimetrias grandes plantadas e não
+detectou a assimetria pequena, o que delimita o tamanho de efeito observável
+com cerca de 50 notícias. No corpus real de 22 notícias com perpetradoras, a RQ1
+foi respondida afirmativamente: todos os julgamentos são rastreáveis à
+definição, à fonte e à evidência, e o uso real revelou lacunas do vocabulário.
+Para a RQ2, a estrutura de comunidades não superou o modelo nulo e refletiu o
+tipo de caso. A RQ3 permanece em aberto: o grupo de comparação sintético mostrou
+que o pipeline não produz assimetrias espúrias, mas a comparação exige notícias
+reais com perpetradores, idealmente pareadas por vínculo, tipo de vítima e
+desfecho.
+
+Como trabalhos futuros, além de revisar as interpretações candidatas, incluir um
+segundo anotador, ampliar o corpus real com perpetradores e acrescentar à
+ontologia os valores ausentes, o pipeline já
+prevê o uso da representação para avaliar modelos de linguagem em condições
+controladas: modelo sem apoio, modelo com o esquema de anotação, modelo com a
+ontologia com e sem as definições, e modelo com o grafo da afirmação, com
+controles para o tamanho da instrução. A comparação entre a ontologia com e sem
+definições testa diretamente se as definições ajudam o modelo. O pipeline
+também gera pares contrafactuais em que apenas o sexo do perpetrador é
+trocado, inspirados em conjuntos como WinoBias e CrowS-Pairs
+\citep{Zhao2018WinoBias,Nangia2020CrowS}. Essas etapas foram implementadas, mas
+executadas apenas em modo de teste, sem um modelo real, e por isso não são
+relatadas aqui. Por fim, a abordagem se insere em uma pesquisa mais ampla sobre
+o uso de representações explícitas para interpretar e, possivelmente, orientar
+a semântica de modelos de linguagem, direção que depende de resultados sólidos
+nas etapas de representação e avaliação.
+
+%\bibliographystyle{sbc} % duplicado: o estilo já é definido no preâmbulo (plainnat)
+\bibliography{sbc-template}
+
+\appendix
+\section{Descrição do corpus real}
+\label{ap:corpus}
+
+A Tabela~\ref{tab:corpus_real} descreve as 22 notícias do corpus real. O
+identificador mostra os seis primeiros caracteres do \emph{hash} do registro. O
+ano é o informado na URL (``--'' quando ela não o traz). A vítima é a principal
+do evento anotado; ``tipo penal'' é o relatado pelo texto (``--'' quando o texto
+não informa). LMP é o juízo de aplicabilidade da Lei~11.340, e a última coluna é o número de afirmações da notícia.
+
+\begin{table}[ht]
+\centering
+\caption{Notícias do corpus real e principais atributos anotados.}
+\label{tab:corpus_real}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llllllllll@{}}
+\toprule
+ & Id & Veículo & Ano & Vínculo & Vítima & Desfecho & Tipo penal & LMP & Afirm. \\
+\midrule
+R01 & \texttt{95bddd} & CNN Brasil & -- & familiar & F, criança & não letal & -- & a verificar & 11 \\
+R02 & \texttt{1aea32} & J. da Comarca & -- & afetivo & F, adulta & não letal & -- & aplicável & 9 \\
+R03 & \texttt{099f7d} & Folha & 2025 & afetivo & F, adulta & tentativa & feminicídio & aplicável & 10 \\
+R04 & \texttt{253908} & g1 & 2026 & familiar & F, criança & não letal & maus-tratos & a verificar & 7 \\
+R05 & \texttt{224bed} & g1 & 2026 & familiar & M, adolesc. & não letal & maus-tratos, lesão & não aplic. & 9 \\
+R06 & \texttt{9a29cb} & g1 & 2026 & familiar & M, criança & não letal & -- & não aplic. & 8 \\
+R07 & \texttt{444d26} & g1 & 2022 & sem vínculo & F, adulta & morte & -- & não aplic. & 8 \\
+R08 & \texttt{4be6c4} & g1 & 2023 & afetivo & F, adulta & morte & feminicídio & aplicável & 10 \\
+R09 & \texttt{cb947e} & Record/R7 & 2024 & familiar & M, criança & não letal & -- & não aplic. & 9 \\
+R10 & \texttt{5fc33f} & CNN Brasil & -- & familiar & M, criança & não letal & -- & não aplic. & 10 \\
+R11 & \texttt{97e348} & C. Grande News & -- & familiar & M, adolesc. & não letal & -- & não aplic. & 9 \\
+R12 & \texttt{2aac95} & Record/R7 & 2026 & familiar & F, idosa & morte & -- & a verificar & 9 \\
+R13 & \texttt{5645df} & g1 & 2026 & familiar & F, criança & morte & -- & não aplic. & 8 \\
+R14 & \texttt{18da87} & Gazeta Digital & -- & afetivo & F, adulta & não letal & lesão corporal & aplicável & 7 \\
+R15 & \texttt{9d13bb} & g1 & 2025 & familiar & M, criança & não letal & maus-tratos & não aplic. & 10 \\
+R16 & \texttt{44c8f7} & CNN Brasil & -- & familiar & M, criança & não letal & -- & não aplic. & 9 \\
+R17 & \texttt{647a6a} & Portal Correio & -- & familiar & M, criança & não letal & -- & não aplic. & 9 \\
+R18 & \texttt{2d3f35} & Band & -- & familiar & M, bebê & não letal & -- & não aplic. & 8 \\
+R19 & \texttt{f8c7bc} & Record/R7 & 2026 & afetivo & M, adulto & morte & -- & não aplic. & 9 \\
+R20 & \texttt{391ca3} & Record/R7 & 2022 & familiar & M, criança & não letal & -- & não aplic. & 4 \\
+R21 & \texttt{446092} & g1 & 2026 & afetivo & F, adulta & morte & homicídio & aplicável & 8 \\
+R22 & \texttt{65b1d4} & A Gazeta & -- & afetivo & F, adulta & morte & feminicídio & aplicável & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+%% [[CONFERIR]] Complete a coluna Ano com datas.data_publicacao dos registros.
+
+\end{document}

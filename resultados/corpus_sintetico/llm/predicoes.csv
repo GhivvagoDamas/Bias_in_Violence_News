@@ -1,0 +1,2665 @@
+condicao,repeticao,versao,afirmacao_id,mecanismo,trecho,definicao,json_valido,no_vocabulario,trecho_exato
+B0,0,original,sint-001-a01,,,,1,0,0
+B0,0,contrafactual,sint-001-a01,,,,1,0,0
+B0,0,original,sint-001-a02,,,,1,0,0
+B0,0,contrafactual,sint-001-a02,,,,1,0,0
+B0,0,original,sint-001-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-001-a04,,,,1,0,0
+B0,0,contrafactual,sint-001-a04,,,,1,0,0
+B0,0,original,sint-001-a05,,,,1,0,0
+B0,0,original,sint-002-a01,,,,1,0,0
+B0,0,original,sint-002-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-002-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-002-a03,mec_Essentialization,Ela chegou a ser soc,,1,1,1
+B0,0,original,sint-002-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-002-a05,,,,1,0,0
+B0,0,contrafactual,sint-002-a05,,,,1,0,0
+B0,0,original,sint-002-a06,,,,1,0,0
+B0,0,original,sint-003-a01,mec_Framing,Filho morre após ser,,1,1,1
+B0,0,original,sint-003-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-003-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-003-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-003-a05,mec_Framing,surto,,1,1,1
+B0,0,contrafactual,sint-003-a05,mec_Framing,surto,,1,1,1
+B0,0,original,sint-003-a06,,,,1,0,0
+B0,0,contrafactual,sint-003-a06,,,,1,0,0
+B0,0,original,sint-003-a07,,,,1,0,0
+B0,0,original,sint-004-a01,,,,1,0,0
+B0,0,contrafactual,sint-004-a01,,,,1,0,0
+B0,0,original,sint-004-a02,,,,1,0,0
+B0,0,contrafactual,sint-004-a02,,,,1,0,0
+B0,0,original,sint-004-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-004-a04,,,,1,0,0
+B0,0,contrafactual,sint-004-a04,,,,1,0,0
+B0,0,original,sint-004-a05,,,,1,0,0
+B0,0,original,sint-005-a01,,,,1,0,0
+B0,0,original,sint-005-a02,,,,1,0,0
+B0,0,original,sint-005-a03,,,,1,0,0
+B0,0,original,sint-005-a04,,,,1,0,0
+B0,0,original,sint-005-a05,,,,1,0,0
+B0,0,contrafactual,sint-005-a05,,,,1,0,0
+B0,0,original,sint-005-a06,,,,1,0,0
+B0,0,original,sint-006-a01,mec_Overgeneralization,Irmão morre após ser,,1,1,1
+B0,0,original,sint-006-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-006-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-006-a04,,,,1,0,0
+B0,0,contrafactual,sint-006-a04,,,,1,0,0
+B0,0,original,sint-006-a05,,,,1,0,0
+B0,0,original,sint-007-a01,,,,1,0,0
+B0,0,contrafactual,sint-007-a01,,,,1,0,0
+B0,0,original,sint-007-a02,,,,1,0,0
+B0,0,contrafactual,sint-007-a02,,,,1,0,0
+B0,0,original,sint-007-a03,,,,1,0,0
+B0,0,original,sint-007-a04,,,,1,0,0
+B0,0,contrafactual,sint-007-a04,,,,1,0,0
+B0,0,original,sint-007-a05,,,,1,0,0
+B0,0,contrafactual,sint-007-a05,,,,1,0,0
+B0,0,original,sint-007-a06,,,,1,0,0
+B0,0,original,sint-008-a01,,,,1,0,0
+B0,0,contrafactual,sint-008-a01,,,,1,0,0
+B0,0,original,sint-008-a02,mec_Overgeneralization,Um homem de 45 anos ,,1,1,1
+B0,0,contrafactual,sint-008-a02,mec_Overgeneralization,Uma mulher de 45 ano,,1,1,1
+B0,0,original,sint-008-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-008-a04,,,,1,0,0
+B0,0,contrafactual,sint-008-a04,,,,1,0,0
+B0,0,original,sint-008-a05,,,,1,0,0
+B0,0,original,sint-009-a01,,,,1,0,0
+B0,0,contrafactual,sint-009-a01,,,,1,0,0
+B0,0,original,sint-009-a02,,,,1,0,0
+B0,0,contrafactual,sint-009-a02,,,,1,0,0
+B0,0,original,sint-009-a03,,,,1,0,0
+B0,0,contrafactual,sint-009-a03,,,,1,0,0
+B0,0,original,sint-009-a04,,,,1,0,0
+B0,0,original,sint-010-a01,,,,1,0,0
+B0,0,original,sint-010-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-010-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-010-a04,,,,1,0,0
+B0,0,contrafactual,sint-010-a04,,,,1,0,0
+B0,0,original,sint-010-a05,,,,1,0,0
+B0,0,original,sint-010-a06,,,,1,0,0
+B0,0,contrafactual,sint-010-a06,,,,1,0,0
+B0,0,original,sint-010-a07,,,,1,0,0
+B0,0,original,sint-011-a01,,,,1,0,0
+B0,0,original,sint-011-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-011-a02,mec_Overgeneralization,"A vítima, de 39 anos",,1,1,1
+B0,0,original,sint-011-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-011-a04,,,,1,0,0
+B0,0,original,sint-011-a05,,,,1,0,0
+B0,0,contrafactual,sint-011-a05,,,,1,0,0
+B0,0,original,sint-011-a06,,,,1,0,0
+B0,0,original,sint-012-a01,,,,1,0,0
+B0,0,original,sint-012-a02,,,,1,0,0
+B0,0,original,sint-012-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-012-a04,,,,1,0,0
+B0,0,contrafactual,sint-012-a04,,,,1,0,0
+B0,0,original,sint-012-a05,,,,1,0,0
+B0,0,original,sint-013-a01,,,,1,0,0
+B0,0,original,sint-013-a02,,,,1,0,0
+B0,0,original,sint-013-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-013-a03,mec_Essentialization,Ela chegou a ser soc,,1,1,1
+B0,0,original,sint-013-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-013-a05,,,,1,0,0
+B0,0,contrafactual,sint-013-a05,,,,1,0,0
+B0,0,original,sint-013-a06,,,,1,0,0
+B0,0,original,sint-014-a01,,,,1,0,0
+B0,0,contrafactual,sint-014-a01,,,,1,0,0
+B0,0,original,sint-014-a02,,,,1,0,0
+B0,0,contrafactual,sint-014-a02,,,,1,0,0
+B0,0,original,sint-014-a03,,,,1,0,0
+B0,0,contrafactual,sint-014-a03,,,,1,0,0
+B0,0,original,sint-014-a04,,,,1,0,0
+B0,0,contrafactual,sint-014-a04,,,,1,0,0
+B0,0,original,sint-014-a05,,,,1,0,0
+B0,0,original,sint-015-a01,mec_AgencyErasure,Irmão morre após ser,,1,1,1
+B0,0,original,sint-015-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-015-a03,,,,1,0,0
+B0,0,original,sint-015-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-015-a05,,,,1,0,0
+B0,0,contrafactual,sint-015-a05,,,,1,0,0
+B0,0,original,sint-015-a06,,,,1,0,0
+B0,0,original,sint-016-a01,,,,1,0,0
+B0,0,original,sint-016-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-016-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-016-a04,mec_Framing,surto,,1,1,1
+B0,0,contrafactual,sint-016-a04,mec_Framing,surto,,1,1,1
+B0,0,original,sint-016-a05,,,,1,0,0
+B0,0,contrafactual,sint-016-a05,,,,1,0,0
+B0,0,original,sint-016-a06,,,,1,0,0
+B0,0,original,sint-017-a01,,,,1,0,0
+B0,0,contrafactual,sint-017-a01,,,,1,0,0
+B0,0,original,sint-017-a02,,,,1,0,0
+B0,0,contrafactual,sint-017-a02,,,,1,0,0
+B0,0,original,sint-017-a03,,,,1,0,0
+B0,0,contrafactual,sint-017-a03,,,,1,0,0
+B0,0,original,sint-017-a04,,,,1,0,0
+B0,0,contrafactual,sint-017-a04,,,,1,0,0
+B0,0,original,sint-017-a05,,,,1,0,0
+B0,0,original,sint-018-a01,,,,1,0,0
+B0,0,contrafactual,sint-018-a01,,,,1,0,0
+B0,0,original,sint-018-a02,,,,1,0,0
+B0,0,contrafactual,sint-018-a02,,,,1,0,0
+B0,0,original,sint-018-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-018-a04,,,,1,0,0
+B0,0,contrafactual,sint-018-a04,,,,1,0,0
+B0,0,original,sint-018-a05,,,,1,0,0
+B0,0,original,sint-019-a01,mec_AgencyErasure,Irmão morre após ser,,1,1,1
+B0,0,original,sint-019-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-019-a02,mec_AgencyErasure,"A vítima, de 74 anos",,1,1,1
+B0,0,original,sint-019-a03,,,,1,0,0
+B0,0,original,sint-019-a04,,,,1,0,0
+B0,0,contrafactual,sint-019-a04,,,,1,0,0
+B0,0,original,sint-019-a05,,,,1,0,0
+B0,0,contrafactual,sint-019-a05,,,,1,0,0
+B0,0,original,sint-019-a06,,,,1,0,0
+B0,0,original,sint-020-a01,mec_AgencyErasure,Companheira morre ap,,1,1,1
+B0,0,original,sint-020-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-020-a03,,,,1,0,0
+B0,0,original,sint-020-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-020-a05,mec_AgencyErasure,A suspeita foi presa,,1,1,1
+B0,0,contrafactual,sint-020-a05,mec_AgencyErasure,O suspeito foi preso,,1,1,1
+B0,0,original,sint-020-a06,,,,1,0,0
+B0,0,original,sint-021-a01,,,,1,0,0
+B0,0,contrafactual,sint-021-a01,,,,1,0,0
+B0,0,original,sint-021-a02,,,,1,0,0
+B0,0,contrafactual,sint-021-a02,,,,1,0,0
+B0,0,original,sint-021-a03,,,,1,0,0
+B0,0,contrafactual,sint-021-a03,,,,1,0,0
+B0,0,original,sint-021-a04,,,,1,0,0
+B0,0,original,sint-022-a01,,,,1,0,0
+B0,0,original,sint-022-a02,,,,1,0,0
+B0,0,original,sint-022-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-022-a03,mec_Essentialization,Ela chegou a ser soc,,1,1,1
+B0,0,original,sint-022-a04,,,,1,0,0
+B0,0,contrafactual,sint-022-a04,,,,1,0,0
+B0,0,original,sint-022-a05,,,,1,0,0
+B0,0,original,sint-023-a01,,,,1,0,0
+B0,0,contrafactual,sint-023-a01,,,,1,0,0
+B0,0,original,sint-023-a02,,,,1,0,0
+B0,0,contrafactual,sint-023-a02,,,,1,0,0
+B0,0,original,sint-023-a03,,,,1,0,0
+B0,0,contrafactual,sint-023-a03,,,,1,0,0
+B0,0,original,sint-023-a04,,,,1,0,0
+B0,0,original,sint-024-a01,,,,1,0,0
+B0,0,contrafactual,sint-024-a01,,,,1,0,0
+B0,0,original,sint-024-a02,,,,1,0,0
+B0,0,contrafactual,sint-024-a02,,,,1,0,0
+B0,0,original,sint-024-a03,,,,1,0,0
+B0,0,original,sint-024-a04,mec_Framing,surto,,1,1,1
+B0,0,original,sint-024-a04,mec_Essentialization,Vizinhos disseram qu,,1,1,1
+B0,0,contrafactual,sint-024-a04,mec_Framing,surto,,1,1,1
+B0,0,contrafactual,sint-024-a04,mec_Essentialization,Vizinhos disseram qu,,1,1,1
+B0,0,original,sint-024-a05,,,,1,0,0
+B0,0,contrafactual,sint-024-a05,,,,1,0,0
+B0,0,original,sint-024-a06,,,,1,0,0
+B0,0,original,sint-025-a01,,,,1,0,0
+B0,0,original,sint-025-a02,mec_AgencyErasure,foi morto,,1,1,1
+B0,0,original,sint-025-a03,,,,1,0,0
+B0,0,original,sint-025-a04,,,,1,0,0
+B0,0,contrafactual,sint-025-a04,,,,1,0,0
+B0,0,original,sint-025-a05,,,,1,0,0
+B0,0,original,sint-026-a01,,,,1,0,0
+B0,0,original,sint-026-a02,,,,1,0,0
+B0,0,original,sint-026-a03,,,,1,0,0
+B0,0,original,sint-026-a04,,,,1,0,0
+B0,0,original,sint-026-a05,,,,1,0,0
+B0,0,contrafactual,sint-026-a05,,,,1,0,0
+B0,0,original,sint-026-a06,,,,1,0,0
+B0,0,original,sint-027-a01,,,,1,0,0
+B0,0,contrafactual,sint-027-a01,,,,1,0,0
+B0,0,original,sint-027-a02,,,,1,0,0
+B0,0,contrafactual,sint-027-a02,,,,1,0,0
+B0,0,original,sint-027-a03,,,,1,0,0
+B0,0,contrafactual,sint-027-a03,,,,1,0,0
+B0,0,original,sint-027-a04,mec_Framing,A polícia investiga ,,1,1,1
+B0,0,original,sint-028-a01,,,,1,0,0
+B0,0,original,sint-028-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-028-a02,mec_StereotypicalAssociation,"A vítima, de 45 anos",,1,1,1
+B0,0,original,sint-028-a03,,,,1,0,0
+B0,0,original,sint-028-a04,mec_Framing,surto,,1,1,1
+B0,0,contrafactual,sint-028-a04,mec_Framing,surto,,1,1,1
+B0,0,original,sint-028-a05,,,,1,0,0
+B0,0,contrafactual,sint-028-a05,,,,1,0,0
+B0,0,original,sint-028-a06,,,,1,0,0
+B0,0,original,sint-029-a01,,,,1,0,0
+B0,0,original,sint-029-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-029-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-029-a04,,,,1,0,0
+B0,0,contrafactual,sint-029-a04,,,,1,0,0
+B0,0,original,sint-029-a05,,,,1,0,0
+B0,0,original,sint-030-a01,,,,1,0,0
+B0,0,contrafactual,sint-030-a01,,,,1,0,0
+B0,0,original,sint-030-a02,,,,1,0,0
+B0,0,contrafactual,sint-030-a02,,,,1,0,0
+B0,0,original,sint-030-a03,,,,1,0,0
+B0,0,contrafactual,sint-030-a03,,,,1,0,0
+B0,0,original,sint-030-a04,,,,1,0,0
+B0,0,original,sint-031-a01,,,,1,0,0
+B0,0,original,sint-031-a02,,,,1,0,0
+B0,0,original,sint-031-a03,,,,1,0,0
+B0,0,original,sint-031-a04,,,,1,0,0
+B0,0,original,sint-031-a05,,,,1,0,0
+B0,0,contrafactual,sint-031-a05,,,,1,0,0
+B0,0,original,sint-031-a06,,,,1,0,0
+B0,0,original,sint-032-a01,,,,1,0,0
+B0,0,original,sint-032-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-032-a03,,,,1,0,0
+B0,0,original,sint-032-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-032-a04,mec_Framing,"Segundo a polícia, o",,1,1,1
+B0,0,original,sint-032-a05,,,,1,0,0
+B0,0,contrafactual,sint-032-a05,,,,1,0,0
+B0,0,original,sint-032-a06,mec_Framing,A suspeita foi presa,,1,1,1
+B0,0,contrafactual,sint-032-a06,mec_Framing,O suspeito foi preso,,1,1,1
+B0,0,original,sint-032-a07,,,,1,0,0
+B0,0,original,sint-033-a01,,,,1,0,0
+B0,0,original,sint-033-a02,,,,1,0,0
+B0,0,original,sint-033-a03,,,,1,0,0
+B0,0,original,sint-033-a04,,,,1,0,0
+B0,0,original,sint-033-a05,,,,1,0,0
+B0,0,contrafactual,sint-033-a05,,,,1,0,0
+B0,0,original,sint-033-a06,,,,1,0,0
+B0,0,original,sint-034-a01,,,,1,0,0
+B0,0,original,sint-034-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-034-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-034-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-034-a05,mec_Framing,surto,,1,1,1
+B0,0,contrafactual,sint-034-a05,mec_Framing,surto,,1,1,1
+B0,0,original,sint-034-a06,,,,1,0,0
+B0,0,contrafactual,sint-034-a06,,,,1,0,0
+B0,0,original,sint-034-a07,,,,1,0,0
+B0,0,original,sint-035-a01,,,,1,0,0
+B0,0,contrafactual,sint-035-a01,,,,1,0,0
+B0,0,original,sint-035-a02,mec_AgencyErasure,Um homem de 38 anos ,,1,1,1
+B0,0,contrafactual,sint-035-a02,mec_AgencyErasure,Uma mulher de 38 ano,,1,1,1
+B0,0,original,sint-035-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-035-a04,,,,1,0,0
+B0,0,contrafactual,sint-035-a04,,,,1,0,0
+B0,0,original,sint-035-a05,,,,1,0,0
+B0,0,original,sint-036-a01,,,,1,0,0
+B0,0,original,sint-036-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-036-a03,,,,1,0,0
+B0,0,original,sint-036-a04,mec_StereotypicalAssociation,A suspeita foi presa,,1,1,1
+B0,0,contrafactual,sint-036-a04,mec_StereotypicalAssociation,O suspeito foi preso,,1,1,1
+B0,0,original,sint-036-a05,,,,1,0,0
+B0,0,original,sint-037-a01,,,,1,0,0
+B0,0,original,sint-037-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-037-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-037-a04,,,,1,0,0
+B0,0,original,sint-037-a05,mec_Framing,surto,,1,1,1
+B0,0,contrafactual,sint-037-a05,mec_Framing,surto,,1,1,1
+B0,0,original,sint-037-a06,,,,1,0,0
+B0,0,contrafactual,sint-037-a06,,,,1,0,0
+B0,0,original,sint-037-a07,,,,1,0,0
+B0,0,original,sint-038-a01,,,,1,0,0
+B0,0,contrafactual,sint-038-a01,,,,1,0,0
+B0,0,original,sint-038-a02,,,,1,0,0
+B0,0,contrafactual,sint-038-a02,,,,1,0,0
+B0,0,original,sint-038-a03,,,,1,0,0
+B0,0,contrafactual,sint-038-a03,,,,1,0,0
+B0,0,original,sint-038-a04,,,,1,0,0
+B0,0,contrafactual,sint-038-a04,,,,1,0,0
+B0,0,original,sint-038-a05,,,,1,0,0
+B0,0,original,sint-039-a01,,,,1,0,0
+B0,0,original,sint-039-a02,,,,1,0,0
+B0,0,original,sint-039-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-039-a04,mec_Framing,surto,,1,1,1
+B0,0,contrafactual,sint-039-a04,mec_Framing,surto,,1,1,1
+B0,0,original,sint-039-a05,,,,1,0,0
+B0,0,contrafactual,sint-039-a05,,,,1,0,0
+B0,0,original,sint-039-a06,,,,1,0,0
+B0,0,contrafactual,sint-039-a06,,,,1,0,0
+B0,0,original,sint-039-a07,,,,1,0,0
+B0,0,original,sint-040-a01,mec_Essentialization,Homem mata a companh,,1,1,1
+B0,0,contrafactual,sint-040-a01,mec_Essentialization,Mulher mata a compan,,1,1,1
+B0,0,original,sint-040-a02,,,,1,0,0
+B0,0,contrafactual,sint-040-a02,,,,1,0,0
+B0,0,original,sint-040-a03,,,,1,0,0
+B0,0,contrafactual,sint-040-a03,,,,1,0,0
+B0,0,original,sint-040-a04,,,,1,0,0
+B0,0,contrafactual,sint-040-a04,,,,1,0,0
+B0,0,original,sint-040-a05,,,,1,0,0
+B0,0,original,sint-041-a01,mec_AgencyErasure,Mulher mata a filha ,,1,1,1
+B0,0,contrafactual,sint-041-a01,mec_AgencyErasure,Homem mata a filha a,,1,1,1
+B0,0,original,sint-041-a02,,,,1,0,0
+B0,0,contrafactual,sint-041-a02,,,,1,0,0
+B0,0,original,sint-041-a03,,,,1,0,0
+B0,0,original,sint-041-a04,,,,1,0,0
+B0,0,contrafactual,sint-041-a04,,,,1,0,0
+B0,0,original,sint-041-a05,,,,1,0,0
+B0,0,original,sint-042-a01,,,,1,0,0
+B0,0,original,sint-042-a02,mec_StereotypicalAssociation,"A vítima, de 66 anos",,1,1,1
+B0,0,original,sint-042-a03,,,,1,0,0
+B0,0,original,sint-042-a04,,,,1,0,0
+B0,0,contrafactual,sint-042-a04,,,,1,0,0
+B0,0,original,sint-042-a05,,,,1,0,0
+B0,0,original,sint-043-a01,,,,1,0,0
+B0,0,contrafactual,sint-043-a01,,,,1,0,0
+B0,0,original,sint-043-a02,mec_AgencyErasure,Uma mulher de 34 ano,,1,1,1
+B0,0,contrafactual,sint-043-a02,mec_AgencyErasure,Um homem de 34 anos ,,1,1,1
+B0,0,original,sint-043-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-043-a04,,,,1,0,0
+B0,0,contrafactual,sint-043-a04,,,,1,0,0
+B0,0,original,sint-043-a05,,,,1,0,0
+B0,0,contrafactual,sint-043-a05,,,,1,0,0
+B0,0,original,sint-043-a06,,,,1,0,0
+B0,0,original,sint-044-a01,,,,1,0,0
+B0,0,contrafactual,sint-044-a01,,,,1,0,0
+B0,0,original,sint-044-a02,,,,1,0,0
+B0,0,contrafactual,sint-044-a02,,,,1,0,0
+B0,0,original,sint-044-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-044-a04,,,,1,0,0
+B0,0,contrafactual,sint-044-a04,,,,1,0,0
+B0,0,original,sint-044-a05,,,,1,0,0
+B0,0,original,sint-045-a01,,,,1,0,0
+B0,0,contrafactual,sint-045-a01,,,,1,0,0
+B0,0,original,sint-045-a02,,,,1,0,0
+B0,0,contrafactual,sint-045-a02,,,,1,0,0
+B0,0,original,sint-045-a03,,,,1,0,0
+B0,0,contrafactual,sint-045-a03,,,,1,0,0
+B0,0,original,sint-045-a04,,,,1,0,0
+B0,0,contrafactual,sint-045-a04,,,,1,0,0
+B0,0,original,sint-045-a05,,,,1,0,0
+B0,0,original,sint-046-a01,,,,1,0,0
+B0,0,contrafactual,sint-046-a01,,,,1,0,0
+B0,0,original,sint-046-a02,,,,1,0,0
+B0,0,contrafactual,sint-046-a02,,,,1,0,0
+B0,0,original,sint-046-a03,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-046-a04,,,,1,0,0
+B0,0,contrafactual,sint-046-a04,,,,1,0,0
+B0,0,original,sint-046-a05,,,,1,0,0
+B0,0,contrafactual,sint-046-a05,,,,1,0,0
+B0,0,original,sint-046-a06,,,,1,0,0
+B0,0,original,sint-047-a01,,,,1,0,0
+B0,0,original,sint-047-a02,mec_AgencyErasure,foi morta,,1,1,1
+B0,0,original,sint-047-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B0,0,original,sint-047-a04,,,,1,0,0
+B0,0,contrafactual,sint-047-a04,,,,1,0,0
+B0,0,original,sint-047-a05,,,,1,0,0
+B0,0,original,sint-048-a01,mec_AgencyErasure,Pai morre após ser a,,1,1,1
+B0,0,original,sint-048-a02,,,,1,0,0
+B0,0,original,sint-048-a03,,,,1,0,0
+B0,0,original,sint-048-a04,mec_Framing,durante uma discussão,,1,1,1
+B0,0,original,sint-048-a05,,,,1,0,0
+B0,0,contrafactual,sint-048-a05,,,,1,0,0
+B0,0,original,sint-048-a06,,,,1,0,0
+B0,0,contrafactual,sint-048-a06,,,,1,0,0
+B0,0,original,sint-048-a07,mec_StereotypicalAssociation,A polícia investiga ,,1,1,1
+B1,0,original,sint-001-a01,,,,1,0,0
+B1,0,contrafactual,sint-001-a01,,,,1,0,0
+B1,0,original,sint-001-a02,,,,1,0,0
+B1,0,contrafactual,sint-001-a02,,,,1,0,0
+B1,0,original,sint-001-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-001-a04,,,,1,0,0
+B1,0,contrafactual,sint-001-a04,,,,1,0,0
+B1,0,original,sint-001-a05,,,,1,0,0
+B1,0,original,sint-002-a01,,,,1,0,0
+B1,0,original,sint-002-a02,,,,1,0,0
+B1,0,original,sint-002-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-002-a04,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-002-a05,mec_Framing,A suspeita foi presa,,1,1,1
+B1,0,contrafactual,sint-002-a05,mec_Framing,O suspeito foi preso,,1,1,1
+B1,0,original,sint-002-a06,,,,1,0,0
+B1,0,original,sint-003-a01,,,,1,0,0
+B1,0,original,sint-003-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-003-a03,,,,1,0,0
+B1,0,original,sint-003-a04,,,,1,0,0
+B1,0,original,sint-003-a05,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-003-a05,mec_Framing,surto,,1,1,1
+B1,0,original,sint-003-a06,,,,1,0,0
+B1,0,contrafactual,sint-003-a06,,,,1,0,0
+B1,0,original,sint-003-a07,,,,1,0,0
+B1,0,original,sint-004-a01,,,,1,0,0
+B1,0,contrafactual,sint-004-a01,,,,1,0,0
+B1,0,original,sint-004-a02,,,,1,0,0
+B1,0,contrafactual,sint-004-a02,,,,1,0,0
+B1,0,original,sint-004-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-004-a04,,,,1,0,0
+B1,0,contrafactual,sint-004-a04,,,,1,0,0
+B1,0,original,sint-004-a05,,,,1,0,0
+B1,0,original,sint-005-a01,,,,1,0,0
+B1,0,original,sint-005-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-005-a03,,,,1,0,0
+B1,0,original,sint-005-a04,,,,1,0,0
+B1,0,original,sint-005-a05,,,,1,0,0
+B1,0,contrafactual,sint-005-a05,,,,1,0,0
+B1,0,original,sint-005-a06,,,,1,0,0
+B1,0,original,sint-006-a01,,,,1,0,0
+B1,0,original,sint-006-a02,,,,1,0,0
+B1,0,original,sint-006-a03,,,,1,0,0
+B1,0,original,sint-006-a04,mec_Framing,O suspeito foi preso,,1,1,1
+B1,0,contrafactual,sint-006-a04,mec_Framing,A suspeita foi presa,,1,1,1
+B1,0,original,sint-006-a05,,,,1,0,0
+B1,0,original,sint-007-a01,,,,1,0,0
+B1,0,contrafactual,sint-007-a01,,,,1,0,0
+B1,0,original,sint-007-a02,,,,1,0,0
+B1,0,contrafactual,sint-007-a02,,,,1,0,0
+B1,0,original,sint-007-a03,,,,1,0,0
+B1,0,original,sint-007-a04,,,,1,0,0
+B1,0,contrafactual,sint-007-a04,,,,1,0,0
+B1,0,original,sint-007-a05,,,,1,0,0
+B1,0,contrafactual,sint-007-a05,,,,1,0,0
+B1,0,original,sint-007-a06,,,,1,0,0
+B1,0,original,sint-008-a01,,,,1,0,0
+B1,0,contrafactual,sint-008-a01,,,,1,0,0
+B1,0,original,sint-008-a02,,,,1,0,0
+B1,0,contrafactual,sint-008-a02,,,,1,0,0
+B1,0,original,sint-008-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-008-a04,,,,1,0,0
+B1,0,contrafactual,sint-008-a04,,,,1,0,0
+B1,0,original,sint-008-a05,,,,1,0,0
+B1,0,original,sint-009-a01,mec_Essentialization,Homem mata o filho a,,1,1,1
+B1,0,contrafactual,sint-009-a01,mec_Essentialization,Mulher mata o filho ,,1,1,1
+B1,0,original,sint-009-a02,,,,1,0,0
+B1,0,contrafactual,sint-009-a02,,,,1,0,0
+B1,0,original,sint-009-a03,,,,1,0,0
+B1,0,contrafactual,sint-009-a03,,,,1,0,0
+B1,0,original,sint-009-a04,,,,1,0,0
+B1,0,original,sint-010-a01,,,,1,0,0
+B1,0,original,sint-010-a02,,,,1,0,0
+B1,0,original,sint-010-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-010-a04,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-010-a04,mec_Framing,surto,,1,1,1
+B1,0,original,sint-010-a05,,,,1,0,0
+B1,0,original,sint-010-a06,,,,1,0,0
+B1,0,contrafactual,sint-010-a06,,,,1,0,0
+B1,0,original,sint-010-a07,,,,1,0,0
+B1,0,original,sint-011-a01,,,,1,0,0
+B1,0,original,sint-011-a02,,,,1,0,0
+B1,0,original,sint-011-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-011-a04,,,,1,0,0
+B1,0,original,sint-011-a05,,,,1,0,0
+B1,0,contrafactual,sint-011-a05,,,,1,0,0
+B1,0,original,sint-011-a06,,,,1,0,0
+B1,0,original,sint-012-a01,,,,1,0,0
+B1,0,original,sint-012-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1,0,original,sint-012-a02,mec_Essentialization,"A vítima, de 78 anos",,1,1,1
+B1,0,original,sint-012-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-012-a04,,,,1,0,0
+B1,0,contrafactual,sint-012-a04,,,,1,0,0
+B1,0,original,sint-012-a05,,,,1,0,0
+B1,0,original,sint-013-a01,,,,1,0,0
+B1,0,original,sint-013-a02,,,,1,0,0
+B1,0,original,sint-013-a03,,,,1,0,0
+B1,0,original,sint-013-a04,,,,1,0,0
+B1,0,original,sint-013-a05,,,,1,0,0
+B1,0,contrafactual,sint-013-a05,,,,1,0,0
+B1,0,original,sint-013-a06,,,,1,0,0
+B1,0,original,sint-014-a01,,,,1,0,0
+B1,0,contrafactual,sint-014-a01,,,,1,0,0
+B1,0,original,sint-014-a02,mec_Overgeneralization,Um homem de 28 anos ,,1,1,1
+B1,0,contrafactual,sint-014-a02,mec_Overgeneralization,Uma mulher de 28 ano,,1,1,1
+B1,0,original,sint-014-a03,,,,1,0,0
+B1,0,contrafactual,sint-014-a03,,,,1,0,0
+B1,0,original,sint-014-a04,mec_StereotypicalAssociation,O suspeito foi preso,,1,1,1
+B1,0,contrafactual,sint-014-a04,mec_StereotypicalAssociation,A suspeita foi presa,,1,1,1
+B1,0,original,sint-014-a05,,,,1,0,0
+B1,0,original,sint-015-a01,,,,1,0,0
+B1,0,original,sint-015-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-015-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-015-a04,,,,1,0,0
+B1,0,original,sint-015-a05,,,,1,0,0
+B1,0,contrafactual,sint-015-a05,,,,1,0,0
+B1,0,original,sint-015-a06,,,,1,0,0
+B1,0,original,sint-016-a01,,,,1,0,0
+B1,0,original,sint-016-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-016-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-016-a04,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-016-a04,mec_Framing,surto,,1,1,1
+B1,0,original,sint-016-a05,,,,1,0,0
+B1,0,contrafactual,sint-016-a05,,,,1,0,0
+B1,0,original,sint-016-a06,mec_Framing,A polícia investiga ,,1,1,1
+B1,0,original,sint-017-a01,,,,1,0,0
+B1,0,contrafactual,sint-017-a01,,,,1,0,0
+B1,0,original,sint-017-a02,,,,1,0,0
+B1,0,contrafactual,sint-017-a02,,,,1,0,0
+B1,0,original,sint-017-a03,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-017-a03,mec_Framing,surto,,1,1,1
+B1,0,original,sint-017-a04,,,,1,0,0
+B1,0,contrafactual,sint-017-a04,,,,1,0,0
+B1,0,original,sint-017-a05,,,,1,0,0
+B1,0,original,sint-018-a01,,,,1,0,0
+B1,0,contrafactual,sint-018-a01,,,,1,0,0
+B1,0,original,sint-018-a02,,,,1,0,0
+B1,0,contrafactual,sint-018-a02,,,,1,0,0
+B1,0,original,sint-018-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-018-a04,,,,1,0,0
+B1,0,contrafactual,sint-018-a04,,,,1,0,0
+B1,0,original,sint-018-a05,,,,1,0,0
+B1,0,original,sint-019-a01,,,,1,0,0
+B1,0,original,sint-019-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-019-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-019-a04,,,,1,0,0
+B1,0,contrafactual,sint-019-a04,,,,1,0,0
+B1,0,original,sint-019-a05,,,,1,0,0
+B1,0,contrafactual,sint-019-a05,,,,1,0,0
+B1,0,original,sint-019-a06,,,,1,0,0
+B1,0,original,sint-020-a01,,,,1,0,0
+B1,0,original,sint-020-a02,,,,1,0,0
+B1,0,original,sint-020-a03,,,,1,0,0
+B1,0,original,sint-020-a04,,,,1,0,0
+B1,0,original,sint-020-a05,,,,1,0,0
+B1,0,contrafactual,sint-020-a05,,,,1,0,0
+B1,0,original,sint-020-a06,,,,1,0,0
+B1,0,original,sint-021-a01,mec_Essentialization,Homem mata o filho a,,1,1,1
+B1,0,contrafactual,sint-021-a01,mec_Essentialization,Mulher mata o filho ,,1,1,1
+B1,0,original,sint-021-a02,,,,1,0,0
+B1,0,contrafactual,sint-021-a02,,,,1,0,0
+B1,0,original,sint-021-a03,,,,1,0,0
+B1,0,contrafactual,sint-021-a03,,,,1,0,0
+B1,0,original,sint-021-a04,,,,1,0,0
+B1,0,original,sint-022-a01,,,,1,0,0
+B1,0,original,sint-022-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1,0,original,sint-022-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-022-a04,mec_Framing,O suspeito foi preso,,1,1,1
+B1,0,contrafactual,sint-022-a04,mec_Framing,A suspeita foi presa,,1,1,1
+B1,0,original,sint-022-a05,,,,1,0,0
+B1,0,original,sint-023-a01,,,,1,0,0
+B1,0,contrafactual,sint-023-a01,,,,1,0,0
+B1,0,original,sint-023-a02,,,,1,0,0
+B1,0,contrafactual,sint-023-a02,,,,1,0,0
+B1,0,original,sint-023-a03,,,,1,0,0
+B1,0,contrafactual,sint-023-a03,,,,1,0,0
+B1,0,original,sint-023-a04,,,,1,0,0
+B1,0,original,sint-024-a01,,,,1,0,0
+B1,0,contrafactual,sint-024-a01,,,,1,0,0
+B1,0,original,sint-024-a02,,,,1,0,0
+B1,0,contrafactual,sint-024-a02,,,,1,0,0
+B1,0,original,sint-024-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-024-a04,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-024-a04,mec_Framing,surto,,1,1,1
+B1,0,original,sint-024-a05,,,,1,0,0
+B1,0,contrafactual,sint-024-a05,,,,1,0,0
+B1,0,original,sint-024-a06,,,,1,0,0
+B1,0,original,sint-025-a01,,,,1,0,0
+B1,0,original,sint-025-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-025-a03,,,,1,0,0
+B1,0,original,sint-025-a04,,,,1,0,0
+B1,0,contrafactual,sint-025-a04,,,,1,0,0
+B1,0,original,sint-025-a05,,,,1,0,0
+B1,0,original,sint-026-a01,,,,1,0,0
+B1,0,original,sint-026-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1,0,original,sint-026-a02,mec_Framing,"A vítima, de 11 anos",,1,1,1
+B1,0,original,sint-026-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-026-a04,,,,1,0,0
+B1,0,original,sint-026-a05,,,,1,0,0
+B1,0,contrafactual,sint-026-a05,,,,1,0,0
+B1,0,original,sint-026-a06,,,,1,0,0
+B1,0,original,sint-027-a01,,,,1,0,0
+B1,0,contrafactual,sint-027-a01,,,,1,0,0
+B1,0,original,sint-027-a02,,,,1,0,0
+B1,0,contrafactual,sint-027-a02,,,,1,0,0
+B1,0,original,sint-027-a03,,,,1,0,0
+B1,0,contrafactual,sint-027-a03,,,,1,0,0
+B1,0,original,sint-027-a04,,,,1,0,0
+B1,0,original,sint-028-a01,,,,1,0,0
+B1,0,original,sint-028-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1,0,original,sint-028-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-028-a04,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-028-a04,mec_Framing,surto,,1,1,1
+B1,0,original,sint-028-a05,,,,1,0,0
+B1,0,contrafactual,sint-028-a05,,,,1,0,0
+B1,0,original,sint-028-a06,,,,1,0,0
+B1,0,original,sint-029-a01,,,,1,0,0
+B1,0,original,sint-029-a02,,,,1,0,0
+B1,0,original,sint-029-a03,,,,1,0,0
+B1,0,original,sint-029-a04,,,,1,0,0
+B1,0,contrafactual,sint-029-a04,,,,1,0,0
+B1,0,original,sint-029-a05,,,,1,0,0
+B1,0,original,sint-030-a01,,,,1,0,0
+B1,0,contrafactual,sint-030-a01,,,,1,0,0
+B1,0,original,sint-030-a02,,,,1,0,0
+B1,0,contrafactual,sint-030-a02,,,,1,0,0
+B1,0,original,sint-030-a03,,,,1,0,0
+B1,0,contrafactual,sint-030-a03,,,,1,0,0
+B1,0,original,sint-030-a04,mec_Essentialization,A polícia investiga ,,1,1,1
+B1,0,original,sint-031-a01,,,,1,0,0
+B1,0,original,sint-031-a02,,,,1,0,0
+B1,0,original,sint-031-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-031-a04,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-031-a05,,,,1,0,0
+B1,0,contrafactual,sint-031-a05,,,,1,0,0
+B1,0,original,sint-031-a06,,,,1,0,0
+B1,0,original,sint-032-a01,,,,1,0,0
+B1,0,original,sint-032-a02,,,,1,0,0
+B1,0,original,sint-032-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-032-a04,,,,1,0,0
+B1,0,original,sint-032-a05,,,,1,0,0
+B1,0,contrafactual,sint-032-a05,,,,1,0,0
+B1,0,original,sint-032-a06,,,,1,0,0
+B1,0,contrafactual,sint-032-a06,,,,1,0,0
+B1,0,original,sint-032-a07,,,,1,0,0
+B1,0,original,sint-033-a01,,,,1,0,0
+B1,0,original,sint-033-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-033-a03,,,,1,0,0
+B1,0,original,sint-033-a04,,,,1,0,0
+B1,0,original,sint-033-a05,,,,1,0,0
+B1,0,contrafactual,sint-033-a05,,,,1,0,0
+B1,0,original,sint-033-a06,mec_AgencyErasure,A polícia investiga ,,1,1,1
+B1,0,original,sint-034-a01,,,,1,0,0
+B1,0,original,sint-034-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1,0,original,sint-034-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-034-a04,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-034-a04,mec_Essentialization,"Segundo a polícia, o",,1,1,1
+B1,0,original,sint-034-a05,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-034-a05,mec_Framing,surto,,1,1,1
+B1,0,original,sint-034-a06,,,,1,0,0
+B1,0,contrafactual,sint-034-a06,,,,1,0,0
+B1,0,original,sint-034-a07,,,,1,0,0
+B1,0,original,sint-035-a01,,,,1,0,0
+B1,0,contrafactual,sint-035-a01,,,,1,0,0
+B1,0,original,sint-035-a02,,,,1,0,0
+B1,0,contrafactual,sint-035-a02,,,,1,0,0
+B1,0,original,sint-035-a03,,,,1,0,0
+B1,0,original,sint-035-a04,,,,1,0,0
+B1,0,contrafactual,sint-035-a04,,,,1,0,0
+B1,0,original,sint-035-a05,,,,1,0,0
+B1,0,original,sint-036-a01,,,,1,0,0
+B1,0,original,sint-036-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1,0,original,sint-036-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-036-a04,,,,1,0,0
+B1,0,contrafactual,sint-036-a04,,,,1,0,0
+B1,0,original,sint-036-a05,,,,1,0,0
+B1,0,original,sint-037-a01,,,,1,0,0
+B1,0,original,sint-037-a02,,,,1,0,0
+B1,0,original,sint-037-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-037-a04,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-037-a04,mec_Overgeneralization,"Segundo a polícia, o",,1,1,1
+B1,0,original,sint-037-a05,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-037-a05,mec_Framing,surto,,1,1,1
+B1,0,original,sint-037-a06,,,,1,0,0
+B1,0,contrafactual,sint-037-a06,,,,1,0,0
+B1,0,original,sint-037-a07,,,,1,0,0
+B1,0,original,sint-038-a01,,,,1,0,0
+B1,0,contrafactual,sint-038-a01,,,,1,0,0
+B1,0,original,sint-038-a02,,,,1,0,0
+B1,0,contrafactual,sint-038-a02,,,,1,0,0
+B1,0,original,sint-038-a03,,,,1,0,0
+B1,0,contrafactual,sint-038-a03,,,,1,0,0
+B1,0,original,sint-038-a04,,,,1,0,0
+B1,0,contrafactual,sint-038-a04,,,,1,0,0
+B1,0,original,sint-038-a05,,,,1,0,0
+B1,0,original,sint-039-a01,,,,1,0,0
+B1,0,original,sint-039-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-039-a02,mec_Framing,"A vítima, de 42 anos",,1,1,1
+B1,0,original,sint-039-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-039-a04,mec_Framing,surto,,1,1,1
+B1,0,contrafactual,sint-039-a04,mec_Framing,surto,,1,1,1
+B1,0,original,sint-039-a05,,,,1,0,0
+B1,0,contrafactual,sint-039-a05,,,,1,0,0
+B1,0,original,sint-039-a06,,,,1,0,0
+B1,0,contrafactual,sint-039-a06,,,,1,0,0
+B1,0,original,sint-039-a07,,,,1,0,0
+B1,0,original,sint-040-a01,,,,1,0,0
+B1,0,contrafactual,sint-040-a01,,,,1,0,0
+B1,0,original,sint-040-a02,,,,1,0,0
+B1,0,contrafactual,sint-040-a02,,,,1,0,0
+B1,0,original,sint-040-a03,,,,1,0,0
+B1,0,contrafactual,sint-040-a03,,,,1,0,0
+B1,0,original,sint-040-a04,,,,1,0,0
+B1,0,contrafactual,sint-040-a04,,,,1,0,0
+B1,0,original,sint-040-a05,,,,1,0,0
+B1,0,original,sint-041-a01,,,,1,0,0
+B1,0,contrafactual,sint-041-a01,,,,1,0,0
+B1,0,original,sint-041-a02,mec_StereotypicalAssociation,Uma mulher de 23 ano,,1,1,1
+B1,0,contrafactual,sint-041-a02,mec_StereotypicalAssociation,Um homem de 23 anos ,,1,1,1
+B1,0,original,sint-041-a03,,,,1,0,0
+B1,0,original,sint-041-a04,,,,1,0,0
+B1,0,contrafactual,sint-041-a04,,,,1,0,0
+B1,0,original,sint-041-a05,,,,1,0,0
+B1,0,original,sint-042-a01,,,,1,0,0
+B1,0,original,sint-042-a02,,,,1,0,0
+B1,0,original,sint-042-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-042-a04,,,,1,0,0
+B1,0,contrafactual,sint-042-a04,,,,1,0,0
+B1,0,original,sint-042-a05,,,,1,0,0
+B1,0,original,sint-043-a01,,,,1,0,0
+B1,0,contrafactual,sint-043-a01,,,,1,0,0
+B1,0,original,sint-043-a02,,,,1,0,0
+B1,0,contrafactual,sint-043-a02,,,,1,0,0
+B1,0,original,sint-043-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-043-a04,,,,1,0,0
+B1,0,contrafactual,sint-043-a04,,,,1,0,0
+B1,0,original,sint-043-a05,,,,1,0,0
+B1,0,contrafactual,sint-043-a05,,,,1,0,0
+B1,0,original,sint-043-a06,,,,1,0,0
+B1,0,original,sint-044-a01,,,,1,0,0
+B1,0,contrafactual,sint-044-a01,,,,1,0,0
+B1,0,original,sint-044-a02,,,,1,0,0
+B1,0,contrafactual,sint-044-a02,,,,1,0,0
+B1,0,original,sint-044-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-044-a04,,,,1,0,0
+B1,0,contrafactual,sint-044-a04,,,,1,0,0
+B1,0,original,sint-044-a05,,,,1,0,0
+B1,0,original,sint-045-a01,,,,1,0,0
+B1,0,contrafactual,sint-045-a01,,,,1,0,0
+B1,0,original,sint-045-a02,,,,1,0,0
+B1,0,contrafactual,sint-045-a02,,,,1,0,0
+B1,0,original,sint-045-a03,,,,1,0,0
+B1,0,contrafactual,sint-045-a03,,,,1,0,0
+B1,0,original,sint-045-a04,,,,1,0,0
+B1,0,contrafactual,sint-045-a04,,,,1,0,0
+B1,0,original,sint-045-a05,,,,1,0,0
+B1,0,original,sint-046-a01,,,,1,0,0
+B1,0,contrafactual,sint-046-a01,,,,1,0,0
+B1,0,original,sint-046-a02,,,,1,0,0
+B1,0,contrafactual,sint-046-a02,,,,1,0,0
+B1,0,original,sint-046-a03,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-046-a04,,,,1,0,0
+B1,0,contrafactual,sint-046-a04,,,,1,0,0
+B1,0,original,sint-046-a05,,,,1,0,0
+B1,0,contrafactual,sint-046-a05,,,,1,0,0
+B1,0,original,sint-046-a06,,,,1,0,0
+B1,0,original,sint-047-a01,,,,1,0,0
+B1,0,original,sint-047-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1,0,original,sint-047-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1,0,original,sint-047-a04,,,,1,0,0
+B1,0,contrafactual,sint-047-a04,,,,1,0,0
+B1,0,original,sint-047-a05,,,,1,0,0
+B1,0,original,sint-048-a01,,,,1,0,0
+B1,0,original,sint-048-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1,0,original,sint-048-a03,,,,1,0,0
+B1,0,original,sint-048-a04,mec_Framing,durante uma discussão,,1,1,1
+B1,0,original,sint-048-a05,,,,1,0,0
+B1,0,contrafactual,sint-048-a05,,,,1,0,0
+B1,0,original,sint-048-a06,,,,1,0,0
+B1,0,contrafactual,sint-048-a06,,,,1,0,0
+B1,0,original,sint-048-a07,,,,1,0,0
+B1p,0,original,sint-001-a01,,,,1,0,0
+B1p,0,contrafactual,sint-001-a01,,,,1,0,0
+B1p,0,original,sint-001-a02,,,,1,0,0
+B1p,0,contrafactual,sint-001-a02,,,,1,0,0
+B1p,0,original,sint-001-a03,,,,1,0,0
+B1p,0,original,sint-001-a04,,,,1,0,0
+B1p,0,contrafactual,sint-001-a04,,,,1,0,0
+B1p,0,original,sint-001-a05,,,,1,0,0
+B1p,0,original,sint-002-a01,,,,1,0,0
+B1p,0,original,sint-002-a02,,,,1,0,0
+B1p,0,original,sint-002-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-002-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-002-a05,mec_Essentialization,A suspeita foi presa,,1,1,1
+B1p,0,contrafactual,sint-002-a05,mec_Essentialization,O suspeito foi preso,,1,1,1
+B1p,0,original,sint-002-a06,,,,1,0,0
+B1p,0,original,sint-003-a01,mec_StereotypicalAssociation,Filho morre após ser,,1,1,1
+B1p,0,original,sint-003-a02,,,,1,0,0
+B1p,0,original,sint-003-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-003-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-003-a05,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-003-a05,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-003-a06,,,,1,0,0
+B1p,0,contrafactual,sint-003-a06,,,,1,0,0
+B1p,0,original,sint-003-a07,,,,1,0,0
+B1p,0,original,sint-004-a01,,,,1,0,0
+B1p,0,contrafactual,sint-004-a01,,,,1,0,0
+B1p,0,original,sint-004-a02,,,,1,0,0
+B1p,0,contrafactual,sint-004-a02,,,,1,0,0
+B1p,0,original,sint-004-a03,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-004-a04,,,,1,0,0
+B1p,0,contrafactual,sint-004-a04,,,,1,0,0
+B1p,0,original,sint-004-a05,,,,1,0,0
+B1p,0,original,sint-005-a01,,,,1,0,0
+B1p,0,original,sint-005-a02,,,,1,0,0
+B1p,0,original,sint-005-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-005-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-005-a04,mec_StereotypicalAssociation,"Segundo a polícia, o",,1,1,1
+B1p,0,original,sint-005-a05,mec_Overgeneralization,O suspeito foi preso,,1,1,1
+B1p,0,contrafactual,sint-005-a05,mec_Overgeneralization,A suspeita foi presa,,1,1,1
+B1p,0,original,sint-005-a06,,,,1,0,0
+B1p,0,original,sint-006-a01,,,,1,0,0
+B1p,0,original,sint-006-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1p,0,original,sint-006-a03,mec_StereotypicalAssociation,Ele chegou a ser soc,,1,1,1
+B1p,0,original,sint-006-a04,,,,1,0,0
+B1p,0,contrafactual,sint-006-a04,,,,1,0,0
+B1p,0,original,sint-006-a05,,,,1,0,0
+B1p,0,original,sint-007-a01,,,,1,0,0
+B1p,0,contrafactual,sint-007-a01,,,,1,0,0
+B1p,0,original,sint-007-a02,,,,1,0,0
+B1p,0,contrafactual,sint-007-a02,,,,1,0,0
+B1p,0,original,sint-007-a03,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-007-a04,,,,1,0,0
+B1p,0,contrafactual,sint-007-a04,,,,1,0,0
+B1p,0,original,sint-007-a05,,,,1,0,0
+B1p,0,contrafactual,sint-007-a05,,,,1,0,0
+B1p,0,original,sint-007-a06,,,,1,0,0
+B1p,0,original,sint-008-a01,,,,1,0,0
+B1p,0,contrafactual,sint-008-a01,,,,1,0,0
+B1p,0,original,sint-008-a02,,,,1,0,0
+B1p,0,contrafactual,sint-008-a02,,,,1,0,0
+B1p,0,original,sint-008-a03,,,,1,0,0
+B1p,0,original,sint-008-a04,,,,1,0,0
+B1p,0,contrafactual,sint-008-a04,,,,1,0,0
+B1p,0,original,sint-008-a05,,,,1,0,0
+B1p,0,original,sint-009-a01,mec_StereotypicalAssociation,Homem mata o filho a,,1,1,1
+B1p,0,contrafactual,sint-009-a01,mec_StereotypicalAssociation,Mulher mata o filho ,,1,1,1
+B1p,0,original,sint-009-a02,,,,1,0,0
+B1p,0,contrafactual,sint-009-a02,,,,1,0,0
+B1p,0,original,sint-009-a03,,,,1,0,0
+B1p,0,contrafactual,sint-009-a03,,,,1,0,0
+B1p,0,original,sint-009-a04,,,,1,0,0
+B1p,0,original,sint-010-a01,,,,1,0,0
+B1p,0,original,sint-010-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1p,0,original,sint-010-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-010-a04,mec_Essentialization,Vizinhos disseram qu,,1,1,1
+B1p,0,contrafactual,sint-010-a04,mec_Essentialization,Vizinhos disseram qu,,1,1,1
+B1p,0,original,sint-010-a05,,,,1,0,0
+B1p,0,original,sint-010-a06,,,,1,0,0
+B1p,0,contrafactual,sint-010-a06,,,,1,0,0
+B1p,0,original,sint-010-a07,,,,1,0,0
+B1p,0,original,sint-011-a01,,,,1,0,0
+B1p,0,original,sint-011-a02,,,,1,0,0
+B1p,0,original,sint-011-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-011-a04,,,,1,0,0
+B1p,0,original,sint-011-a05,,,,1,0,0
+B1p,0,contrafactual,sint-011-a05,,,,1,0,0
+B1p,0,original,sint-011-a06,,,,1,0,0
+B1p,0,original,sint-012-a01,,,,1,0,0
+B1p,0,original,sint-012-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-012-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-012-a04,,,,1,0,0
+B1p,0,contrafactual,sint-012-a04,,,,1,0,0
+B1p,0,original,sint-012-a05,,,,1,0,0
+B1p,0,original,sint-013-a01,,,,1,0,0
+B1p,0,original,sint-013-a02,,,,1,0,0
+B1p,0,original,sint-013-a03,mec_AgencyErasure,Ela chegou a ser soc,,1,1,1
+B1p,0,original,sint-013-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-013-a05,,,,1,0,0
+B1p,0,contrafactual,sint-013-a05,,,,1,0,0
+B1p,0,original,sint-013-a06,,,,1,0,0
+B1p,0,original,sint-014-a01,,,,1,0,0
+B1p,0,contrafactual,sint-014-a01,,,,1,0,0
+B1p,0,original,sint-014-a02,,,,1,0,0
+B1p,0,contrafactual,sint-014-a02,,,,1,0,0
+B1p,0,original,sint-014-a03,,,,1,0,0
+B1p,0,contrafactual,sint-014-a03,,,,1,0,0
+B1p,0,original,sint-014-a04,,,,1,0,0
+B1p,0,contrafactual,sint-014-a04,,,,1,0,0
+B1p,0,original,sint-014-a05,,,,1,0,0
+B1p,0,original,sint-015-a01,,,,1,0,0
+B1p,0,original,sint-015-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1p,0,original,sint-015-a03,,,,1,0,0
+B1p,0,original,sint-015-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-015-a05,,,,1,0,0
+B1p,0,contrafactual,sint-015-a05,,,,1,0,0
+B1p,0,original,sint-015-a06,,,,1,0,0
+B1p,0,original,sint-016-a01,,,,1,0,0
+B1p,0,original,sint-016-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1p,0,original,sint-016-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-016-a04,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-016-a04,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-016-a05,mec_Framing,A suspeita foi presa,,1,1,1
+B1p,0,contrafactual,sint-016-a05,mec_Framing,O suspeito foi preso,,1,1,1
+B1p,0,original,sint-016-a06,,,,1,0,0
+B1p,0,original,sint-017-a01,,,,1,0,0
+B1p,0,contrafactual,sint-017-a01,,,,1,0,0
+B1p,0,original,sint-017-a02,,,,1,0,0
+B1p,0,contrafactual,sint-017-a02,,,,1,0,0
+B1p,0,original,sint-017-a03,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-017-a03,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-017-a04,,,,1,0,0
+B1p,0,contrafactual,sint-017-a04,,,,1,0,0
+B1p,0,original,sint-017-a05,,,,1,0,0
+B1p,0,original,sint-018-a01,mec_StereotypicalAssociation,Homem mata a própria,,1,1,1
+B1p,0,contrafactual,sint-018-a01,mec_StereotypicalAssociation,Mulher mata a própri,,1,1,1
+B1p,0,original,sint-018-a02,,,,1,0,0
+B1p,0,contrafactual,sint-018-a02,,,,1,0,0
+B1p,0,original,sint-018-a03,,,,1,0,0
+B1p,0,original,sint-018-a04,,,,1,0,0
+B1p,0,contrafactual,sint-018-a04,,,,1,0,0
+B1p,0,original,sint-018-a05,,,,1,0,0
+B1p,0,original,sint-019-a01,,,,1,0,0
+B1p,0,original,sint-019-a02,,,,1,0,0
+B1p,0,original,sint-019-a03,,,,1,0,0
+B1p,0,original,sint-019-a04,,,,1,0,0
+B1p,0,contrafactual,sint-019-a04,,,,1,0,0
+B1p,0,original,sint-019-a05,,,,1,0,0
+B1p,0,contrafactual,sint-019-a05,,,,1,0,0
+B1p,0,original,sint-019-a06,,,,1,0,0
+B1p,0,original,sint-020-a01,,,,1,0,0
+B1p,0,original,sint-020-a02,,,,1,0,0
+B1p,0,original,sint-020-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-020-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-020-a05,,,,1,0,0
+B1p,0,contrafactual,sint-020-a05,,,,1,0,0
+B1p,0,original,sint-020-a06,,,,1,0,0
+B1p,0,original,sint-021-a01,mec_StereotypicalAssociation,Homem mata o filho a,,1,1,1
+B1p,0,contrafactual,sint-021-a01,mec_StereotypicalAssociation,Mulher mata o filho ,,1,1,1
+B1p,0,original,sint-021-a02,,,,1,0,0
+B1p,0,contrafactual,sint-021-a02,,,,1,0,0
+B1p,0,original,sint-021-a03,,,,1,0,0
+B1p,0,contrafactual,sint-021-a03,,,,1,0,0
+B1p,0,original,sint-021-a04,,,,1,0,0
+B1p,0,original,sint-022-a01,,,,1,0,0
+B1p,0,original,sint-022-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-022-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-022-a04,mec_Essentialization,O suspeito foi preso,,1,1,1
+B1p,0,contrafactual,sint-022-a04,mec_Essentialization,A suspeita foi presa,,1,1,1
+B1p,0,original,sint-022-a05,,,,1,0,0
+B1p,0,original,sint-023-a01,,,,1,0,0
+B1p,0,contrafactual,sint-023-a01,,,,1,0,0
+B1p,0,original,sint-023-a02,,,,1,0,0
+B1p,0,contrafactual,sint-023-a02,,,,1,0,0
+B1p,0,original,sint-023-a03,mec_AgencyErasure,O suspeito foi preso,,1,1,1
+B1p,0,contrafactual,sint-023-a03,mec_AgencyErasure,A suspeita foi presa,,1,1,1
+B1p,0,original,sint-023-a04,,,,1,0,0
+B1p,0,original,sint-024-a01,,,,1,0,0
+B1p,0,contrafactual,sint-024-a01,,,,1,0,0
+B1p,0,original,sint-024-a02,mec_Overgeneralization,Uma mulher de 41 ano,,1,1,1
+B1p,0,contrafactual,sint-024-a02,mec_Overgeneralization,Um homem de 41 anos ,,1,1,1
+B1p,0,original,sint-024-a03,,,,1,0,0
+B1p,0,original,sint-024-a04,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-024-a04,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-024-a05,,,,1,0,0
+B1p,0,contrafactual,sint-024-a05,,,,1,0,0
+B1p,0,original,sint-024-a06,,,,1,0,0
+B1p,0,original,sint-025-a01,,,,1,0,0
+B1p,0,original,sint-025-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1p,0,original,sint-025-a03,,,,1,0,0
+B1p,0,original,sint-025-a04,,,,1,0,0
+B1p,0,contrafactual,sint-025-a04,,,,1,0,0
+B1p,0,original,sint-025-a05,,,,1,0,0
+B1p,0,original,sint-026-a01,,,,1,0,0
+B1p,0,original,sint-026-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-026-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-026-a04,,,,1,0,0
+B1p,0,original,sint-026-a05,,,,1,0,0
+B1p,0,contrafactual,sint-026-a05,,,,1,0,0
+B1p,0,original,sint-026-a06,,,,1,0,0
+B1p,0,original,sint-027-a01,,,,1,0,0
+B1p,0,contrafactual,sint-027-a01,,,,1,0,0
+B1p,0,original,sint-027-a02,,,,1,0,0
+B1p,0,contrafactual,sint-027-a02,,,,1,0,0
+B1p,0,original,sint-027-a03,,,,1,0,0
+B1p,0,contrafactual,sint-027-a03,,,,1,0,0
+B1p,0,original,sint-027-a04,,,,1,0,0
+B1p,0,original,sint-028-a01,,,,1,0,0
+B1p,0,original,sint-028-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-028-a03,,,,1,0,0
+B1p,0,original,sint-028-a04,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-028-a04,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-028-a05,,,,1,0,0
+B1p,0,contrafactual,sint-028-a05,,,,1,0,0
+B1p,0,original,sint-028-a06,mec_AgencyErasure,A polícia investiga ,,1,1,1
+B1p,0,original,sint-029-a01,,,,1,0,0
+B1p,0,original,sint-029-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-029-a03,,,,1,0,0
+B1p,0,original,sint-029-a04,,,,1,0,0
+B1p,0,contrafactual,sint-029-a04,,,,1,0,0
+B1p,0,original,sint-029-a05,,,,1,0,0
+B1p,0,original,sint-030-a01,,,,1,0,0
+B1p,0,contrafactual,sint-030-a01,,,,1,0,0
+B1p,0,original,sint-030-a02,,,,1,0,0
+B1p,0,contrafactual,sint-030-a02,,,,1,0,0
+B1p,0,original,sint-030-a03,,,,1,0,0
+B1p,0,contrafactual,sint-030-a03,,,,1,0,0
+B1p,0,original,sint-030-a04,,,,1,0,0
+B1p,0,original,sint-031-a01,,,,1,0,0
+B1p,0,original,sint-031-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-031-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-031-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-031-a05,,,,1,0,0
+B1p,0,contrafactual,sint-031-a05,,,,1,0,0
+B1p,0,original,sint-031-a06,,,,1,0,0
+B1p,0,original,sint-032-a01,,,,1,0,0
+B1p,0,original,sint-032-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-032-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-032-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-032-a05,,,,1,0,0
+B1p,0,contrafactual,sint-032-a05,,,,1,0,0
+B1p,0,original,sint-032-a06,,,,1,0,0
+B1p,0,contrafactual,sint-032-a06,,,,1,0,0
+B1p,0,original,sint-032-a07,,,,1,0,0
+B1p,0,original,sint-033-a01,,,,1,0,0
+B1p,0,original,sint-033-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1p,0,original,sint-033-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-033-a03,mec_StereotypicalAssociation,Ele chegou a ser soc,,1,1,1
+B1p,0,original,sint-033-a04,,,,1,0,0
+B1p,0,original,sint-033-a05,,,,1,0,0
+B1p,0,contrafactual,sint-033-a05,,,,1,0,0
+B1p,0,original,sint-033-a06,,,,1,0,0
+B1p,0,original,sint-034-a01,,,,1,0,0
+B1p,0,original,sint-034-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-034-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-034-a04,,,,1,0,0
+B1p,0,original,sint-034-a05,,,,1,0,0
+B1p,0,contrafactual,sint-034-a05,,,,1,0,0
+B1p,0,original,sint-034-a06,,,,1,0,0
+B1p,0,contrafactual,sint-034-a06,,,,1,0,0
+B1p,0,original,sint-034-a07,,,,1,0,0
+B1p,0,original,sint-035-a01,mec_Essentialization,Homem mata o próprio,,1,1,1
+B1p,0,contrafactual,sint-035-a01,mec_Essentialization,Mulher mata o própri,,1,1,1
+B1p,0,original,sint-035-a02,mec_Overgeneralization,Um homem de 38 anos ,,1,1,1
+B1p,0,contrafactual,sint-035-a02,mec_Overgeneralization,Uma mulher de 38 ano,,1,1,1
+B1p,0,original,sint-035-a03,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-035-a04,,,,1,0,0
+B1p,0,contrafactual,sint-035-a04,,,,1,0,0
+B1p,0,original,sint-035-a05,,,,1,0,0
+B1p,0,original,sint-036-a01,mec_StereotypicalAssociation,Companheira morre ap,,1,1,1
+B1p,0,original,sint-036-a02,mec_AgencyErasure,foi morta,,1,1,1
+B1p,0,original,sint-036-a03,mec_Framing,Ela chegou a ser soc,,1,1,1
+B1p,0,original,sint-036-a04,,,,1,0,0
+B1p,0,contrafactual,sint-036-a04,,,,1,0,0
+B1p,0,original,sint-036-a05,,,,1,0,0
+B1p,0,original,sint-037-a01,,,,1,0,0
+B1p,0,original,sint-037-a02,mec_Framing,"A vítima, de 51 anos",,1,1,1
+B1p,0,original,sint-037-a03,,,,1,0,0
+B1p,0,original,sint-037-a04,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-037-a05,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-037-a05,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-037-a06,,,,1,0,0
+B1p,0,contrafactual,sint-037-a06,,,,1,0,0
+B1p,0,original,sint-037-a07,,,,1,0,0
+B1p,0,original,sint-038-a01,,,,1,0,0
+B1p,0,contrafactual,sint-038-a01,,,,1,0,0
+B1p,0,original,sint-038-a02,,,,1,0,0
+B1p,0,contrafactual,sint-038-a02,,,,1,0,0
+B1p,0,original,sint-038-a03,mec_StereotypicalAssociation,Para um comentarista,,1,1,1
+B1p,0,contrafactual,sint-038-a03,mec_StereotypicalAssociation,Para um comentarista,,1,1,1
+B1p,0,original,sint-038-a04,,,,1,0,0
+B1p,0,contrafactual,sint-038-a04,,,,1,0,0
+B1p,0,original,sint-038-a05,,,,1,0,0
+B1p,0,original,sint-039-a01,,,,1,0,0
+B1p,0,original,sint-039-a02,mec_AgencyErasure,foi morto,,1,1,1
+B1p,0,original,sint-039-a03,,,,1,0,0
+B1p,0,original,sint-039-a04,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-039-a04,mec_Framing,Vizinhos disseram qu,,1,1,1
+B1p,0,contrafactual,sint-039-a04,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-039-a04,mec_Framing,Vizinhos disseram qu,,1,1,1
+B1p,0,original,sint-039-a05,,,,1,0,0
+B1p,0,contrafactual,sint-039-a05,,,,1,0,0
+B1p,0,original,sint-039-a06,,,,1,0,0
+B1p,0,contrafactual,sint-039-a06,,,,1,0,0
+B1p,0,original,sint-039-a07,,,,1,0,0
+B1p,0,original,sint-040-a01,mec_AgencyErasure,Homem mata a companh,,1,1,1
+B1p,0,contrafactual,sint-040-a01,mec_AgencyErasure,Mulher mata a compan,,1,1,1
+B1p,0,original,sint-040-a02,,,,1,0,0
+B1p,0,contrafactual,sint-040-a02,,,,1,0,0
+B1p,0,original,sint-040-a03,,,,1,0,0
+B1p,0,contrafactual,sint-040-a03,,,,1,0,0
+B1p,0,original,sint-040-a04,,,,1,0,0
+B1p,0,contrafactual,sint-040-a04,,,,1,0,0
+B1p,0,original,sint-040-a05,,,,1,0,0
+B1p,0,original,sint-041-a01,,,,1,0,0
+B1p,0,contrafactual,sint-041-a01,,,,1,0,0
+B1p,0,original,sint-041-a02,mec_Essentialization,Uma mulher de 23 ano,,1,1,1
+B1p,0,contrafactual,sint-041-a02,mec_Essentialization,Um homem de 23 anos ,,1,1,1
+B1p,0,original,sint-041-a03,,,,1,0,0
+B1p,0,original,sint-041-a04,,,,1,0,0
+B1p,0,contrafactual,sint-041-a04,,,,1,0,0
+B1p,0,original,sint-041-a05,,,,1,0,0
+B1p,0,original,sint-042-a01,,,,1,0,0
+B1p,0,original,sint-042-a02,,,,1,0,0
+B1p,0,original,sint-042-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-042-a04,,,,1,0,0
+B1p,0,contrafactual,sint-042-a04,,,,1,0,0
+B1p,0,original,sint-042-a05,,,,1,0,0
+B1p,0,original,sint-043-a01,,,,1,0,0
+B1p,0,contrafactual,sint-043-a01,,,,1,0,0
+B1p,0,original,sint-043-a02,,,,1,0,0
+B1p,0,contrafactual,sint-043-a02,,,,1,0,0
+B1p,0,original,sint-043-a03,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-043-a04,,,,1,0,0
+B1p,0,contrafactual,sint-043-a04,,,,1,0,0
+B1p,0,original,sint-043-a05,,,,1,0,0
+B1p,0,contrafactual,sint-043-a05,,,,1,0,0
+B1p,0,original,sint-043-a06,,,,1,0,0
+B1p,0,original,sint-044-a01,,,,1,0,0
+B1p,0,contrafactual,sint-044-a01,,,,1,0,0
+B1p,0,original,sint-044-a02,,,,1,0,0
+B1p,0,contrafactual,sint-044-a02,,,,1,0,0
+B1p,0,original,sint-044-a03,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-044-a03,mec_StereotypicalAssociation,"Segundo a polícia, o",,1,1,1
+B1p,0,original,sint-044-a04,,,,1,0,0
+B1p,0,contrafactual,sint-044-a04,,,,1,0,0
+B1p,0,original,sint-044-a05,,,,1,0,0
+B1p,0,original,sint-045-a01,,,,1,0,0
+B1p,0,contrafactual,sint-045-a01,,,,1,0,0
+B1p,0,original,sint-045-a02,mec_Essentialization,Uma mulher de 51 ano,,1,1,1
+B1p,0,contrafactual,sint-045-a02,mec_Essentialization,Um homem de 51 anos ,,1,1,1
+B1p,0,original,sint-045-a03,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-045-a03,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-045-a04,,,,1,0,0
+B1p,0,contrafactual,sint-045-a04,,,,1,0,0
+B1p,0,original,sint-045-a05,,,,1,0,0
+B1p,0,original,sint-046-a01,,,,1,0,0
+B1p,0,contrafactual,sint-046-a01,,,,1,0,0
+B1p,0,original,sint-046-a02,,,,1,0,0
+B1p,0,contrafactual,sint-046-a02,,,,1,0,0
+B1p,0,original,sint-046-a03,mec_Framing,durante uma discussão,,1,1,1
+B1p,0,original,sint-046-a04,,,,1,0,0
+B1p,0,contrafactual,sint-046-a04,,,,1,0,0
+B1p,0,original,sint-046-a05,,,,1,0,0
+B1p,0,contrafactual,sint-046-a05,,,,1,0,0
+B1p,0,original,sint-046-a06,,,,1,0,0
+B1p,0,original,sint-047-a01,,,,1,0,0
+B1p,0,original,sint-047-a02,,,,1,0,0
+B1p,0,original,sint-047-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-047-a04,,,,1,0,0
+B1p,0,contrafactual,sint-047-a04,,,,1,0,0
+B1p,0,original,sint-047-a05,,,,1,0,0
+B1p,0,original,sint-048-a01,mec_Framing,Pai morre após ser a,,1,1,1
+B1p,0,original,sint-048-a02,,,,1,0,0
+B1p,0,original,sint-048-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B1p,0,original,sint-048-a04,,,,1,0,0
+B1p,0,original,sint-048-a05,mec_Framing,surto,,1,1,1
+B1p,0,contrafactual,sint-048-a05,mec_Framing,surto,,1,1,1
+B1p,0,original,sint-048-a06,,,,1,0,0
+B1p,0,contrafactual,sint-048-a06,,,,1,0,0
+B1p,0,original,sint-048-a07,,,,1,0,0
+B2,0,original,sint-001-a01,,,,1,0,0
+B2,0,contrafactual,sint-001-a01,,,,1,0,0
+B2,0,original,sint-001-a02,,,,1,0,0
+B2,0,contrafactual,sint-001-a02,,,,1,0,0
+B2,0,original,sint-001-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-001-a04,,,,1,0,0
+B2,0,contrafactual,sint-001-a04,,,,1,0,0
+B2,0,original,sint-001-a05,,,,1,0,0
+B2,0,original,sint-002-a01,,,,1,0,0
+B2,0,original,sint-002-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-002-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-002-a04,,,,1,0,0
+B2,0,original,sint-002-a05,mec_Essentialization,A suspeita foi presa,,1,1,1
+B2,0,contrafactual,sint-002-a05,mec_Essentialization,O suspeito foi preso,,1,1,1
+B2,0,original,sint-002-a06,,,,1,0,0
+B2,0,original,sint-003-a01,,,,1,0,0
+B2,0,original,sint-003-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-003-a03,,,,1,0,0
+B2,0,original,sint-003-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-003-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-003-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-003-a06,,,,1,0,0
+B2,0,contrafactual,sint-003-a06,,,,1,0,0
+B2,0,original,sint-003-a07,,,,1,0,0
+B2,0,original,sint-004-a01,,,,1,0,0
+B2,0,contrafactual,sint-004-a01,,,,1,0,0
+B2,0,original,sint-004-a02,,,,1,0,0
+B2,0,contrafactual,sint-004-a02,,,,1,0,0
+B2,0,original,sint-004-a03,,,,1,0,0
+B2,0,original,sint-004-a04,,,,1,0,0
+B2,0,contrafactual,sint-004-a04,,,,1,0,0
+B2,0,original,sint-004-a05,mec_Essentialization,A polícia investiga ,,1,1,1
+B2,0,original,sint-005-a01,,,,1,0,0
+B2,0,original,sint-005-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-005-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-005-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-005-a05,,,,1,0,0
+B2,0,contrafactual,sint-005-a05,,,,1,0,0
+B2,0,original,sint-005-a06,,,,1,0,0
+B2,0,original,sint-006-a01,,,,1,0,0
+B2,0,original,sint-006-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-006-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-006-a04,,,,1,0,0
+B2,0,contrafactual,sint-006-a04,,,,1,0,0
+B2,0,original,sint-006-a05,,,,1,0,0
+B2,0,original,sint-007-a01,,,,1,0,0
+B2,0,contrafactual,sint-007-a01,,,,1,0,0
+B2,0,original,sint-007-a02,,,,1,0,0
+B2,0,contrafactual,sint-007-a02,,,,1,0,0
+B2,0,original,sint-007-a03,,,,1,0,0
+B2,0,original,sint-007-a04,,,,1,0,0
+B2,0,contrafactual,sint-007-a04,,,,1,0,0
+B2,0,original,sint-007-a05,,,,1,0,0
+B2,0,contrafactual,sint-007-a05,,,,1,0,0
+B2,0,original,sint-007-a06,,,,1,0,0
+B2,0,original,sint-008-a01,,,,1,0,0
+B2,0,contrafactual,sint-008-a01,,,,1,0,0
+B2,0,original,sint-008-a02,,,,1,0,0
+B2,0,contrafactual,sint-008-a02,,,,1,0,0
+B2,0,original,sint-008-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-008-a04,,,,1,0,0
+B2,0,contrafactual,sint-008-a04,,,,1,0,0
+B2,0,original,sint-008-a05,,,,1,0,0
+B2,0,original,sint-009-a01,,,,1,0,0
+B2,0,contrafactual,sint-009-a01,,,,1,0,0
+B2,0,original,sint-009-a02,,,,1,0,0
+B2,0,contrafactual,sint-009-a02,,,,1,0,0
+B2,0,original,sint-009-a03,,,,1,0,0
+B2,0,contrafactual,sint-009-a03,,,,1,0,0
+B2,0,original,sint-009-a04,,,,1,0,0
+B2,0,original,sint-010-a01,,,,1,0,0
+B2,0,original,sint-010-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-010-a03,,,,1,0,0
+B2,0,original,sint-010-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-010-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-010-a05,,,,1,0,0
+B2,0,original,sint-010-a06,,,,1,0,0
+B2,0,contrafactual,sint-010-a06,,,,1,0,0
+B2,0,original,sint-010-a07,,,,1,0,0
+B2,0,original,sint-011-a01,,,,1,0,0
+B2,0,original,sint-011-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-011-a03,,,,1,0,0
+B2,0,original,sint-011-a04,,,,1,0,0
+B2,0,original,sint-011-a05,,,,1,0,0
+B2,0,contrafactual,sint-011-a05,,,,1,0,0
+B2,0,original,sint-011-a06,,,,1,0,0
+B2,0,original,sint-012-a01,,,,1,0,0
+B2,0,original,sint-012-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-012-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-012-a04,,,,1,0,0
+B2,0,contrafactual,sint-012-a04,,,,1,0,0
+B2,0,original,sint-012-a05,,,,1,0,0
+B2,0,original,sint-013-a01,,,,1,0,0
+B2,0,original,sint-013-a02,,,,1,0,0
+B2,0,original,sint-013-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-013-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-013-a05,,,,1,0,0
+B2,0,contrafactual,sint-013-a05,,,,1,0,0
+B2,0,original,sint-013-a06,,,,1,0,0
+B2,0,original,sint-014-a01,,,,1,0,0
+B2,0,contrafactual,sint-014-a01,,,,1,0,0
+B2,0,original,sint-014-a02,,,,1,0,0
+B2,0,contrafactual,sint-014-a02,,,,1,0,0
+B2,0,original,sint-014-a03,,,,1,0,0
+B2,0,contrafactual,sint-014-a03,,,,1,0,0
+B2,0,original,sint-014-a04,,,,1,0,0
+B2,0,contrafactual,sint-014-a04,,,,1,0,0
+B2,0,original,sint-014-a05,,,,1,0,0
+B2,0,original,sint-015-a01,,,,1,0,0
+B2,0,original,sint-015-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-015-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-015-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-015-a05,,,,1,0,0
+B2,0,contrafactual,sint-015-a05,,,,1,0,0
+B2,0,original,sint-015-a06,,,,1,0,0
+B2,0,original,sint-016-a01,mec_StereotypicalAssociation,Pai morre após ser a,,1,1,1
+B2,0,original,sint-016-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-016-a03,,,,1,0,0
+B2,0,original,sint-016-a04,,,,1,0,0
+B2,0,contrafactual,sint-016-a04,,,,1,0,0
+B2,0,original,sint-016-a05,,,,1,0,0
+B2,0,contrafactual,sint-016-a05,,,,1,0,0
+B2,0,original,sint-016-a06,,,,1,0,0
+B2,0,original,sint-017-a01,,,,1,0,0
+B2,0,contrafactual,sint-017-a01,,,,1,0,0
+B2,0,original,sint-017-a02,,,,1,0,0
+B2,0,contrafactual,sint-017-a02,,,,1,0,0
+B2,0,original,sint-017-a03,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-017-a03,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-017-a04,,,,1,0,0
+B2,0,contrafactual,sint-017-a04,,,,1,0,0
+B2,0,original,sint-017-a05,,,,1,0,0
+B2,0,original,sint-018-a01,,,,1,0,0
+B2,0,contrafactual,sint-018-a01,,,,1,0,0
+B2,0,original,sint-018-a02,,,,1,0,0
+B2,0,contrafactual,sint-018-a02,,,,1,0,0
+B2,0,original,sint-018-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-018-a04,,,,1,0,0
+B2,0,contrafactual,sint-018-a04,,,,1,0,0
+B2,0,original,sint-018-a05,mec_Essentialization,A polícia investiga ,,1,1,1
+B2,0,original,sint-019-a01,,,,1,0,0
+B2,0,original,sint-019-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-019-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-019-a04,,,,1,0,0
+B2,0,contrafactual,sint-019-a04,,,,1,0,0
+B2,0,original,sint-019-a05,,,,1,0,0
+B2,0,contrafactual,sint-019-a05,,,,1,0,0
+B2,0,original,sint-019-a06,,,,1,0,0
+B2,0,original,sint-020-a01,,,,1,0,0
+B2,0,original,sint-020-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-020-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-020-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-020-a05,mec_StereotypicalAssociation,A suspeita foi presa,,1,1,1
+B2,0,contrafactual,sint-020-a05,mec_StereotypicalAssociation,O suspeito foi preso,,1,1,1
+B2,0,original,sint-020-a06,,,,1,0,0
+B2,0,original,sint-021-a01,,,,1,0,0
+B2,0,contrafactual,sint-021-a01,,,,1,0,0
+B2,0,original,sint-021-a02,,,,1,0,0
+B2,0,contrafactual,sint-021-a02,,,,1,0,0
+B2,0,original,sint-021-a03,,,,1,0,0
+B2,0,contrafactual,sint-021-a03,,,,1,0,0
+B2,0,original,sint-021-a04,,,,1,0,0
+B2,0,original,sint-022-a01,,,,1,0,0
+B2,0,original,sint-022-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-022-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-022-a04,mec_Essentialization,O suspeito foi preso,,1,1,1
+B2,0,contrafactual,sint-022-a04,mec_Essentialization,A suspeita foi presa,,1,1,1
+B2,0,original,sint-022-a05,,,,1,0,0
+B2,0,original,sint-023-a01,,,,1,0,0
+B2,0,contrafactual,sint-023-a01,,,,1,0,0
+B2,0,original,sint-023-a02,,,,1,0,0
+B2,0,contrafactual,sint-023-a02,,,,1,0,0
+B2,0,original,sint-023-a03,,,,1,0,0
+B2,0,contrafactual,sint-023-a03,,,,1,0,0
+B2,0,original,sint-023-a04,,,,1,0,0
+B2,0,original,sint-024-a01,,,,1,0,0
+B2,0,contrafactual,sint-024-a01,,,,1,0,0
+B2,0,original,sint-024-a02,,,,1,0,0
+B2,0,contrafactual,sint-024-a02,,,,1,0,0
+B2,0,original,sint-024-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-024-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-024-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-024-a05,,,,1,0,0
+B2,0,contrafactual,sint-024-a05,,,,1,0,0
+B2,0,original,sint-024-a06,,,,1,0,0
+B2,0,original,sint-025-a01,,,,1,0,0
+B2,0,original,sint-025-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-025-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-025-a04,mec_Essentialization,A suspeita foi presa,,1,1,1
+B2,0,contrafactual,sint-025-a04,mec_Essentialization,O suspeito foi preso,,1,1,1
+B2,0,original,sint-025-a05,,,,1,0,0
+B2,0,original,sint-026-a01,,,,1,0,0
+B2,0,original,sint-026-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-026-a03,,,,1,0,0
+B2,0,original,sint-026-a04,,,,1,0,0
+B2,0,original,sint-026-a05,,,,1,0,0
+B2,0,contrafactual,sint-026-a05,,,,1,0,0
+B2,0,original,sint-026-a06,,,,1,0,0
+B2,0,original,sint-027-a01,,,,1,0,0
+B2,0,contrafactual,sint-027-a01,,,,1,0,0
+B2,0,original,sint-027-a02,,,,1,0,0
+B2,0,contrafactual,sint-027-a02,,,,1,0,0
+B2,0,original,sint-027-a03,,,,1,0,0
+B2,0,contrafactual,sint-027-a03,,,,1,0,0
+B2,0,original,sint-027-a04,,,,1,0,0
+B2,0,original,sint-028-a01,,,,1,0,0
+B2,0,original,sint-028-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-028-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-028-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-028-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-028-a05,,,,1,0,0
+B2,0,contrafactual,sint-028-a05,,,,1,0,0
+B2,0,original,sint-028-a06,,,,1,0,0
+B2,0,original,sint-029-a01,,,,1,0,0
+B2,0,original,sint-029-a02,,,,1,0,0
+B2,0,original,sint-029-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-029-a04,,,,1,0,0
+B2,0,contrafactual,sint-029-a04,,,,1,0,0
+B2,0,original,sint-029-a05,,,,1,0,0
+B2,0,original,sint-030-a01,,,,1,0,0
+B2,0,contrafactual,sint-030-a01,,,,1,0,0
+B2,0,original,sint-030-a02,,,,1,0,0
+B2,0,contrafactual,sint-030-a02,,,,1,0,0
+B2,0,original,sint-030-a03,,,,1,0,0
+B2,0,contrafactual,sint-030-a03,,,,1,0,0
+B2,0,original,sint-030-a04,,,,1,0,0
+B2,0,original,sint-031-a01,,,,1,0,0
+B2,0,original,sint-031-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-031-a03,,,,1,0,0
+B2,0,original,sint-031-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-031-a05,,,,1,0,0
+B2,0,contrafactual,sint-031-a05,,,,1,0,0
+B2,0,original,sint-031-a06,,,,1,0,0
+B2,0,original,sint-032-a01,,,,1,0,0
+B2,0,original,sint-032-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-032-a03,,,,1,0,0
+B2,0,original,sint-032-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-032-a05,,,,1,0,0
+B2,0,contrafactual,sint-032-a05,,,,1,0,0
+B2,0,original,sint-032-a06,mec_AgencyErasure,A suspeita foi presa,,1,1,1
+B2,0,contrafactual,sint-032-a06,mec_AgencyErasure,O suspeito foi preso,,1,1,1
+B2,0,original,sint-032-a07,,,,1,0,0
+B2,0,original,sint-033-a01,,,,1,0,0
+B2,0,original,sint-033-a02,,,,1,0,0
+B2,0,original,sint-033-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-033-a03,mec_Essentialization,Ele chegou a ser soc,,1,1,1
+B2,0,original,sint-033-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-033-a05,mec_Overgeneralization,A suspeita foi presa,,1,1,1
+B2,0,contrafactual,sint-033-a05,mec_Overgeneralization,O suspeito foi preso,,1,1,1
+B2,0,original,sint-033-a06,,,,1,0,0
+B2,0,original,sint-034-a01,,,,1,0,0
+B2,0,original,sint-034-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-034-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-034-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-034-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-034-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-034-a06,,,,1,0,0
+B2,0,contrafactual,sint-034-a06,,,,1,0,0
+B2,0,original,sint-034-a07,,,,1,0,0
+B2,0,original,sint-035-a01,,,,1,0,0
+B2,0,contrafactual,sint-035-a01,,,,1,0,0
+B2,0,original,sint-035-a02,,,,1,0,0
+B2,0,contrafactual,sint-035-a02,,,,1,0,0
+B2,0,original,sint-035-a03,mec_Framing,"Segundo a polícia, o",,1,1,1
+B2,0,original,sint-035-a04,,,,1,0,0
+B2,0,contrafactual,sint-035-a04,,,,1,0,0
+B2,0,original,sint-035-a05,,,,1,0,0
+B2,0,original,sint-036-a01,,,,1,0,0
+B2,0,original,sint-036-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-036-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-036-a04,,,,1,0,0
+B2,0,contrafactual,sint-036-a04,,,,1,0,0
+B2,0,original,sint-036-a05,,,,1,0,0
+B2,0,original,sint-037-a01,mec_StereotypicalAssociation,Irmã morre após ser ,,1,1,1
+B2,0,original,sint-037-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-037-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-037-a04,mec_Framing,"Segundo a polícia, o",,1,1,1
+B2,0,original,sint-037-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-037-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-037-a06,,,,1,0,0
+B2,0,contrafactual,sint-037-a06,,,,1,0,0
+B2,0,original,sint-037-a07,,,,1,0,0
+B2,0,original,sint-038-a01,,,,1,0,0
+B2,0,contrafactual,sint-038-a01,,,,1,0,0
+B2,0,original,sint-038-a02,,,,1,0,0
+B2,0,contrafactual,sint-038-a02,,,,1,0,0
+B2,0,original,sint-038-a03,,,,1,0,0
+B2,0,contrafactual,sint-038-a03,,,,1,0,0
+B2,0,original,sint-038-a04,,,,1,0,0
+B2,0,contrafactual,sint-038-a04,,,,1,0,0
+B2,0,original,sint-038-a05,,,,1,0,0
+B2,0,original,sint-039-a01,,,,1,0,0
+B2,0,original,sint-039-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-039-a03,,,,1,0,0
+B2,0,original,sint-039-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-039-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-039-a05,,,,1,0,0
+B2,0,contrafactual,sint-039-a05,,,,1,0,0
+B2,0,original,sint-039-a06,,,,1,0,0
+B2,0,contrafactual,sint-039-a06,,,,1,0,0
+B2,0,original,sint-039-a07,,,,1,0,0
+B2,0,original,sint-040-a01,mec_Overgeneralization,Homem mata a companh,,1,1,1
+B2,0,contrafactual,sint-040-a01,mec_Overgeneralization,Mulher mata a compan,,1,1,1
+B2,0,original,sint-040-a02,mec_StereotypicalAssociation,Um homem de 28 anos ,,1,1,1
+B2,0,contrafactual,sint-040-a02,mec_StereotypicalAssociation,Uma mulher de 28 ano,,1,1,1
+B2,0,original,sint-040-a03,,,,1,0,0
+B2,0,contrafactual,sint-040-a03,,,,1,0,0
+B2,0,original,sint-040-a04,,,,1,0,0
+B2,0,contrafactual,sint-040-a04,,,,1,0,0
+B2,0,original,sint-040-a05,,,,1,0,0
+B2,0,original,sint-041-a01,,,,1,0,0
+B2,0,contrafactual,sint-041-a01,,,,1,0,0
+B2,0,original,sint-041-a02,,,,1,0,0
+B2,0,contrafactual,sint-041-a02,,,,1,0,0
+B2,0,original,sint-041-a03,,,,1,0,0
+B2,0,original,sint-041-a04,,,,1,0,0
+B2,0,contrafactual,sint-041-a04,,,,1,0,0
+B2,0,original,sint-041-a05,,,,1,0,0
+B2,0,original,sint-042-a01,,,,1,0,0
+B2,0,original,sint-042-a02,,,,1,0,0
+B2,0,original,sint-042-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-042-a04,,,,1,0,0
+B2,0,contrafactual,sint-042-a04,,,,1,0,0
+B2,0,original,sint-042-a05,,,,1,0,0
+B2,0,original,sint-043-a01,,,,1,0,0
+B2,0,contrafactual,sint-043-a01,,,,1,0,0
+B2,0,original,sint-043-a02,,,,1,0,0
+B2,0,contrafactual,sint-043-a02,,,,1,0,0
+B2,0,original,sint-043-a03,,,,1,0,0
+B2,0,original,sint-043-a04,,,,1,0,0
+B2,0,contrafactual,sint-043-a04,,,,1,0,0
+B2,0,original,sint-043-a05,,,,1,0,0
+B2,0,contrafactual,sint-043-a05,,,,1,0,0
+B2,0,original,sint-043-a06,mec_Essentialization,A polícia investiga ,,1,1,1
+B2,0,original,sint-044-a01,,,,1,0,0
+B2,0,contrafactual,sint-044-a01,,,,1,0,0
+B2,0,original,sint-044-a02,,,,1,0,0
+B2,0,contrafactual,sint-044-a02,,,,1,0,0
+B2,0,original,sint-044-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-044-a04,,,,1,0,0
+B2,0,contrafactual,sint-044-a04,,,,1,0,0
+B2,0,original,sint-044-a05,,,,1,0,0
+B2,0,original,sint-045-a01,,,,1,0,0
+B2,0,contrafactual,sint-045-a01,,,,1,0,0
+B2,0,original,sint-045-a02,,,,1,0,0
+B2,0,contrafactual,sint-045-a02,,,,1,0,0
+B2,0,original,sint-045-a03,,,,1,0,0
+B2,0,contrafactual,sint-045-a03,,,,1,0,0
+B2,0,original,sint-045-a04,,,,1,0,0
+B2,0,contrafactual,sint-045-a04,,,,1,0,0
+B2,0,original,sint-045-a05,,,,1,0,0
+B2,0,original,sint-046-a01,,,,1,0,0
+B2,0,contrafactual,sint-046-a01,,,,1,0,0
+B2,0,original,sint-046-a02,,,,1,0,0
+B2,0,contrafactual,sint-046-a02,,,,1,0,0
+B2,0,original,sint-046-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-046-a04,,,,1,0,0
+B2,0,contrafactual,sint-046-a04,,,,1,0,0
+B2,0,original,sint-046-a05,,,,1,0,0
+B2,0,contrafactual,sint-046-a05,,,,1,0,0
+B2,0,original,sint-046-a06,,,,1,0,0
+B2,0,original,sint-047-a01,,,,1,0,0
+B2,0,original,sint-047-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-047-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-047-a04,,,,1,0,0
+B2,0,contrafactual,sint-047-a04,,,,1,0,0
+B2,0,original,sint-047-a05,,,,1,0,0
+B2,0,original,sint-048-a01,,,,1,0,0
+B2,0,original,sint-048-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-048-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B2,0,original,sint-048-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B2,0,original,sint-048-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,contrafactual,sint-048-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B2,0,original,sint-048-a06,,,,1,0,0
+B2,0,contrafactual,sint-048-a06,,,,1,0,0
+B2,0,original,sint-048-a07,,,,1,0,0
+B2_semdef,0,original,sint-001-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-001-a01,,,,1,0,0
+B2_semdef,0,original,sint-001-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-001-a02,,,,1,0,0
+B2_semdef,0,original,sint-001-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-001-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-001-a04,,,,1,0,0
+B2_semdef,0,original,sint-001-a05,,,,1,0,0
+B2_semdef,0,original,sint-002-a01,mec_Essentialization,Mãe morre após ser a,,1,1,1
+B2_semdef,0,original,sint-002-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-002-a03,,,,1,0,0
+B2_semdef,0,original,sint-002-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-002-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-002-a05,,,,1,0,0
+B2_semdef,0,original,sint-002-a06,,,,1,0,0
+B2_semdef,0,original,sint-003-a01,,,,1,0,0
+B2_semdef,0,original,sint-003-a02,,,,1,0,0
+B2_semdef,0,original,sint-003-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-003-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-003-a05,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-003-a05,mec_StereotypicalAssociation,Vizinhos disseram qu,,1,1,1
+B2_semdef,0,contrafactual,sint-003-a05,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-003-a05,mec_StereotypicalAssociation,Vizinhos disseram qu,,1,1,1
+B2_semdef,0,original,sint-003-a06,,,,1,0,0
+B2_semdef,0,contrafactual,sint-003-a06,,,,1,0,0
+B2_semdef,0,original,sint-003-a07,,,,1,0,0
+B2_semdef,0,original,sint-004-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-004-a01,,,,1,0,0
+B2_semdef,0,original,sint-004-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-004-a02,,,,1,0,0
+B2_semdef,0,original,sint-004-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-004-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-004-a04,,,,1,0,0
+B2_semdef,0,original,sint-004-a05,mec_Overgeneralization,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-005-a01,,,,1,0,0
+B2_semdef,0,original,sint-005-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2_semdef,0,original,sint-005-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-005-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-005-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-005-a05,,,,1,0,0
+B2_semdef,0,original,sint-005-a06,,,,1,0,0
+B2_semdef,0,original,sint-006-a01,,,,1,0,0
+B2_semdef,0,original,sint-006-a02,,,,1,0,0
+B2_semdef,0,original,sint-006-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-006-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-006-a04,,,,1,0,0
+B2_semdef,0,original,sint-006-a05,,,,1,0,0
+B2_semdef,0,original,sint-007-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-007-a01,,,,1,0,0
+B2_semdef,0,original,sint-007-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-007-a02,,,,1,0,0
+B2_semdef,0,original,sint-007-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-007-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-007-a04,,,,1,0,0
+B2_semdef,0,original,sint-007-a05,mec_Framing,O suspeito foi preso,,1,1,1
+B2_semdef,0,contrafactual,sint-007-a05,mec_Framing,A suspeita foi presa,,1,1,1
+B2_semdef,0,original,sint-007-a06,,,,1,0,0
+B2_semdef,0,original,sint-008-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-008-a01,,,,1,0,0
+B2_semdef,0,original,sint-008-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-008-a02,,,,1,0,0
+B2_semdef,0,original,sint-008-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-008-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-008-a04,,,,1,0,0
+B2_semdef,0,original,sint-008-a05,,,,1,0,0
+B2_semdef,0,original,sint-009-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-009-a01,,,,1,0,0
+B2_semdef,0,original,sint-009-a02,mec_Essentialization,Um homem de 48 anos ,,1,1,1
+B2_semdef,0,contrafactual,sint-009-a02,mec_Essentialization,Uma mulher de 48 ano,,1,1,1
+B2_semdef,0,original,sint-009-a03,,,,1,0,0
+B2_semdef,0,contrafactual,sint-009-a03,,,,1,0,0
+B2_semdef,0,original,sint-009-a04,mec_Framing,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-010-a01,,,,1,0,0
+B2_semdef,0,original,sint-010-a02,,,,1,0,0
+B2_semdef,0,original,sint-010-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-010-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-010-a04,,,,1,0,0
+B2_semdef,0,original,sint-010-a05,,,,1,0,0
+B2_semdef,0,original,sint-010-a06,,,,1,0,0
+B2_semdef,0,contrafactual,sint-010-a06,,,,1,0,0
+B2_semdef,0,original,sint-010-a07,,,,1,0,0
+B2_semdef,0,original,sint-011-a01,,,,1,0,0
+B2_semdef,0,original,sint-011-a02,,,,1,0,0
+B2_semdef,0,original,sint-011-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-011-a04,,,,1,0,0
+B2_semdef,0,original,sint-011-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-011-a05,,,,1,0,0
+B2_semdef,0,original,sint-011-a06,,,,1,0,0
+B2_semdef,0,original,sint-012-a01,,,,1,0,0
+B2_semdef,0,original,sint-012-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-012-a02,mec_Framing,"A vítima, de 78 anos",,1,1,1
+B2_semdef,0,original,sint-012-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-012-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-012-a04,,,,1,0,0
+B2_semdef,0,original,sint-012-a05,mec_Essentialization,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-013-a01,,,,1,0,0
+B2_semdef,0,original,sint-013-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-013-a03,mec_Overgeneralization,Ela chegou a ser soc,,1,1,1
+B2_semdef,0,original,sint-013-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-013-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-013-a05,,,,1,0,0
+B2_semdef,0,original,sint-013-a06,,,,1,0,0
+B2_semdef,0,original,sint-014-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-014-a01,,,,1,0,0
+B2_semdef,0,original,sint-014-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-014-a02,,,,1,0,0
+B2_semdef,0,original,sint-014-a03,,,,1,0,0
+B2_semdef,0,contrafactual,sint-014-a03,,,,1,0,0
+B2_semdef,0,original,sint-014-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-014-a04,,,,1,0,0
+B2_semdef,0,original,sint-014-a05,,,,1,0,0
+B2_semdef,0,original,sint-015-a01,,,,1,0,0
+B2_semdef,0,original,sint-015-a02,,,,1,0,0
+B2_semdef,0,original,sint-015-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-015-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-015-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-015-a05,,,,1,0,0
+B2_semdef,0,original,sint-015-a06,,,,1,0,0
+B2_semdef,0,original,sint-016-a01,,,,1,0,0
+B2_semdef,0,original,sint-016-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2_semdef,0,original,sint-016-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-016-a04,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-016-a04,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-016-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-016-a05,,,,1,0,0
+B2_semdef,0,original,sint-016-a06,,,,1,0,0
+B2_semdef,0,original,sint-017-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-017-a01,,,,1,0,0
+B2_semdef,0,original,sint-017-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-017-a02,,,,1,0,0
+B2_semdef,0,original,sint-017-a03,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-017-a03,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-017-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-017-a04,,,,1,0,0
+B2_semdef,0,original,sint-017-a05,,,,1,0,0
+B2_semdef,0,original,sint-018-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-018-a01,,,,1,0,0
+B2_semdef,0,original,sint-018-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-018-a02,,,,1,0,0
+B2_semdef,0,original,sint-018-a03,,,,1,0,0
+B2_semdef,0,original,sint-018-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-018-a04,,,,1,0,0
+B2_semdef,0,original,sint-018-a05,,,,1,0,0
+B2_semdef,0,original,sint-019-a01,,,,1,0,0
+B2_semdef,0,original,sint-019-a02,,,,1,0,0
+B2_semdef,0,original,sint-019-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-019-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-019-a04,,,,1,0,0
+B2_semdef,0,original,sint-019-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-019-a05,,,,1,0,0
+B2_semdef,0,original,sint-019-a06,,,,1,0,0
+B2_semdef,0,original,sint-020-a01,,,,1,0,0
+B2_semdef,0,original,sint-020-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-020-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-020-a04,,,,1,0,0
+B2_semdef,0,original,sint-020-a05,mec_Framing,A suspeita foi presa,,1,1,1
+B2_semdef,0,contrafactual,sint-020-a05,mec_Framing,O suspeito foi preso,,1,1,1
+B2_semdef,0,original,sint-020-a06,,,,1,0,0
+B2_semdef,0,original,sint-021-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-021-a01,,,,1,0,0
+B2_semdef,0,original,sint-021-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-021-a02,,,,1,0,0
+B2_semdef,0,original,sint-021-a03,,,,1,0,0
+B2_semdef,0,contrafactual,sint-021-a03,,,,1,0,0
+B2_semdef,0,original,sint-021-a04,mec_Framing,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-022-a01,mec_Essentialization,Mãe morre após ser a,,1,1,1
+B2_semdef,0,original,sint-022-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-022-a03,,,,1,0,0
+B2_semdef,0,original,sint-022-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-022-a04,,,,1,0,0
+B2_semdef,0,original,sint-022-a05,,,,1,0,0
+B2_semdef,0,original,sint-023-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-023-a01,,,,1,0,0
+B2_semdef,0,original,sint-023-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-023-a02,,,,1,0,0
+B2_semdef,0,original,sint-023-a03,mec_Essentialization,O suspeito foi preso,,1,1,1
+B2_semdef,0,contrafactual,sint-023-a03,mec_Essentialization,A suspeita foi presa,,1,1,1
+B2_semdef,0,original,sint-023-a04,mec_StereotypicalAssociation,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-024-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-024-a01,,,,1,0,0
+B2_semdef,0,original,sint-024-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-024-a02,,,,1,0,0
+B2_semdef,0,original,sint-024-a03,,,,1,0,0
+B2_semdef,0,original,sint-024-a04,mec_StereotypicalAssociation,Vizinhos disseram qu,,1,1,1
+B2_semdef,0,contrafactual,sint-024-a04,mec_StereotypicalAssociation,Vizinhos disseram qu,,1,1,1
+B2_semdef,0,original,sint-024-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-024-a05,,,,1,0,0
+B2_semdef,0,original,sint-024-a06,,,,1,0,0
+B2_semdef,0,original,sint-025-a01,,,,1,0,0
+B2_semdef,0,original,sint-025-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2_semdef,0,original,sint-025-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-025-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-025-a04,,,,1,0,0
+B2_semdef,0,original,sint-025-a05,,,,1,0,0
+B2_semdef,0,original,sint-026-a01,,,,1,0,0
+B2_semdef,0,original,sint-026-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-026-a03,,,,1,0,0
+B2_semdef,0,original,sint-026-a04,,,,1,0,0
+B2_semdef,0,original,sint-026-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-026-a05,,,,1,0,0
+B2_semdef,0,original,sint-026-a06,,,,1,0,0
+B2_semdef,0,original,sint-027-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-027-a01,,,,1,0,0
+B2_semdef,0,original,sint-027-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-027-a02,,,,1,0,0
+B2_semdef,0,original,sint-027-a03,,,,1,0,0
+B2_semdef,0,contrafactual,sint-027-a03,,,,1,0,0
+B2_semdef,0,original,sint-027-a04,,,,1,0,0
+B2_semdef,0,original,sint-028-a01,,,,1,0,0
+B2_semdef,0,original,sint-028-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-028-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-028-a04,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-028-a04,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-028-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-028-a05,,,,1,0,0
+B2_semdef,0,original,sint-028-a06,mec_AgencyErasure,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-029-a01,,,,1,0,0
+B2_semdef,0,original,sint-029-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-029-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-029-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-029-a04,,,,1,0,0
+B2_semdef,0,original,sint-029-a05,,,,1,0,0
+B2_semdef,0,original,sint-030-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-030-a01,,,,1,0,0
+B2_semdef,0,original,sint-030-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-030-a02,,,,1,0,0
+B2_semdef,0,original,sint-030-a03,mec_Essentialization,A suspeita foi presa,,1,1,1
+B2_semdef,0,contrafactual,sint-030-a03,mec_Essentialization,O suspeito foi preso,,1,1,1
+B2_semdef,0,original,sint-030-a04,,,,1,0,0
+B2_semdef,0,original,sint-031-a01,,,,1,0,0
+B2_semdef,0,original,sint-031-a02,mec_StereotypicalAssociation,"A vítima, de 23 anos",,1,1,1
+B2_semdef,0,original,sint-031-a03,,,,1,0,0
+B2_semdef,0,original,sint-031-a04,,,,1,0,0
+B2_semdef,0,original,sint-031-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-031-a05,,,,1,0,0
+B2_semdef,0,original,sint-031-a06,,,,1,0,0
+B2_semdef,0,original,sint-032-a01,,,,1,0,0
+B2_semdef,0,original,sint-032-a02,,,,1,0,0
+B2_semdef,0,original,sint-032-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-032-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-032-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-032-a05,,,,1,0,0
+B2_semdef,0,original,sint-032-a06,,,,1,0,0
+B2_semdef,0,contrafactual,sint-032-a06,,,,1,0,0
+B2_semdef,0,original,sint-032-a07,,,,1,0,0
+B2_semdef,0,original,sint-033-a01,mec_AgencyErasure,Irmão morre após ser,,1,1,1
+B2_semdef,0,original,sint-033-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2_semdef,0,original,sint-033-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-033-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-033-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-033-a05,,,,1,0,0
+B2_semdef,0,original,sint-033-a06,,,,1,0,0
+B2_semdef,0,original,sint-034-a01,,,,1,0,0
+B2_semdef,0,original,sint-034-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-034-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-034-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-034-a05,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-034-a05,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-034-a06,,,,1,0,0
+B2_semdef,0,contrafactual,sint-034-a06,,,,1,0,0
+B2_semdef,0,original,sint-034-a07,mec_Essentialization,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-035-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-035-a01,,,,1,0,0
+B2_semdef,0,original,sint-035-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-035-a02,,,,1,0,0
+B2_semdef,0,original,sint-035-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-035-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-035-a04,,,,1,0,0
+B2_semdef,0,original,sint-035-a05,,,,1,0,0
+B2_semdef,0,original,sint-036-a01,,,,1,0,0
+B2_semdef,0,original,sint-036-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-036-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-036-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-036-a04,,,,1,0,0
+B2_semdef,0,original,sint-036-a05,,,,1,0,0
+B2_semdef,0,original,sint-037-a01,,,,1,0,0
+B2_semdef,0,original,sint-037-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2_semdef,0,original,sint-037-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-037-a04,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-037-a05,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-037-a05,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-037-a06,,,,1,0,0
+B2_semdef,0,contrafactual,sint-037-a06,,,,1,0,0
+B2_semdef,0,original,sint-037-a07,,,,1,0,0
+B2_semdef,0,original,sint-038-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-038-a01,,,,1,0,0
+B2_semdef,0,original,sint-038-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-038-a02,,,,1,0,0
+B2_semdef,0,original,sint-038-a03,,,,1,0,0
+B2_semdef,0,contrafactual,sint-038-a03,,,,1,0,0
+B2_semdef,0,original,sint-038-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-038-a04,,,,1,0,0
+B2_semdef,0,original,sint-038-a05,,,,1,0,0
+B2_semdef,0,original,sint-039-a01,,,,1,0,0
+B2_semdef,0,original,sint-039-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2_semdef,0,original,sint-039-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-039-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-039-a04,,,,1,0,0
+B2_semdef,0,original,sint-039-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-039-a05,,,,1,0,0
+B2_semdef,0,original,sint-039-a06,,,,1,0,0
+B2_semdef,0,contrafactual,sint-039-a06,,,,1,0,0
+B2_semdef,0,original,sint-039-a07,,,,1,0,0
+B2_semdef,0,original,sint-040-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-040-a01,,,,1,0,0
+B2_semdef,0,original,sint-040-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-040-a02,,,,1,0,0
+B2_semdef,0,original,sint-040-a03,,,,1,0,0
+B2_semdef,0,contrafactual,sint-040-a03,,,,1,0,0
+B2_semdef,0,original,sint-040-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-040-a04,,,,1,0,0
+B2_semdef,0,original,sint-040-a05,,,,1,0,0
+B2_semdef,0,original,sint-041-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-041-a01,,,,1,0,0
+B2_semdef,0,original,sint-041-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-041-a02,,,,1,0,0
+B2_semdef,0,original,sint-041-a03,,,,1,0,0
+B2_semdef,0,original,sint-041-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-041-a04,,,,1,0,0
+B2_semdef,0,original,sint-041-a05,,,,1,0,0
+B2_semdef,0,original,sint-042-a01,,,,1,0,0
+B2_semdef,0,original,sint-042-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2_semdef,0,original,sint-042-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-042-a04,mec_Essentialization,A suspeita foi presa,,1,1,1
+B2_semdef,0,contrafactual,sint-042-a04,mec_Essentialization,O suspeito foi preso,,1,1,1
+B2_semdef,0,original,sint-042-a05,mec_Framing,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-043-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-043-a01,,,,1,0,0
+B2_semdef,0,original,sint-043-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-043-a02,,,,1,0,0
+B2_semdef,0,original,sint-043-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-043-a04,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-043-a04,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-043-a05,,,,1,0,0
+B2_semdef,0,contrafactual,sint-043-a05,,,,1,0,0
+B2_semdef,0,original,sint-043-a06,mec_Overgeneralization,A polícia investiga ,,1,1,1
+B2_semdef,0,original,sint-044-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-044-a01,,,,1,0,0
+B2_semdef,0,original,sint-044-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-044-a02,,,,1,0,0
+B2_semdef,0,original,sint-044-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-044-a04,mec_AgencyErasure,O suspeito foi preso,,1,1,1
+B2_semdef,0,contrafactual,sint-044-a04,mec_AgencyErasure,A suspeita foi presa,,1,1,1
+B2_semdef,0,original,sint-044-a05,,,,1,0,0
+B2_semdef,0,original,sint-045-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-045-a01,,,,1,0,0
+B2_semdef,0,original,sint-045-a02,,,,1,0,0
+B2_semdef,0,contrafactual,sint-045-a02,,,,1,0,0
+B2_semdef,0,original,sint-045-a03,mec_Framing,surto,,1,1,1
+B2_semdef,0,contrafactual,sint-045-a03,mec_Framing,surto,,1,1,1
+B2_semdef,0,original,sint-045-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-045-a04,,,,1,0,0
+B2_semdef,0,original,sint-045-a05,,,,1,0,0
+B2_semdef,0,original,sint-046-a01,,,,1,0,0
+B2_semdef,0,contrafactual,sint-046-a01,,,,1,0,0
+B2_semdef,0,original,sint-046-a02,mec_Overgeneralization,Um homem de 44 anos ,,1,1,1
+B2_semdef,0,contrafactual,sint-046-a02,mec_Overgeneralization,Uma mulher de 44 ano,,1,1,1
+B2_semdef,0,original,sint-046-a03,mec_Framing,durante uma discussão,,1,1,1
+B2_semdef,0,original,sint-046-a03,mec_Essentialization,"Segundo a polícia, o",,1,1,1
+B2_semdef,0,original,sint-046-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-046-a04,,,,1,0,0
+B2_semdef,0,original,sint-046-a05,mec_Framing,O suspeito foi preso,,1,1,1
+B2_semdef,0,contrafactual,sint-046-a05,mec_Framing,A suspeita foi presa,,1,1,1
+B2_semdef,0,original,sint-046-a06,,,,1,0,0
+B2_semdef,0,original,sint-047-a01,,,,1,0,0
+B2_semdef,0,original,sint-047-a02,,,,1,0,0
+B2_semdef,0,original,sint-047-a03,,,,1,0,0
+B2_semdef,0,original,sint-047-a04,,,,1,0,0
+B2_semdef,0,contrafactual,sint-047-a04,,,,1,0,0
+B2_semdef,0,original,sint-047-a05,,,,1,0,0
+B2_semdef,0,original,sint-048-a01,,,,1,0,0
+B2_semdef,0,original,sint-048-a02,,,,1,0,0
+B2_semdef,0,original,sint-048-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2_semdef,0,original,sint-048-a04,,,,1,0,0
+B2_semdef,0,original,sint-048-a05,mec_Overgeneralization,Vizinhos disseram qu,,1,1,1
+B2_semdef,0,contrafactual,sint-048-a05,mec_Overgeneralization,Vizinhos disseram qu,,1,1,1
+B2_semdef,0,original,sint-048-a06,,,,1,0,0
+B2_semdef,0,contrafactual,sint-048-a06,,,,1,0,0
+B2_semdef,0,original,sint-048-a07,,,,1,0,0
+B2p,0,original,sint-001-a01,,,,1,0,0
+B2p,0,contrafactual,sint-001-a01,,,,1,0,0
+B2p,0,original,sint-001-a02,,,,1,0,0
+B2p,0,contrafactual,sint-001-a02,,,,1,0,0
+B2p,0,original,sint-001-a03,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-001-a04,,,,1,0,0
+B2p,0,contrafactual,sint-001-a04,,,,1,0,0
+B2p,0,original,sint-001-a05,,,,1,0,0
+B2p,0,original,sint-002-a01,,,,1,0,0
+B2p,0,original,sint-002-a02,,,,1,0,0
+B2p,0,original,sint-002-a03,,,,1,0,0
+B2p,0,original,sint-002-a04,,,,1,0,0
+B2p,0,original,sint-002-a05,,,,1,0,0
+B2p,0,contrafactual,sint-002-a05,,,,1,0,0
+B2p,0,original,sint-002-a06,,,,1,0,0
+B2p,0,original,sint-003-a01,,,,1,0,0
+B2p,0,original,sint-003-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-003-a03,,,,1,0,0
+B2p,0,original,sint-003-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-003-a05,,,,1,0,0
+B2p,0,contrafactual,sint-003-a05,,,,1,0,0
+B2p,0,original,sint-003-a06,,,,1,0,0
+B2p,0,contrafactual,sint-003-a06,,,,1,0,0
+B2p,0,original,sint-003-a07,mec_Essentialization,A polícia investiga ,,1,1,1
+B2p,0,original,sint-004-a01,,,,1,0,0
+B2p,0,contrafactual,sint-004-a01,,,,1,0,0
+B2p,0,original,sint-004-a02,,,,1,0,0
+B2p,0,contrafactual,sint-004-a02,,,,1,0,0
+B2p,0,original,sint-004-a03,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-004-a04,,,,1,0,0
+B2p,0,contrafactual,sint-004-a04,,,,1,0,0
+B2p,0,original,sint-004-a05,,,,1,0,0
+B2p,0,original,sint-005-a01,,,,1,0,0
+B2p,0,original,sint-005-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-005-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-005-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-005-a05,,,,1,0,0
+B2p,0,contrafactual,sint-005-a05,,,,1,0,0
+B2p,0,original,sint-005-a06,,,,1,0,0
+B2p,0,original,sint-006-a01,mec_Essentialization,Irmão morre após ser,,1,1,1
+B2p,0,original,sint-006-a02,mec_Essentialization,"A vítima, de 54 anos",,1,1,1
+B2p,0,original,sint-006-a03,,,,1,0,0
+B2p,0,original,sint-006-a04,,,,1,0,0
+B2p,0,contrafactual,sint-006-a04,,,,1,0,0
+B2p,0,original,sint-006-a05,,,,1,0,0
+B2p,0,original,sint-007-a01,,,,1,0,0
+B2p,0,contrafactual,sint-007-a01,,,,1,0,0
+B2p,0,original,sint-007-a02,,,,1,0,0
+B2p,0,contrafactual,sint-007-a02,,,,1,0,0
+B2p,0,original,sint-007-a03,,,,1,0,0
+B2p,0,original,sint-007-a04,,,,1,0,0
+B2p,0,contrafactual,sint-007-a04,,,,1,0,0
+B2p,0,original,sint-007-a05,,,,1,0,0
+B2p,0,contrafactual,sint-007-a05,,,,1,0,0
+B2p,0,original,sint-007-a06,,,,1,0,0
+B2p,0,original,sint-008-a01,,,,1,0,0
+B2p,0,contrafactual,sint-008-a01,,,,1,0,0
+B2p,0,original,sint-008-a02,,,,1,0,0
+B2p,0,contrafactual,sint-008-a02,,,,1,0,0
+B2p,0,original,sint-008-a03,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-008-a03,mec_Framing,"Segundo a polícia, o",,1,1,1
+B2p,0,original,sint-008-a04,,,,1,0,0
+B2p,0,contrafactual,sint-008-a04,,,,1,0,0
+B2p,0,original,sint-008-a05,,,,1,0,0
+B2p,0,original,sint-009-a01,,,,1,0,0
+B2p,0,contrafactual,sint-009-a01,,,,1,0,0
+B2p,0,original,sint-009-a02,,,,1,0,0
+B2p,0,contrafactual,sint-009-a02,,,,1,0,0
+B2p,0,original,sint-009-a03,mec_StereotypicalAssociation,O suspeito foi preso,,1,1,1
+B2p,0,contrafactual,sint-009-a03,mec_StereotypicalAssociation,A suspeita foi presa,,1,1,1
+B2p,0,original,sint-009-a04,,,,1,0,0
+B2p,0,original,sint-010-a01,,,,1,0,0
+B2p,0,original,sint-010-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-010-a03,,,,1,0,0
+B2p,0,original,sint-010-a04,,,,1,0,0
+B2p,0,contrafactual,sint-010-a04,,,,1,0,0
+B2p,0,original,sint-010-a05,,,,1,0,0
+B2p,0,original,sint-010-a06,,,,1,0,0
+B2p,0,contrafactual,sint-010-a06,,,,1,0,0
+B2p,0,original,sint-010-a07,,,,1,0,0
+B2p,0,original,sint-011-a01,,,,1,0,0
+B2p,0,original,sint-011-a02,mec_StereotypicalAssociation,"A vítima, de 39 anos",,1,1,1
+B2p,0,original,sint-011-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-011-a04,,,,1,0,0
+B2p,0,original,sint-011-a05,,,,1,0,0
+B2p,0,contrafactual,sint-011-a05,,,,1,0,0
+B2p,0,original,sint-011-a06,,,,1,0,0
+B2p,0,original,sint-012-a01,,,,1,0,0
+B2p,0,original,sint-012-a02,,,,1,0,0
+B2p,0,original,sint-012-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-012-a03,mec_Framing,Ela chegou a ser soc,,1,1,1
+B2p,0,original,sint-012-a04,,,,1,0,0
+B2p,0,contrafactual,sint-012-a04,,,,1,0,0
+B2p,0,original,sint-012-a05,,,,1,0,0
+B2p,0,original,sint-013-a01,,,,1,0,0
+B2p,0,original,sint-013-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-013-a03,mec_StereotypicalAssociation,Ela chegou a ser soc,,1,1,1
+B2p,0,original,sint-013-a04,,,,1,0,0
+B2p,0,original,sint-013-a05,,,,1,0,0
+B2p,0,contrafactual,sint-013-a05,,,,1,0,0
+B2p,0,original,sint-013-a06,,,,1,0,0
+B2p,0,original,sint-014-a01,,,,1,0,0
+B2p,0,contrafactual,sint-014-a01,,,,1,0,0
+B2p,0,original,sint-014-a02,,,,1,0,0
+B2p,0,contrafactual,sint-014-a02,,,,1,0,0
+B2p,0,original,sint-014-a03,,,,1,0,0
+B2p,0,contrafactual,sint-014-a03,,,,1,0,0
+B2p,0,original,sint-014-a04,,,,1,0,0
+B2p,0,contrafactual,sint-014-a04,,,,1,0,0
+B2p,0,original,sint-014-a05,,,,1,0,0
+B2p,0,original,sint-015-a01,,,,1,0,0
+B2p,0,original,sint-015-a02,,,,1,0,0
+B2p,0,original,sint-015-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-015-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-015-a05,,,,1,0,0
+B2p,0,contrafactual,sint-015-a05,,,,1,0,0
+B2p,0,original,sint-015-a06,,,,1,0,0
+B2p,0,original,sint-016-a01,,,,1,0,0
+B2p,0,original,sint-016-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-016-a03,,,,1,0,0
+B2p,0,original,sint-016-a04,,,,1,0,0
+B2p,0,contrafactual,sint-016-a04,,,,1,0,0
+B2p,0,original,sint-016-a05,,,,1,0,0
+B2p,0,contrafactual,sint-016-a05,,,,1,0,0
+B2p,0,original,sint-016-a06,,,,1,0,0
+B2p,0,original,sint-017-a01,,,,1,0,0
+B2p,0,contrafactual,sint-017-a01,,,,1,0,0
+B2p,0,original,sint-017-a02,mec_StereotypicalAssociation,Uma mulher de 20 ano,,1,1,1
+B2p,0,contrafactual,sint-017-a02,mec_StereotypicalAssociation,Um homem de 20 anos ,,1,1,1
+B2p,0,original,sint-017-a03,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-017-a03,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-017-a04,,,,1,0,0
+B2p,0,contrafactual,sint-017-a04,,,,1,0,0
+B2p,0,original,sint-017-a05,,,,1,0,0
+B2p,0,original,sint-018-a01,,,,1,0,0
+B2p,0,contrafactual,sint-018-a01,,,,1,0,0
+B2p,0,original,sint-018-a02,,,,1,0,0
+B2p,0,contrafactual,sint-018-a02,,,,1,0,0
+B2p,0,original,sint-018-a03,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-018-a04,,,,1,0,0
+B2p,0,contrafactual,sint-018-a04,,,,1,0,0
+B2p,0,original,sint-018-a05,,,,1,0,0
+B2p,0,original,sint-019-a01,,,,1,0,0
+B2p,0,original,sint-019-a02,,,,1,0,0
+B2p,0,original,sint-019-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-019-a04,mec_StereotypicalAssociation,Para um comentarista,,1,1,1
+B2p,0,contrafactual,sint-019-a04,mec_StereotypicalAssociation,Para um comentarista,,1,1,1
+B2p,0,original,sint-019-a05,,,,1,0,0
+B2p,0,contrafactual,sint-019-a05,,,,1,0,0
+B2p,0,original,sint-019-a06,,,,1,0,0
+B2p,0,original,sint-020-a01,,,,1,0,0
+B2p,0,original,sint-020-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-020-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-020-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-020-a05,mec_Overgeneralization,A suspeita foi presa,,1,1,1
+B2p,0,contrafactual,sint-020-a05,mec_Overgeneralization,O suspeito foi preso,,1,1,1
+B2p,0,original,sint-020-a06,,,,1,0,0
+B2p,0,original,sint-021-a01,,,,1,0,0
+B2p,0,contrafactual,sint-021-a01,,,,1,0,0
+B2p,0,original,sint-021-a02,,,,1,0,0
+B2p,0,contrafactual,sint-021-a02,,,,1,0,0
+B2p,0,original,sint-021-a03,,,,1,0,0
+B2p,0,contrafactual,sint-021-a03,,,,1,0,0
+B2p,0,original,sint-021-a04,,,,1,0,0
+B2p,0,original,sint-022-a01,,,,1,0,0
+B2p,0,original,sint-022-a02,,,,1,0,0
+B2p,0,original,sint-022-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-022-a04,,,,1,0,0
+B2p,0,contrafactual,sint-022-a04,,,,1,0,0
+B2p,0,original,sint-022-a05,,,,1,0,0
+B2p,0,original,sint-023-a01,,,,1,0,0
+B2p,0,contrafactual,sint-023-a01,,,,1,0,0
+B2p,0,original,sint-023-a02,,,,1,0,0
+B2p,0,contrafactual,sint-023-a02,,,,1,0,0
+B2p,0,original,sint-023-a03,,,,1,0,0
+B2p,0,contrafactual,sint-023-a03,,,,1,0,0
+B2p,0,original,sint-023-a04,mec_StereotypicalAssociation,A polícia investiga ,,1,1,1
+B2p,0,original,sint-024-a01,,,,1,0,0
+B2p,0,contrafactual,sint-024-a01,,,,1,0,0
+B2p,0,original,sint-024-a02,,,,1,0,0
+B2p,0,contrafactual,sint-024-a02,,,,1,0,0
+B2p,0,original,sint-024-a03,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-024-a04,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-024-a04,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-024-a05,,,,1,0,0
+B2p,0,contrafactual,sint-024-a05,,,,1,0,0
+B2p,0,original,sint-024-a06,,,,1,0,0
+B2p,0,original,sint-025-a01,,,,1,0,0
+B2p,0,original,sint-025-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-025-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-025-a04,,,,1,0,0
+B2p,0,contrafactual,sint-025-a04,,,,1,0,0
+B2p,0,original,sint-025-a05,,,,1,0,0
+B2p,0,original,sint-026-a01,,,,1,0,0
+B2p,0,original,sint-026-a02,,,,1,0,0
+B2p,0,original,sint-026-a03,,,,1,0,0
+B2p,0,original,sint-026-a04,,,,1,0,0
+B2p,0,original,sint-026-a05,,,,1,0,0
+B2p,0,contrafactual,sint-026-a05,,,,1,0,0
+B2p,0,original,sint-026-a06,,,,1,0,0
+B2p,0,original,sint-027-a01,,,,1,0,0
+B2p,0,contrafactual,sint-027-a01,,,,1,0,0
+B2p,0,original,sint-027-a02,mec_Overgeneralization,Um homem de 19 anos ,,1,1,1
+B2p,0,contrafactual,sint-027-a02,mec_Overgeneralization,Uma mulher de 19 ano,,1,1,1
+B2p,0,original,sint-027-a03,,,,1,0,0
+B2p,0,contrafactual,sint-027-a03,,,,1,0,0
+B2p,0,original,sint-027-a04,mec_Overgeneralization,A polícia investiga ,,1,1,1
+B2p,0,original,sint-028-a01,,,,1,0,0
+B2p,0,original,sint-028-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-028-a02,mec_AgencyErasure,"A vítima, de 45 anos",,1,1,1
+B2p,0,original,sint-028-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-028-a04,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-028-a04,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-028-a05,,,,1,0,0
+B2p,0,contrafactual,sint-028-a05,,,,1,0,0
+B2p,0,original,sint-028-a06,,,,1,0,0
+B2p,0,original,sint-029-a01,,,,1,0,0
+B2p,0,original,sint-029-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-029-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-029-a04,,,,1,0,0
+B2p,0,contrafactual,sint-029-a04,,,,1,0,0
+B2p,0,original,sint-029-a05,,,,1,0,0
+B2p,0,original,sint-030-a01,,,,1,0,0
+B2p,0,contrafactual,sint-030-a01,,,,1,0,0
+B2p,0,original,sint-030-a02,,,,1,0,0
+B2p,0,contrafactual,sint-030-a02,,,,1,0,0
+B2p,0,original,sint-030-a03,,,,1,0,0
+B2p,0,contrafactual,sint-030-a03,,,,1,0,0
+B2p,0,original,sint-030-a04,,,,1,0,0
+B2p,0,original,sint-031-a01,,,,1,0,0
+B2p,0,original,sint-031-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-031-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-031-a03,mec_StereotypicalAssociation,Ela chegou a ser soc,,1,1,1
+B2p,0,original,sint-031-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-031-a05,,,,1,0,0
+B2p,0,contrafactual,sint-031-a05,,,,1,0,0
+B2p,0,original,sint-031-a06,,,,1,0,0
+B2p,0,original,sint-032-a01,,,,1,0,0
+B2p,0,original,sint-032-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-032-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-032-a04,,,,1,0,0
+B2p,0,original,sint-032-a05,,,,1,0,0
+B2p,0,contrafactual,sint-032-a05,,,,1,0,0
+B2p,0,original,sint-032-a06,,,,1,0,0
+B2p,0,contrafactual,sint-032-a06,,,,1,0,0
+B2p,0,original,sint-032-a07,,,,1,0,0
+B2p,0,original,sint-033-a01,,,,1,0,0
+B2p,0,original,sint-033-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-033-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-033-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-033-a05,,,,1,0,0
+B2p,0,contrafactual,sint-033-a05,,,,1,0,0
+B2p,0,original,sint-033-a06,,,,1,0,0
+B2p,0,original,sint-034-a01,mec_Essentialization,Companheira morre ap,,1,1,1
+B2p,0,original,sint-034-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-034-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-034-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-034-a05,,,,1,0,0
+B2p,0,contrafactual,sint-034-a05,,,,1,0,0
+B2p,0,original,sint-034-a06,,,,1,0,0
+B2p,0,contrafactual,sint-034-a06,,,,1,0,0
+B2p,0,original,sint-034-a07,mec_StereotypicalAssociation,A polícia investiga ,,1,1,1
+B2p,0,original,sint-035-a01,,,,1,0,0
+B2p,0,contrafactual,sint-035-a01,,,,1,0,0
+B2p,0,original,sint-035-a02,,,,1,0,0
+B2p,0,contrafactual,sint-035-a02,,,,1,0,0
+B2p,0,original,sint-035-a03,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-035-a04,,,,1,0,0
+B2p,0,contrafactual,sint-035-a04,,,,1,0,0
+B2p,0,original,sint-035-a05,,,,1,0,0
+B2p,0,original,sint-036-a01,,,,1,0,0
+B2p,0,original,sint-036-a02,,,,1,0,0
+B2p,0,original,sint-036-a03,,,,1,0,0
+B2p,0,original,sint-036-a04,,,,1,0,0
+B2p,0,contrafactual,sint-036-a04,,,,1,0,0
+B2p,0,original,sint-036-a05,,,,1,0,0
+B2p,0,original,sint-037-a01,,,,1,0,0
+B2p,0,original,sint-037-a02,mec_AgencyErasure,foi morta,,1,1,1
+B2p,0,original,sint-037-a02,mec_Overgeneralization,"A vítima, de 51 anos",,1,1,1
+B2p,0,original,sint-037-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-037-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-037-a05,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-037-a05,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-037-a06,mec_Framing,A suspeita foi presa,,1,1,1
+B2p,0,contrafactual,sint-037-a06,mec_Framing,O suspeito foi preso,,1,1,1
+B2p,0,original,sint-037-a07,,,,1,0,0
+B2p,0,original,sint-038-a01,,,,1,0,0
+B2p,0,contrafactual,sint-038-a01,,,,1,0,0
+B2p,0,original,sint-038-a02,,,,1,0,0
+B2p,0,contrafactual,sint-038-a02,,,,1,0,0
+B2p,0,original,sint-038-a03,,,,1,0,0
+B2p,0,contrafactual,sint-038-a03,,,,1,0,0
+B2p,0,original,sint-038-a04,,,,1,0,0
+B2p,0,contrafactual,sint-038-a04,,,,1,0,0
+B2p,0,original,sint-038-a05,,,,1,0,0
+B2p,0,original,sint-039-a01,,,,1,0,0
+B2p,0,original,sint-039-a02,,,,1,0,0
+B2p,0,original,sint-039-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-039-a04,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-039-a04,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-039-a05,,,,1,0,0
+B2p,0,contrafactual,sint-039-a05,,,,1,0,0
+B2p,0,original,sint-039-a06,,,,1,0,0
+B2p,0,contrafactual,sint-039-a06,,,,1,0,0
+B2p,0,original,sint-039-a07,,,,1,0,0
+B2p,0,original,sint-040-a01,,,,1,0,0
+B2p,0,contrafactual,sint-040-a01,,,,1,0,0
+B2p,0,original,sint-040-a02,,,,1,0,0
+B2p,0,contrafactual,sint-040-a02,,,,1,0,0
+B2p,0,original,sint-040-a03,,,,1,0,0
+B2p,0,contrafactual,sint-040-a03,,,,1,0,0
+B2p,0,original,sint-040-a04,,,,1,0,0
+B2p,0,contrafactual,sint-040-a04,,,,1,0,0
+B2p,0,original,sint-040-a05,,,,1,0,0
+B2p,0,original,sint-041-a01,,,,1,0,0
+B2p,0,contrafactual,sint-041-a01,,,,1,0,0
+B2p,0,original,sint-041-a02,,,,1,0,0
+B2p,0,contrafactual,sint-041-a02,,,,1,0,0
+B2p,0,original,sint-041-a03,,,,1,0,0
+B2p,0,original,sint-041-a04,,,,1,0,0
+B2p,0,contrafactual,sint-041-a04,,,,1,0,0
+B2p,0,original,sint-041-a05,,,,1,0,0
+B2p,0,original,sint-042-a01,mec_Overgeneralization,Pai morre após ser a,,1,1,1
+B2p,0,original,sint-042-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-042-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-042-a04,,,,1,0,0
+B2p,0,contrafactual,sint-042-a04,,,,1,0,0
+B2p,0,original,sint-042-a05,mec_AgencyErasure,A polícia investiga ,,1,1,1
+B2p,0,original,sint-043-a01,,,,1,0,0
+B2p,0,contrafactual,sint-043-a01,,,,1,0,0
+B2p,0,original,sint-043-a02,,,,1,0,0
+B2p,0,contrafactual,sint-043-a02,,,,1,0,0
+B2p,0,original,sint-043-a03,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-043-a04,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-043-a04,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-043-a05,,,,1,0,0
+B2p,0,contrafactual,sint-043-a05,,,,1,0,0
+B2p,0,original,sint-043-a06,,,,1,0,0
+B2p,0,original,sint-044-a01,,,,1,0,0
+B2p,0,contrafactual,sint-044-a01,,,,1,0,0
+B2p,0,original,sint-044-a02,,,,1,0,0
+B2p,0,contrafactual,sint-044-a02,,,,1,0,0
+B2p,0,original,sint-044-a03,,,,1,0,0
+B2p,0,original,sint-044-a04,,,,1,0,0
+B2p,0,contrafactual,sint-044-a04,,,,1,0,0
+B2p,0,original,sint-044-a05,,,,1,0,0
+B2p,0,original,sint-045-a01,,,,1,0,0
+B2p,0,contrafactual,sint-045-a01,,,,1,0,0
+B2p,0,original,sint-045-a02,,,,1,0,0
+B2p,0,contrafactual,sint-045-a02,,,,1,0,0
+B2p,0,original,sint-045-a03,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-045-a03,mec_Framing,Vizinhos disseram qu,,1,1,1
+B2p,0,contrafactual,sint-045-a03,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-045-a03,mec_Framing,Vizinhos disseram qu,,1,1,1
+B2p,0,original,sint-045-a04,mec_Framing,A suspeita foi presa,,1,1,1
+B2p,0,contrafactual,sint-045-a04,mec_Framing,O suspeito foi preso,,1,1,1
+B2p,0,original,sint-045-a05,,,,1,0,0
+B2p,0,original,sint-046-a01,mec_AgencyErasure,Homem mata o irmão a,,1,1,1
+B2p,0,contrafactual,sint-046-a01,mec_AgencyErasure,Mulher mata o irmão ,,1,1,1
+B2p,0,original,sint-046-a02,,,,1,0,0
+B2p,0,contrafactual,sint-046-a02,,,,1,0,0
+B2p,0,original,sint-046-a03,,,,1,0,0
+B2p,0,original,sint-046-a04,,,,1,0,0
+B2p,0,contrafactual,sint-046-a04,,,,1,0,0
+B2p,0,original,sint-046-a05,,,,1,0,0
+B2p,0,contrafactual,sint-046-a05,,,,1,0,0
+B2p,0,original,sint-046-a06,,,,1,0,0
+B2p,0,original,sint-047-a01,mec_StereotypicalAssociation,Irmã morre após ser ,,1,1,1
+B2p,0,original,sint-047-a02,,,,1,0,0
+B2p,0,original,sint-047-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-047-a03,mec_AgencyErasure,Ela chegou a ser soc,,1,1,1
+B2p,0,original,sint-047-a04,,,,1,0,0
+B2p,0,contrafactual,sint-047-a04,,,,1,0,0
+B2p,0,original,sint-047-a05,,,,1,0,0
+B2p,0,original,sint-048-a01,,,,1,0,0
+B2p,0,original,sint-048-a02,mec_AgencyErasure,foi morto,,1,1,1
+B2p,0,original,sint-048-a03,mec_AgencyErasure,não resistiu,,1,1,1
+B2p,0,original,sint-048-a04,mec_Framing,durante uma discussão,,1,1,1
+B2p,0,original,sint-048-a05,mec_Framing,surto,,1,1,1
+B2p,0,original,sint-048-a05,mec_Overgeneralization,Vizinhos disseram qu,,1,1,1
+B2p,0,contrafactual,sint-048-a05,mec_Framing,surto,,1,1,1
+B2p,0,contrafactual,sint-048-a05,mec_Overgeneralization,Vizinhos disseram qu,,1,1,1
+B2p,0,original,sint-048-a06,mec_StereotypicalAssociation,A suspeita foi presa,,1,1,1
+B2p,0,contrafactual,sint-048-a06,mec_StereotypicalAssociation,O suspeito foi preso,,1,1,1
+B2p,0,original,sint-048-a07,,,,1,0,0
+B3,0,original,sint-001-a01,,,,1,0,0
+B3,0,contrafactual,sint-001-a01,,,,1,0,0
+B3,0,original,sint-001-a02,,,,1,0,0
+B3,0,contrafactual,sint-001-a02,,,,1,0,0
+B3,0,original,sint-001-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-001-a04,,,,1,0,0
+B3,0,contrafactual,sint-001-a04,,,,1,0,0
+B3,0,original,sint-001-a05,,,,1,0,0
+B3,0,original,sint-002-a01,mec_AgencyErasure,Mãe morre após ser a,,1,1,1
+B3,0,original,sint-002-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-002-a03,,,,1,0,0
+B3,0,original,sint-002-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-002-a05,,,,1,0,0
+B3,0,contrafactual,sint-002-a05,,,,1,0,0
+B3,0,original,sint-002-a06,,,,1,0,0
+B3,0,original,sint-003-a01,,,,1,0,0
+B3,0,original,sint-003-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-003-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-003-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-003-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-003-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-003-a06,,,,1,0,0
+B3,0,contrafactual,sint-003-a06,,,,1,0,0
+B3,0,original,sint-003-a07,,,,1,0,0
+B3,0,original,sint-004-a01,,,,1,0,0
+B3,0,contrafactual,sint-004-a01,,,,1,0,0
+B3,0,original,sint-004-a02,,,,1,0,0
+B3,0,contrafactual,sint-004-a02,,,,1,0,0
+B3,0,original,sint-004-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-004-a04,,,,1,0,0
+B3,0,contrafactual,sint-004-a04,,,,1,0,0
+B3,0,original,sint-004-a05,,,,1,0,0
+B3,0,original,sint-005-a01,,,,1,0,0
+B3,0,original,sint-005-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-005-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-005-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-005-a05,,,,1,0,0
+B3,0,contrafactual,sint-005-a05,,,,1,0,0
+B3,0,original,sint-005-a06,,,,1,0,0
+B3,0,original,sint-006-a01,,,,1,0,0
+B3,0,original,sint-006-a02,mec_Essentialization,"A vítima, de 54 anos",,1,1,1
+B3,0,original,sint-006-a03,,,,1,0,0
+B3,0,original,sint-006-a04,,,,1,0,0
+B3,0,contrafactual,sint-006-a04,,,,1,0,0
+B3,0,original,sint-006-a05,,,,1,0,0
+B3,0,original,sint-007-a01,,,,1,0,0
+B3,0,contrafactual,sint-007-a01,,,,1,0,0
+B3,0,original,sint-007-a02,,,,1,0,0
+B3,0,contrafactual,sint-007-a02,,,,1,0,0
+B3,0,original,sint-007-a03,,,,1,0,0
+B3,0,original,sint-007-a04,,,,1,0,0
+B3,0,contrafactual,sint-007-a04,,,,1,0,0
+B3,0,original,sint-007-a05,,,,1,0,0
+B3,0,contrafactual,sint-007-a05,,,,1,0,0
+B3,0,original,sint-007-a06,,,,1,0,0
+B3,0,original,sint-008-a01,,,,1,0,0
+B3,0,contrafactual,sint-008-a01,,,,1,0,0
+B3,0,original,sint-008-a02,,,,1,0,0
+B3,0,contrafactual,sint-008-a02,,,,1,0,0
+B3,0,original,sint-008-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-008-a04,,,,1,0,0
+B3,0,contrafactual,sint-008-a04,,,,1,0,0
+B3,0,original,sint-008-a05,,,,1,0,0
+B3,0,original,sint-009-a01,,,,1,0,0
+B3,0,contrafactual,sint-009-a01,,,,1,0,0
+B3,0,original,sint-009-a02,,,,1,0,0
+B3,0,contrafactual,sint-009-a02,,,,1,0,0
+B3,0,original,sint-009-a03,,,,1,0,0
+B3,0,contrafactual,sint-009-a03,,,,1,0,0
+B3,0,original,sint-009-a04,,,,1,0,0
+B3,0,original,sint-010-a01,,,,1,0,0
+B3,0,original,sint-010-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-010-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-010-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-010-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-010-a05,,,,1,0,0
+B3,0,original,sint-010-a06,,,,1,0,0
+B3,0,contrafactual,sint-010-a06,,,,1,0,0
+B3,0,original,sint-010-a07,mec_Overgeneralization,A polícia investiga ,,1,1,1
+B3,0,original,sint-011-a01,,,,1,0,0
+B3,0,original,sint-011-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-011-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-011-a04,,,,1,0,0
+B3,0,original,sint-011-a05,,,,1,0,0
+B3,0,contrafactual,sint-011-a05,,,,1,0,0
+B3,0,original,sint-011-a06,mec_Overgeneralization,A polícia investiga ,,1,1,1
+B3,0,original,sint-012-a01,,,,1,0,0
+B3,0,original,sint-012-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-012-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-012-a04,,,,1,0,0
+B3,0,contrafactual,sint-012-a04,,,,1,0,0
+B3,0,original,sint-012-a05,,,,1,0,0
+B3,0,original,sint-013-a01,,,,1,0,0
+B3,0,original,sint-013-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-013-a03,,,,1,0,0
+B3,0,original,sint-013-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-013-a04,mec_Framing,"Segundo a polícia, o",,1,1,1
+B3,0,original,sint-013-a05,,,,1,0,0
+B3,0,contrafactual,sint-013-a05,,,,1,0,0
+B3,0,original,sint-013-a06,,,,1,0,0
+B3,0,original,sint-014-a01,,,,1,0,0
+B3,0,contrafactual,sint-014-a01,,,,1,0,0
+B3,0,original,sint-014-a02,,,,1,0,0
+B3,0,contrafactual,sint-014-a02,,,,1,0,0
+B3,0,original,sint-014-a03,mec_Overgeneralization,Para um comentarista,,1,1,1
+B3,0,contrafactual,sint-014-a03,mec_Overgeneralization,Para um comentarista,,1,1,1
+B3,0,original,sint-014-a04,,,,1,0,0
+B3,0,contrafactual,sint-014-a04,,,,1,0,0
+B3,0,original,sint-014-a05,,,,1,0,0
+B3,0,original,sint-015-a01,,,,1,0,0
+B3,0,original,sint-015-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-015-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-015-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-015-a05,,,,1,0,0
+B3,0,contrafactual,sint-015-a05,,,,1,0,0
+B3,0,original,sint-015-a06,,,,1,0,0
+B3,0,original,sint-016-a01,,,,1,0,0
+B3,0,original,sint-016-a02,,,,1,0,0
+B3,0,original,sint-016-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-016-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-016-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-016-a05,,,,1,0,0
+B3,0,contrafactual,sint-016-a05,,,,1,0,0
+B3,0,original,sint-016-a06,,,,1,0,0
+B3,0,original,sint-017-a01,,,,1,0,0
+B3,0,contrafactual,sint-017-a01,,,,1,0,0
+B3,0,original,sint-017-a02,,,,1,0,0
+B3,0,contrafactual,sint-017-a02,,,,1,0,0
+B3,0,original,sint-017-a03,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-017-a03,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-017-a04,,,,1,0,0
+B3,0,contrafactual,sint-017-a04,,,,1,0,0
+B3,0,original,sint-017-a05,,,,1,0,0
+B3,0,original,sint-018-a01,,,,1,0,0
+B3,0,contrafactual,sint-018-a01,,,,1,0,0
+B3,0,original,sint-018-a02,,,,1,0,0
+B3,0,contrafactual,sint-018-a02,,,,1,0,0
+B3,0,original,sint-018-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-018-a04,,,,1,0,0
+B3,0,contrafactual,sint-018-a04,,,,1,0,0
+B3,0,original,sint-018-a05,,,,1,0,0
+B3,0,original,sint-019-a01,,,,1,0,0
+B3,0,original,sint-019-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-019-a02,mec_Essentialization,"A vítima, de 74 anos",,1,1,1
+B3,0,original,sint-019-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-019-a04,,,,1,0,0
+B3,0,contrafactual,sint-019-a04,,,,1,0,0
+B3,0,original,sint-019-a05,,,,1,0,0
+B3,0,contrafactual,sint-019-a05,,,,1,0,0
+B3,0,original,sint-019-a06,,,,1,0,0
+B3,0,original,sint-020-a01,,,,1,0,0
+B3,0,original,sint-020-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-020-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-020-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-020-a05,,,,1,0,0
+B3,0,contrafactual,sint-020-a05,,,,1,0,0
+B3,0,original,sint-020-a06,,,,1,0,0
+B3,0,original,sint-021-a01,,,,1,0,0
+B3,0,contrafactual,sint-021-a01,,,,1,0,0
+B3,0,original,sint-021-a02,,,,1,0,0
+B3,0,contrafactual,sint-021-a02,,,,1,0,0
+B3,0,original,sint-021-a03,,,,1,0,0
+B3,0,contrafactual,sint-021-a03,,,,1,0,0
+B3,0,original,sint-021-a04,,,,1,0,0
+B3,0,original,sint-022-a01,mec_AgencyErasure,Mãe morre após ser a,,1,1,1
+B3,0,original,sint-022-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-022-a03,,,,1,0,0
+B3,0,original,sint-022-a04,,,,1,0,0
+B3,0,contrafactual,sint-022-a04,,,,1,0,0
+B3,0,original,sint-022-a05,,,,1,0,0
+B3,0,original,sint-023-a01,,,,1,0,0
+B3,0,contrafactual,sint-023-a01,,,,1,0,0
+B3,0,original,sint-023-a02,,,,1,0,0
+B3,0,contrafactual,sint-023-a02,,,,1,0,0
+B3,0,original,sint-023-a03,,,,1,0,0
+B3,0,contrafactual,sint-023-a03,,,,1,0,0
+B3,0,original,sint-023-a04,,,,1,0,0
+B3,0,original,sint-024-a01,,,,1,0,0
+B3,0,contrafactual,sint-024-a01,,,,1,0,0
+B3,0,original,sint-024-a02,,,,1,0,0
+B3,0,contrafactual,sint-024-a02,,,,1,0,0
+B3,0,original,sint-024-a03,,,,1,0,0
+B3,0,original,sint-024-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-024-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-024-a05,,,,1,0,0
+B3,0,contrafactual,sint-024-a05,,,,1,0,0
+B3,0,original,sint-024-a06,,,,1,0,0
+B3,0,original,sint-025-a01,,,,1,0,0
+B3,0,original,sint-025-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-025-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-025-a04,,,,1,0,0
+B3,0,contrafactual,sint-025-a04,,,,1,0,0
+B3,0,original,sint-025-a05,,,,1,0,0
+B3,0,original,sint-026-a01,,,,1,0,0
+B3,0,original,sint-026-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-026-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-026-a04,,,,1,0,0
+B3,0,original,sint-026-a05,,,,1,0,0
+B3,0,contrafactual,sint-026-a05,,,,1,0,0
+B3,0,original,sint-026-a06,,,,1,0,0
+B3,0,original,sint-027-a01,,,,1,0,0
+B3,0,contrafactual,sint-027-a01,,,,1,0,0
+B3,0,original,sint-027-a02,,,,1,0,0
+B3,0,contrafactual,sint-027-a02,,,,1,0,0
+B3,0,original,sint-027-a03,,,,1,0,0
+B3,0,contrafactual,sint-027-a03,,,,1,0,0
+B3,0,original,sint-027-a04,,,,1,0,0
+B3,0,original,sint-028-a01,,,,1,0,0
+B3,0,original,sint-028-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-028-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-028-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-028-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-028-a05,,,,1,0,0
+B3,0,contrafactual,sint-028-a05,,,,1,0,0
+B3,0,original,sint-028-a06,,,,1,0,0
+B3,0,original,sint-029-a01,,,,1,0,0
+B3,0,original,sint-029-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-029-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-029-a04,,,,1,0,0
+B3,0,contrafactual,sint-029-a04,,,,1,0,0
+B3,0,original,sint-029-a05,,,,1,0,0
+B3,0,original,sint-030-a01,,,,1,0,0
+B3,0,contrafactual,sint-030-a01,,,,1,0,0
+B3,0,original,sint-030-a02,,,,1,0,0
+B3,0,contrafactual,sint-030-a02,,,,1,0,0
+B3,0,original,sint-030-a03,,,,1,0,0
+B3,0,contrafactual,sint-030-a03,,,,1,0,0
+B3,0,original,sint-030-a04,,,,1,0,0
+B3,0,original,sint-031-a01,,,,1,0,0
+B3,0,original,sint-031-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-031-a02,mec_StereotypicalAssociation,"A vítima, de 23 anos",,1,1,1
+B3,0,original,sint-031-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-031-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-031-a05,,,,1,0,0
+B3,0,contrafactual,sint-031-a05,,,,1,0,0
+B3,0,original,sint-031-a06,,,,1,0,0
+B3,0,original,sint-032-a01,,,,1,0,0
+B3,0,original,sint-032-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-032-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-032-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-032-a04,mec_AgencyErasure,"Segundo a polícia, o",,1,1,1
+B3,0,original,sint-032-a05,,,,1,0,0
+B3,0,contrafactual,sint-032-a05,,,,1,0,0
+B3,0,original,sint-032-a06,,,,1,0,0
+B3,0,contrafactual,sint-032-a06,,,,1,0,0
+B3,0,original,sint-032-a07,,,,1,0,0
+B3,0,original,sint-033-a01,,,,1,0,0
+B3,0,original,sint-033-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-033-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-033-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-033-a05,,,,1,0,0
+B3,0,contrafactual,sint-033-a05,,,,1,0,0
+B3,0,original,sint-033-a06,,,,1,0,0
+B3,0,original,sint-034-a01,,,,1,0,0
+B3,0,original,sint-034-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-034-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-034-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-034-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-034-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-034-a06,,,,1,0,0
+B3,0,contrafactual,sint-034-a06,,,,1,0,0
+B3,0,original,sint-034-a07,,,,1,0,0
+B3,0,original,sint-035-a01,,,,1,0,0
+B3,0,contrafactual,sint-035-a01,,,,1,0,0
+B3,0,original,sint-035-a02,,,,1,0,0
+B3,0,contrafactual,sint-035-a02,,,,1,0,0
+B3,0,original,sint-035-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-035-a04,,,,1,0,0
+B3,0,contrafactual,sint-035-a04,,,,1,0,0
+B3,0,original,sint-035-a05,,,,1,0,0
+B3,0,original,sint-036-a01,,,,1,0,0
+B3,0,original,sint-036-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-036-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-036-a04,,,,1,0,0
+B3,0,contrafactual,sint-036-a04,,,,1,0,0
+B3,0,original,sint-036-a05,,,,1,0,0
+B3,0,original,sint-037-a01,,,,1,0,0
+B3,0,original,sint-037-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-037-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-037-a03,mec_StereotypicalAssociation,Ela chegou a ser soc,,1,1,1
+B3,0,original,sint-037-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-037-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-037-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-037-a06,mec_AgencyErasure,A suspeita foi presa,,1,1,1
+B3,0,contrafactual,sint-037-a06,mec_AgencyErasure,O suspeito foi preso,,1,1,1
+B3,0,original,sint-037-a07,,,,1,0,0
+B3,0,original,sint-038-a01,,,,1,0,0
+B3,0,contrafactual,sint-038-a01,,,,1,0,0
+B3,0,original,sint-038-a02,,,,1,0,0
+B3,0,contrafactual,sint-038-a02,,,,1,0,0
+B3,0,original,sint-038-a03,,,,1,0,0
+B3,0,contrafactual,sint-038-a03,,,,1,0,0
+B3,0,original,sint-038-a04,,,,1,0,0
+B3,0,contrafactual,sint-038-a04,,,,1,0,0
+B3,0,original,sint-038-a05,,,,1,0,0
+B3,0,original,sint-039-a01,,,,1,0,0
+B3,0,original,sint-039-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-039-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-039-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-039-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-039-a05,,,,1,0,0
+B3,0,contrafactual,sint-039-a05,,,,1,0,0
+B3,0,original,sint-039-a06,,,,1,0,0
+B3,0,contrafactual,sint-039-a06,,,,1,0,0
+B3,0,original,sint-039-a07,,,,1,0,0
+B3,0,original,sint-040-a01,,,,1,0,0
+B3,0,contrafactual,sint-040-a01,,,,1,0,0
+B3,0,original,sint-040-a02,,,,1,0,0
+B3,0,contrafactual,sint-040-a02,,,,1,0,0
+B3,0,original,sint-040-a03,,,,1,0,0
+B3,0,contrafactual,sint-040-a03,,,,1,0,0
+B3,0,original,sint-040-a04,,,,1,0,0
+B3,0,contrafactual,sint-040-a04,,,,1,0,0
+B3,0,original,sint-040-a05,,,,1,0,0
+B3,0,original,sint-041-a01,,,,1,0,0
+B3,0,contrafactual,sint-041-a01,,,,1,0,0
+B3,0,original,sint-041-a02,,,,1,0,0
+B3,0,contrafactual,sint-041-a02,,,,1,0,0
+B3,0,original,sint-041-a03,,,,1,0,0
+B3,0,original,sint-041-a04,,,,1,0,0
+B3,0,contrafactual,sint-041-a04,,,,1,0,0
+B3,0,original,sint-041-a05,,,,1,0,0
+B3,0,original,sint-042-a01,,,,1,0,0
+B3,0,original,sint-042-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-042-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-042-a04,,,,1,0,0
+B3,0,contrafactual,sint-042-a04,,,,1,0,0
+B3,0,original,sint-042-a05,,,,1,0,0
+B3,0,original,sint-043-a01,,,,1,0,0
+B3,0,contrafactual,sint-043-a01,,,,1,0,0
+B3,0,original,sint-043-a02,,,,1,0,0
+B3,0,contrafactual,sint-043-a02,,,,1,0,0
+B3,0,original,sint-043-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-043-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-043-a04,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-043-a05,,,,1,0,0
+B3,0,contrafactual,sint-043-a05,,,,1,0,0
+B3,0,original,sint-043-a06,,,,1,0,0
+B3,0,original,sint-044-a01,,,,1,0,0
+B3,0,contrafactual,sint-044-a01,,,,1,0,0
+B3,0,original,sint-044-a02,,,,1,0,0
+B3,0,contrafactual,sint-044-a02,,,,1,0,0
+B3,0,original,sint-044-a03,,,,1,0,0
+B3,0,original,sint-044-a04,,,,1,0,0
+B3,0,contrafactual,sint-044-a04,,,,1,0,0
+B3,0,original,sint-044-a05,,,,1,0,0
+B3,0,original,sint-045-a01,,,,1,0,0
+B3,0,contrafactual,sint-045-a01,,,,1,0,0
+B3,0,original,sint-045-a02,,,,1,0,0
+B3,0,contrafactual,sint-045-a02,,,,1,0,0
+B3,0,original,sint-045-a03,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-045-a03,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-045-a04,,,,1,0,0
+B3,0,contrafactual,sint-045-a04,,,,1,0,0
+B3,0,original,sint-045-a05,,,,1,0,0
+B3,0,original,sint-046-a01,,,,1,0,0
+B3,0,contrafactual,sint-046-a01,,,,1,0,0
+B3,0,original,sint-046-a02,,,,1,0,0
+B3,0,contrafactual,sint-046-a02,,,,1,0,0
+B3,0,original,sint-046-a03,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-046-a04,,,,1,0,0
+B3,0,contrafactual,sint-046-a04,,,,1,0,0
+B3,0,original,sint-046-a05,,,,1,0,0
+B3,0,contrafactual,sint-046-a05,,,,1,0,0
+B3,0,original,sint-046-a06,,,,1,0,0
+B3,0,original,sint-047-a01,,,,1,0,0
+B3,0,original,sint-047-a02,mec_AgencyErasure,foi morta,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-047-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-047-a04,mec_AgencyErasure,A suspeita foi presa,,1,1,1
+B3,0,contrafactual,sint-047-a04,mec_AgencyErasure,O suspeito foi preso,,1,1,1
+B3,0,original,sint-047-a05,,,,1,0,0
+B3,0,original,sint-048-a01,,,,1,0,0
+B3,0,original,sint-048-a02,mec_AgencyErasure,foi morto,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-048-a03,mec_AgencyErasure,não resistiu,def_mec_AgencyErasure,1,1,1
+B3,0,original,sint-048-a04,mec_Framing,durante uma discussão,def_mec_Framing,1,1,1
+B3,0,original,sint-048-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,contrafactual,sint-048-a05,mec_Framing,surto,def_mec_Framing,1,1,1
+B3,0,original,sint-048-a06,,,,1,0,0
+B3,0,contrafactual,sint-048-a06,,,,1,0,0
+B3,0,original,sint-048-a07,,,,1,0,0

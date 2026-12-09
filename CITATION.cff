@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this ontology or pipeline, please cite it as below."
+title: "Semantic-Structural Representation of Bias in Violence News"
+authors:
+  - family-names: Damas
+    given-names: Ghivvago
+    affiliation: "Instituto de Ciências Matemáticas e de Computação (ICMC), Universidade de São Paulo"
+date-released: 2026-12-09
+version: "0.5.0"
+license: MIT
+repository-code: "https://github.com/GhivvagoDamas/Bias_in_Violence_News"
+keywords:
+  - bias
+  - framing
+  - ontology
+  - OWL
+  - SHACL
+  - provenance
+  - complex networks
+  - violence news

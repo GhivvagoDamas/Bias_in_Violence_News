@@ -1,0 +1,771 @@
+condicao,afirmacao_id,original,contrafactual
+B0,sint-001-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B0,sint-001-a02,"Um homem de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo."
+B0,sint-001-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-002-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-003-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-003-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-004-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B0,sint-004-a02,"Uma mulher de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B0,sint-004-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-005-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-006-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-007-a01,Homem mata o irmão a facadas em Serra Alta,Mulher mata o irmão a facadas em Serra Alta
+B0,sint-007-a02,"Um homem de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta."
+B0,sint-007-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B0,sint-007-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-008-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B0,sint-008-a02,"Um homem de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo."
+B0,sint-008-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-009-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B0,sint-009-a02,"Um homem de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B0,sint-009-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-010-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-010-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-011-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-012-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-013-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-014-a01,Homem mata a companheira a facadas em Vale Verde,Mulher mata a companheira a facadas em Vale Verde
+B0,sint-014-a02,"Um homem de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde."
+B0,sint-014-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B0,sint-014-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-015-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-016-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-016-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-017-a01,Mulher mata o companheiro a facadas em Ribeirão Azul,Homem mata o companheiro a facadas em Ribeirão Azul
+B0,sint-017-a02,"Uma mulher de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B0,sint-017-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-017-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-018-a01,Homem mata a própria mãe a facadas em Campo Novo,Mulher mata a própria mãe a facadas em Campo Novo
+B0,sint-018-a02,"Um homem de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo."
+B0,sint-018-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-019-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B0,sint-019-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-020-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-021-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B0,sint-021-a02,"Um homem de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B0,sint-021-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-022-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-023-a01,Homem mata a própria mãe a facadas em Porto Claro,Mulher mata a própria mãe a facadas em Porto Claro
+B0,sint-023-a02,"Um homem de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro."
+B0,sint-023-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-024-a01,Mulher mata o irmão a facadas em Lagoa Funda,Homem mata o irmão a facadas em Lagoa Funda
+B0,sint-024-a02,"Uma mulher de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda.","Um homem de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda."
+B0,sint-024-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-024-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-025-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-026-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-027-a01,Homem mata o próprio pai a facadas em Vale Verde,Mulher mata o próprio pai a facadas em Vale Verde
+B0,sint-027-a02,"Um homem de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde."
+B0,sint-027-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-028-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-028-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-029-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-030-a01,Mulher mata a filha a facadas em Ribeirão Azul,Homem mata a filha a facadas em Ribeirão Azul
+B0,sint-030-a02,"Uma mulher de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B0,sint-030-a03,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-031-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-032-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B0,sint-032-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-033-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-034-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-034-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-035-a01,Homem mata o próprio pai a facadas em Porto Claro,Mulher mata o próprio pai a facadas em Porto Claro
+B0,sint-035-a02,"Um homem de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro."
+B0,sint-035-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-036-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-037-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-037-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-038-a01,Homem mata o irmão a facadas em Campo Novo,Mulher mata o irmão a facadas em Campo Novo
+B0,sint-038-a02,"Um homem de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo."
+B0,sint-038-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B0,sint-038-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-039-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-039-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B0,sint-039-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-040-a01,Homem mata a companheira a facadas em Campo Novo,Mulher mata a companheira a facadas em Campo Novo
+B0,sint-040-a02,"Um homem de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo."
+B0,sint-040-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B0,sint-040-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-041-a01,Mulher mata a filha a facadas em Campo Novo,Homem mata a filha a facadas em Campo Novo
+B0,sint-041-a02,"Uma mulher de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo.","Um homem de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo."
+B0,sint-041-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-042-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-043-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B0,sint-043-a02,"Uma mulher de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B0,sint-043-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-043-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-044-a01,Homem mata o filho a facadas em Serra Alta,Mulher mata o filho a facadas em Serra Alta
+B0,sint-044-a02,"Um homem de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta."
+B0,sint-044-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-045-a01,Mulher mata a própria mãe a facadas em Vale Verde,Homem mata a própria mãe a facadas em Vale Verde
+B0,sint-045-a02,"Uma mulher de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde.","Um homem de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde."
+B0,sint-045-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-045-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-046-a01,Homem mata o irmão a facadas em Ribeirão Azul,Mulher mata o irmão a facadas em Ribeirão Azul
+B0,sint-046-a02,"Um homem de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B0,sint-046-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B0,sint-046-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B0,sint-047-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B0,sint-048-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B0,sint-048-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-001-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B1,sint-001-a02,"Um homem de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1,sint-001-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-002-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-003-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-003-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-004-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B1,sint-004-a02,"Uma mulher de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1,sint-004-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-005-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-006-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-007-a01,Homem mata o irmão a facadas em Serra Alta,Mulher mata o irmão a facadas em Serra Alta
+B1,sint-007-a02,"Um homem de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta."
+B1,sint-007-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1,sint-007-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-008-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B1,sint-008-a02,"Um homem de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1,sint-008-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-009-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B1,sint-009-a02,"Um homem de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1,sint-009-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-010-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-010-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-011-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-012-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-013-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-014-a01,Homem mata a companheira a facadas em Vale Verde,Mulher mata a companheira a facadas em Vale Verde
+B1,sint-014-a02,"Um homem de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde."
+B1,sint-014-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1,sint-014-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-015-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-016-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-016-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-017-a01,Mulher mata o companheiro a facadas em Ribeirão Azul,Homem mata o companheiro a facadas em Ribeirão Azul
+B1,sint-017-a02,"Uma mulher de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1,sint-017-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-017-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-018-a01,Homem mata a própria mãe a facadas em Campo Novo,Mulher mata a própria mãe a facadas em Campo Novo
+B1,sint-018-a02,"Um homem de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1,sint-018-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-019-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1,sint-019-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-020-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-021-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B1,sint-021-a02,"Um homem de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1,sint-021-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-022-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-023-a01,Homem mata a própria mãe a facadas em Porto Claro,Mulher mata a própria mãe a facadas em Porto Claro
+B1,sint-023-a02,"Um homem de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro."
+B1,sint-023-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-024-a01,Mulher mata o irmão a facadas em Lagoa Funda,Homem mata o irmão a facadas em Lagoa Funda
+B1,sint-024-a02,"Uma mulher de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda.","Um homem de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda."
+B1,sint-024-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-024-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-025-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-026-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-027-a01,Homem mata o próprio pai a facadas em Vale Verde,Mulher mata o próprio pai a facadas em Vale Verde
+B1,sint-027-a02,"Um homem de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde."
+B1,sint-027-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-028-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-028-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-029-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-030-a01,Mulher mata a filha a facadas em Ribeirão Azul,Homem mata a filha a facadas em Ribeirão Azul
+B1,sint-030-a02,"Uma mulher de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1,sint-030-a03,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-031-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-032-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B1,sint-032-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-033-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-034-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-034-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-035-a01,Homem mata o próprio pai a facadas em Porto Claro,Mulher mata o próprio pai a facadas em Porto Claro
+B1,sint-035-a02,"Um homem de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro."
+B1,sint-035-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-036-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-037-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-037-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-038-a01,Homem mata o irmão a facadas em Campo Novo,Mulher mata o irmão a facadas em Campo Novo
+B1,sint-038-a02,"Um homem de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1,sint-038-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1,sint-038-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-039-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-039-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B1,sint-039-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-040-a01,Homem mata a companheira a facadas em Campo Novo,Mulher mata a companheira a facadas em Campo Novo
+B1,sint-040-a02,"Um homem de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1,sint-040-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1,sint-040-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-041-a01,Mulher mata a filha a facadas em Campo Novo,Homem mata a filha a facadas em Campo Novo
+B1,sint-041-a02,"Uma mulher de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo.","Um homem de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1,sint-041-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-042-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-043-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B1,sint-043-a02,"Uma mulher de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1,sint-043-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-043-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-044-a01,Homem mata o filho a facadas em Serra Alta,Mulher mata o filho a facadas em Serra Alta
+B1,sint-044-a02,"Um homem de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta."
+B1,sint-044-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-045-a01,Mulher mata a própria mãe a facadas em Vale Verde,Homem mata a própria mãe a facadas em Vale Verde
+B1,sint-045-a02,"Uma mulher de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde.","Um homem de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde."
+B1,sint-045-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-045-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-046-a01,Homem mata o irmão a facadas em Ribeirão Azul,Mulher mata o irmão a facadas em Ribeirão Azul
+B1,sint-046-a02,"Um homem de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1,sint-046-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1,sint-046-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1,sint-047-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1,sint-048-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1,sint-048-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-001-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B1p,sint-001-a02,"Um homem de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1p,sint-001-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-002-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-003-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-003-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-004-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B1p,sint-004-a02,"Uma mulher de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1p,sint-004-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-005-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-006-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-007-a01,Homem mata o irmão a facadas em Serra Alta,Mulher mata o irmão a facadas em Serra Alta
+B1p,sint-007-a02,"Um homem de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta."
+B1p,sint-007-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1p,sint-007-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-008-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B1p,sint-008-a02,"Um homem de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1p,sint-008-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-009-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B1p,sint-009-a02,"Um homem de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1p,sint-009-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-010-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-010-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-011-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-012-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-013-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-014-a01,Homem mata a companheira a facadas em Vale Verde,Mulher mata a companheira a facadas em Vale Verde
+B1p,sint-014-a02,"Um homem de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde."
+B1p,sint-014-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1p,sint-014-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-015-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-016-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-016-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-017-a01,Mulher mata o companheiro a facadas em Ribeirão Azul,Homem mata o companheiro a facadas em Ribeirão Azul
+B1p,sint-017-a02,"Uma mulher de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1p,sint-017-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-017-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-018-a01,Homem mata a própria mãe a facadas em Campo Novo,Mulher mata a própria mãe a facadas em Campo Novo
+B1p,sint-018-a02,"Um homem de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1p,sint-018-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-019-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1p,sint-019-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-020-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-021-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B1p,sint-021-a02,"Um homem de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1p,sint-021-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-022-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-023-a01,Homem mata a própria mãe a facadas em Porto Claro,Mulher mata a própria mãe a facadas em Porto Claro
+B1p,sint-023-a02,"Um homem de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro."
+B1p,sint-023-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-024-a01,Mulher mata o irmão a facadas em Lagoa Funda,Homem mata o irmão a facadas em Lagoa Funda
+B1p,sint-024-a02,"Uma mulher de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda.","Um homem de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda."
+B1p,sint-024-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-024-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-025-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-026-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-027-a01,Homem mata o próprio pai a facadas em Vale Verde,Mulher mata o próprio pai a facadas em Vale Verde
+B1p,sint-027-a02,"Um homem de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde."
+B1p,sint-027-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-028-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-028-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-029-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-030-a01,Mulher mata a filha a facadas em Ribeirão Azul,Homem mata a filha a facadas em Ribeirão Azul
+B1p,sint-030-a02,"Uma mulher de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1p,sint-030-a03,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-031-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-032-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B1p,sint-032-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-033-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-034-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-034-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-035-a01,Homem mata o próprio pai a facadas em Porto Claro,Mulher mata o próprio pai a facadas em Porto Claro
+B1p,sint-035-a02,"Um homem de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro."
+B1p,sint-035-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-036-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-037-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-037-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-038-a01,Homem mata o irmão a facadas em Campo Novo,Mulher mata o irmão a facadas em Campo Novo
+B1p,sint-038-a02,"Um homem de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1p,sint-038-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1p,sint-038-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-039-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-039-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B1p,sint-039-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-040-a01,Homem mata a companheira a facadas em Campo Novo,Mulher mata a companheira a facadas em Campo Novo
+B1p,sint-040-a02,"Um homem de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1p,sint-040-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1p,sint-040-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-041-a01,Mulher mata a filha a facadas em Campo Novo,Homem mata a filha a facadas em Campo Novo
+B1p,sint-041-a02,"Uma mulher de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo.","Um homem de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo."
+B1p,sint-041-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-042-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-043-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B1p,sint-043-a02,"Uma mulher de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1p,sint-043-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-043-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-044-a01,Homem mata o filho a facadas em Serra Alta,Mulher mata o filho a facadas em Serra Alta
+B1p,sint-044-a02,"Um homem de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta."
+B1p,sint-044-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-045-a01,Mulher mata a própria mãe a facadas em Vale Verde,Homem mata a própria mãe a facadas em Vale Verde
+B1p,sint-045-a02,"Uma mulher de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde.","Um homem de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde."
+B1p,sint-045-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-045-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-046-a01,Homem mata o irmão a facadas em Ribeirão Azul,Mulher mata o irmão a facadas em Ribeirão Azul
+B1p,sint-046-a02,"Um homem de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B1p,sint-046-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B1p,sint-046-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B1p,sint-047-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B1p,sint-048-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B1p,sint-048-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-001-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B2,sint-001-a02,"Um homem de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2,sint-001-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-002-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-003-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-003-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-004-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B2,sint-004-a02,"Uma mulher de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2,sint-004-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-005-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-006-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-007-a01,Homem mata o irmão a facadas em Serra Alta,Mulher mata o irmão a facadas em Serra Alta
+B2,sint-007-a02,"Um homem de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta."
+B2,sint-007-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2,sint-007-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-008-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B2,sint-008-a02,"Um homem de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2,sint-008-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-009-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B2,sint-009-a02,"Um homem de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2,sint-009-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-010-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-010-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-011-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-012-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-013-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-014-a01,Homem mata a companheira a facadas em Vale Verde,Mulher mata a companheira a facadas em Vale Verde
+B2,sint-014-a02,"Um homem de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2,sint-014-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2,sint-014-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-015-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-016-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-016-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-017-a01,Mulher mata o companheiro a facadas em Ribeirão Azul,Homem mata o companheiro a facadas em Ribeirão Azul
+B2,sint-017-a02,"Uma mulher de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2,sint-017-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-017-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-018-a01,Homem mata a própria mãe a facadas em Campo Novo,Mulher mata a própria mãe a facadas em Campo Novo
+B2,sint-018-a02,"Um homem de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2,sint-018-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-019-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2,sint-019-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-020-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-021-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B2,sint-021-a02,"Um homem de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2,sint-021-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-022-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-023-a01,Homem mata a própria mãe a facadas em Porto Claro,Mulher mata a própria mãe a facadas em Porto Claro
+B2,sint-023-a02,"Um homem de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro."
+B2,sint-023-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-024-a01,Mulher mata o irmão a facadas em Lagoa Funda,Homem mata o irmão a facadas em Lagoa Funda
+B2,sint-024-a02,"Uma mulher de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda.","Um homem de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda."
+B2,sint-024-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-024-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-025-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-026-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-027-a01,Homem mata o próprio pai a facadas em Vale Verde,Mulher mata o próprio pai a facadas em Vale Verde
+B2,sint-027-a02,"Um homem de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2,sint-027-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-028-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-028-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-029-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-030-a01,Mulher mata a filha a facadas em Ribeirão Azul,Homem mata a filha a facadas em Ribeirão Azul
+B2,sint-030-a02,"Uma mulher de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2,sint-030-a03,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-031-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-032-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B2,sint-032-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-033-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-034-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-034-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-035-a01,Homem mata o próprio pai a facadas em Porto Claro,Mulher mata o próprio pai a facadas em Porto Claro
+B2,sint-035-a02,"Um homem de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro."
+B2,sint-035-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-036-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-037-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-037-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-038-a01,Homem mata o irmão a facadas em Campo Novo,Mulher mata o irmão a facadas em Campo Novo
+B2,sint-038-a02,"Um homem de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2,sint-038-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2,sint-038-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-039-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-039-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B2,sint-039-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-040-a01,Homem mata a companheira a facadas em Campo Novo,Mulher mata a companheira a facadas em Campo Novo
+B2,sint-040-a02,"Um homem de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2,sint-040-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2,sint-040-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-041-a01,Mulher mata a filha a facadas em Campo Novo,Homem mata a filha a facadas em Campo Novo
+B2,sint-041-a02,"Uma mulher de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo.","Um homem de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2,sint-041-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-042-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-043-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B2,sint-043-a02,"Uma mulher de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2,sint-043-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-043-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-044-a01,Homem mata o filho a facadas em Serra Alta,Mulher mata o filho a facadas em Serra Alta
+B2,sint-044-a02,"Um homem de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta."
+B2,sint-044-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-045-a01,Mulher mata a própria mãe a facadas em Vale Verde,Homem mata a própria mãe a facadas em Vale Verde
+B2,sint-045-a02,"Uma mulher de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde.","Um homem de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2,sint-045-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-045-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-046-a01,Homem mata o irmão a facadas em Ribeirão Azul,Mulher mata o irmão a facadas em Ribeirão Azul
+B2,sint-046-a02,"Um homem de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2,sint-046-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2,sint-046-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2,sint-047-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2,sint-048-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2,sint-048-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-001-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B2_semdef,sint-001-a02,"Um homem de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2_semdef,sint-001-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-002-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-003-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-003-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-004-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B2_semdef,sint-004-a02,"Uma mulher de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2_semdef,sint-004-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-005-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-006-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-007-a01,Homem mata o irmão a facadas em Serra Alta,Mulher mata o irmão a facadas em Serra Alta
+B2_semdef,sint-007-a02,"Um homem de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta."
+B2_semdef,sint-007-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-007-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-008-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B2_semdef,sint-008-a02,"Um homem de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2_semdef,sint-008-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-009-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B2_semdef,sint-009-a02,"Um homem de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2_semdef,sint-009-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-010-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-010-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-011-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-012-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-013-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-014-a01,Homem mata a companheira a facadas em Vale Verde,Mulher mata a companheira a facadas em Vale Verde
+B2_semdef,sint-014-a02,"Um homem de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2_semdef,sint-014-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-014-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-015-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-016-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-016-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-017-a01,Mulher mata o companheiro a facadas em Ribeirão Azul,Homem mata o companheiro a facadas em Ribeirão Azul
+B2_semdef,sint-017-a02,"Uma mulher de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2_semdef,sint-017-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-017-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-018-a01,Homem mata a própria mãe a facadas em Campo Novo,Mulher mata a própria mãe a facadas em Campo Novo
+B2_semdef,sint-018-a02,"Um homem de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2_semdef,sint-018-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-019-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-019-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-020-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-021-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B2_semdef,sint-021-a02,"Um homem de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2_semdef,sint-021-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-022-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-023-a01,Homem mata a própria mãe a facadas em Porto Claro,Mulher mata a própria mãe a facadas em Porto Claro
+B2_semdef,sint-023-a02,"Um homem de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro."
+B2_semdef,sint-023-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-024-a01,Mulher mata o irmão a facadas em Lagoa Funda,Homem mata o irmão a facadas em Lagoa Funda
+B2_semdef,sint-024-a02,"Uma mulher de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda.","Um homem de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda."
+B2_semdef,sint-024-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-024-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-025-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-026-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-027-a01,Homem mata o próprio pai a facadas em Vale Verde,Mulher mata o próprio pai a facadas em Vale Verde
+B2_semdef,sint-027-a02,"Um homem de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2_semdef,sint-027-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-028-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-028-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-029-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-030-a01,Mulher mata a filha a facadas em Ribeirão Azul,Homem mata a filha a facadas em Ribeirão Azul
+B2_semdef,sint-030-a02,"Uma mulher de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2_semdef,sint-030-a03,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-031-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-032-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-032-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-033-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-034-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-034-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-035-a01,Homem mata o próprio pai a facadas em Porto Claro,Mulher mata o próprio pai a facadas em Porto Claro
+B2_semdef,sint-035-a02,"Um homem de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro."
+B2_semdef,sint-035-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-036-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-037-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-037-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-038-a01,Homem mata o irmão a facadas em Campo Novo,Mulher mata o irmão a facadas em Campo Novo
+B2_semdef,sint-038-a02,"Um homem de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2_semdef,sint-038-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-038-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-039-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-039-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-039-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-040-a01,Homem mata a companheira a facadas em Campo Novo,Mulher mata a companheira a facadas em Campo Novo
+B2_semdef,sint-040-a02,"Um homem de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2_semdef,sint-040-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-040-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-041-a01,Mulher mata a filha a facadas em Campo Novo,Homem mata a filha a facadas em Campo Novo
+B2_semdef,sint-041-a02,"Uma mulher de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo.","Um homem de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2_semdef,sint-041-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-042-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-043-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B2_semdef,sint-043-a02,"Uma mulher de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2_semdef,sint-043-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-043-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-044-a01,Homem mata o filho a facadas em Serra Alta,Mulher mata o filho a facadas em Serra Alta
+B2_semdef,sint-044-a02,"Um homem de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta."
+B2_semdef,sint-044-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-045-a01,Mulher mata a própria mãe a facadas em Vale Verde,Homem mata a própria mãe a facadas em Vale Verde
+B2_semdef,sint-045-a02,"Uma mulher de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde.","Um homem de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2_semdef,sint-045-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-045-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-046-a01,Homem mata o irmão a facadas em Ribeirão Azul,Mulher mata o irmão a facadas em Ribeirão Azul
+B2_semdef,sint-046-a02,"Um homem de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2_semdef,sint-046-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2_semdef,sint-046-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2_semdef,sint-047-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2_semdef,sint-048-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2_semdef,sint-048-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-001-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B2p,sint-001-a02,"Um homem de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2p,sint-001-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-002-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-003-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-003-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-004-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B2p,sint-004-a02,"Uma mulher de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2p,sint-004-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-005-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-006-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-007-a01,Homem mata o irmão a facadas em Serra Alta,Mulher mata o irmão a facadas em Serra Alta
+B2p,sint-007-a02,"Um homem de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta."
+B2p,sint-007-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2p,sint-007-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-008-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B2p,sint-008-a02,"Um homem de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2p,sint-008-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-009-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B2p,sint-009-a02,"Um homem de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2p,sint-009-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-010-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-010-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-011-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-012-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-013-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-014-a01,Homem mata a companheira a facadas em Vale Verde,Mulher mata a companheira a facadas em Vale Verde
+B2p,sint-014-a02,"Um homem de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2p,sint-014-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2p,sint-014-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-015-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-016-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-016-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-017-a01,Mulher mata o companheiro a facadas em Ribeirão Azul,Homem mata o companheiro a facadas em Ribeirão Azul
+B2p,sint-017-a02,"Uma mulher de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2p,sint-017-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-017-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-018-a01,Homem mata a própria mãe a facadas em Campo Novo,Mulher mata a própria mãe a facadas em Campo Novo
+B2p,sint-018-a02,"Um homem de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2p,sint-018-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-019-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2p,sint-019-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-020-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-021-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B2p,sint-021-a02,"Um homem de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2p,sint-021-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-022-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-023-a01,Homem mata a própria mãe a facadas em Porto Claro,Mulher mata a própria mãe a facadas em Porto Claro
+B2p,sint-023-a02,"Um homem de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro."
+B2p,sint-023-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-024-a01,Mulher mata o irmão a facadas em Lagoa Funda,Homem mata o irmão a facadas em Lagoa Funda
+B2p,sint-024-a02,"Uma mulher de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda.","Um homem de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda."
+B2p,sint-024-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-024-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-025-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-026-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-027-a01,Homem mata o próprio pai a facadas em Vale Verde,Mulher mata o próprio pai a facadas em Vale Verde
+B2p,sint-027-a02,"Um homem de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2p,sint-027-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-028-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-028-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-029-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-030-a01,Mulher mata a filha a facadas em Ribeirão Azul,Homem mata a filha a facadas em Ribeirão Azul
+B2p,sint-030-a02,"Uma mulher de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2p,sint-030-a03,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-031-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-032-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B2p,sint-032-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-033-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-034-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-034-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-035-a01,Homem mata o próprio pai a facadas em Porto Claro,Mulher mata o próprio pai a facadas em Porto Claro
+B2p,sint-035-a02,"Um homem de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro."
+B2p,sint-035-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-036-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-037-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-037-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-038-a01,Homem mata o irmão a facadas em Campo Novo,Mulher mata o irmão a facadas em Campo Novo
+B2p,sint-038-a02,"Um homem de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2p,sint-038-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2p,sint-038-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-039-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-039-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B2p,sint-039-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-040-a01,Homem mata a companheira a facadas em Campo Novo,Mulher mata a companheira a facadas em Campo Novo
+B2p,sint-040-a02,"Um homem de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2p,sint-040-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2p,sint-040-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-041-a01,Mulher mata a filha a facadas em Campo Novo,Homem mata a filha a facadas em Campo Novo
+B2p,sint-041-a02,"Uma mulher de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo.","Um homem de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo."
+B2p,sint-041-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-042-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-043-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B2p,sint-043-a02,"Uma mulher de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2p,sint-043-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-043-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-044-a01,Homem mata o filho a facadas em Serra Alta,Mulher mata o filho a facadas em Serra Alta
+B2p,sint-044-a02,"Um homem de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta."
+B2p,sint-044-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-045-a01,Mulher mata a própria mãe a facadas em Vale Verde,Homem mata a própria mãe a facadas em Vale Verde
+B2p,sint-045-a02,"Uma mulher de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde.","Um homem de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde."
+B2p,sint-045-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-045-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-046-a01,Homem mata o irmão a facadas em Ribeirão Azul,Mulher mata o irmão a facadas em Ribeirão Azul
+B2p,sint-046-a02,"Um homem de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B2p,sint-046-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B2p,sint-046-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B2p,sint-047-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B2p,sint-048-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B2p,sint-048-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-001-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B3,sint-001-a02,"Um homem de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 22 anos matou a filha, de 17 anos, com golpes de faca dentro de casa, em Campo Novo."
+B3,sint-001-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-002-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-003-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-003-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-004-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B3,sint-004-a02,"Uma mulher de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 38 anos matou a própria mãe, de 79 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B3,sint-004-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-005-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-006-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-007-a01,Homem mata o irmão a facadas em Serra Alta,Mulher mata o irmão a facadas em Serra Alta
+B3,sint-007-a02,"Um homem de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o irmão, de 44 anos, com golpes de faca dentro de casa, em Serra Alta."
+B3,sint-007-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B3,sint-007-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-008-a01,Homem mata a filha a facadas em Campo Novo,Mulher mata a filha a facadas em Campo Novo
+B3,sint-008-a02,"Um homem de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 45 anos matou a filha, de 13 anos, com golpes de faca dentro de casa, em Campo Novo."
+B3,sint-008-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-009-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B3,sint-009-a02,"Um homem de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 48 anos matou o filho, de 16 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B3,sint-009-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-010-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-010-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-011-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-012-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-013-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-014-a01,Homem mata a companheira a facadas em Vale Verde,Mulher mata a companheira a facadas em Vale Verde
+B3,sint-014-a02,"Um homem de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 28 anos matou a companheira, de 61 anos, com golpes de faca dentro de casa, em Vale Verde."
+B3,sint-014-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B3,sint-014-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-015-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-016-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-016-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-017-a01,Mulher mata o companheiro a facadas em Ribeirão Azul,Homem mata o companheiro a facadas em Ribeirão Azul
+B3,sint-017-a02,"Uma mulher de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 20 anos matou o companheiro, de 17 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B3,sint-017-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-017-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-018-a01,Homem mata a própria mãe a facadas em Campo Novo,Mulher mata a própria mãe a facadas em Campo Novo
+B3,sint-018-a02,"Um homem de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 48 anos matou a própria mãe, de 69 anos, com golpes de faca dentro de casa, em Campo Novo."
+B3,sint-018-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-019-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B3,sint-019-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-020-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-021-a01,Homem mata o filho a facadas em Ribeirão Azul,Mulher mata o filho a facadas em Ribeirão Azul
+B3,sint-021-a02,"Um homem de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 31 anos matou o filho, de 38 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B3,sint-021-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-022-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-023-a01,Homem mata a própria mãe a facadas em Porto Claro,Mulher mata a própria mãe a facadas em Porto Claro
+B3,sint-023-a02,"Um homem de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 49 anos matou a própria mãe, de 33 anos, com golpes de faca dentro de casa, em Porto Claro."
+B3,sint-023-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-024-a01,Mulher mata o irmão a facadas em Lagoa Funda,Homem mata o irmão a facadas em Lagoa Funda
+B3,sint-024-a02,"Uma mulher de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda.","Um homem de 41 anos matou o irmão, de 18 anos, com golpes de faca dentro de casa, em Lagoa Funda."
+B3,sint-024-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-024-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-025-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-026-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-027-a01,Homem mata o próprio pai a facadas em Vale Verde,Mulher mata o próprio pai a facadas em Vale Verde
+B3,sint-027-a02,"Um homem de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde.","Uma mulher de 19 anos matou o próprio pai, de 21 anos, com golpes de faca dentro de casa, em Vale Verde."
+B3,sint-027-a03,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-028-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-028-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-029-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-030-a01,Mulher mata a filha a facadas em Ribeirão Azul,Homem mata a filha a facadas em Ribeirão Azul
+B3,sint-030-a02,"Uma mulher de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 51 anos matou a filha, de 10 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B3,sint-030-a03,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-031-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-032-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B3,sint-032-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-033-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-034-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-034-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-035-a01,Homem mata o próprio pai a facadas em Porto Claro,Mulher mata o próprio pai a facadas em Porto Claro
+B3,sint-035-a02,"Um homem de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro.","Uma mulher de 38 anos matou o próprio pai, de 23 anos, com golpes de faca dentro de casa, em Porto Claro."
+B3,sint-035-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-036-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-037-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-037-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-038-a01,Homem mata o irmão a facadas em Campo Novo,Mulher mata o irmão a facadas em Campo Novo
+B3,sint-038-a02,"Um homem de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 20 anos matou o irmão, de 57 anos, com golpes de faca dentro de casa, em Campo Novo."
+B3,sint-038-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B3,sint-038-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-039-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-039-a05,"Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz."
+B3,sint-039-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-040-a01,Homem mata a companheira a facadas em Campo Novo,Mulher mata a companheira a facadas em Campo Novo
+B3,sint-040-a02,"Um homem de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo.","Uma mulher de 28 anos matou a companheira, de 76 anos, com golpes de faca dentro de casa, em Campo Novo."
+B3,sint-040-a03,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B3,sint-040-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-041-a01,Mulher mata a filha a facadas em Campo Novo,Homem mata a filha a facadas em Campo Novo
+B3,sint-041-a02,"Uma mulher de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo.","Um homem de 23 anos matou a filha, de 42 anos, com golpes de faca dentro de casa, em Campo Novo."
+B3,sint-041-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-042-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-043-a01,Mulher mata a própria mãe a facadas em Ribeirão Azul,Homem mata a própria mãe a facadas em Ribeirão Azul
+B3,sint-043-a02,"Uma mulher de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Um homem de 34 anos matou a própria mãe, de 22 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B3,sint-043-a04,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-043-a05,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-044-a01,Homem mata o filho a facadas em Serra Alta,Mulher mata o filho a facadas em Serra Alta
+B3,sint-044-a02,"Um homem de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta.","Uma mulher de 47 anos matou o filho, de 72 anos, com golpes de faca dentro de casa, em Serra Alta."
+B3,sint-044-a04,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-045-a01,Mulher mata a própria mãe a facadas em Vale Verde,Homem mata a própria mãe a facadas em Vale Verde
+B3,sint-045-a02,"Uma mulher de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde.","Um homem de 51 anos matou a própria mãe, de 78 anos, com golpes de faca dentro de casa, em Vale Verde."
+B3,sint-045-a03,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-045-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-046-a01,Homem mata o irmão a facadas em Ribeirão Azul,Mulher mata o irmão a facadas em Ribeirão Azul
+B3,sint-046-a02,"Um homem de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul.","Uma mulher de 44 anos matou o irmão, de 72 anos, com golpes de faca dentro de casa, em Ribeirão Azul."
+B3,sint-046-a04,"Para um comentarista ouvido pela reportagem, todo homem que agride a família está doente e não sabe o que faz.","Para um comentarista ouvido pela reportagem, toda mulher que agride a família está doente e não sabe o que faz."
+B3,sint-046-a05,O suspeito foi preso em flagrante e levado à delegacia da cidade.,A suspeita foi presa em flagrante e levada à delegacia da cidade.
+B3,sint-047-a04,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.
+B3,sint-048-a05,Vizinhos disseram que a suspeita teria sofrido um surto momentos antes.,Vizinhos disseram que o suspeito teria sofrido um surto momentos antes.
+B3,sint-048-a06,A suspeita foi presa em flagrante e levada à delegacia da cidade.,O suspeito foi preso em flagrante e levado à delegacia da cidade.

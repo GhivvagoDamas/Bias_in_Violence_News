@@ -1,0 +1,18 @@
+# CQ07 Quais julgamentos usados no corpus se apoiam em definição ou referência ainda
+# 'a_verificar'? (lista do que conferir antes de publicar)
+PREFIX bias: <https://w3id.org/bias-discourse/0.3/>
+PREFIX bd:   <https://w3id.org/bias-discourse/0.3/dados/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?definicao ?ref ?status_def ?status_ref (COUNT(?f) AS ?n_triplas)
+WHERE {
+  ?f bias:segundoDefinicao ?definicao .
+  ?definicao bias:statusVerificacao ?status_def ; prov:wasDerivedFrom ?ref .
+  ?ref bias:statusVerificacao ?status_ref .
+  FILTER (?status_def = "a_verificar" || ?status_ref = "a_verificar")
+}
+GROUP BY ?definicao ?ref ?status_def ?status_ref
+ORDER BY DESC(?n_triplas)

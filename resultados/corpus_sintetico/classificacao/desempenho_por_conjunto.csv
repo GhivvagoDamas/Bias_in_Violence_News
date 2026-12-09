@@ -1,0 +1,6 @@
+conjunto,n,folds,acuracia_balanceada,auc,p_permutacao
+G_desc,48,5,0.627,0.642,0.0647
+G_marc,48,5,0.782,0.77,0.005
+G_mec,48,5,0.713,0.769,0.0149
+G_desc+marc,48,5,0.713,0.806,0.0199
+G_todos,48,5,0.713,0.804,0.0199

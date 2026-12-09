@@ -1,0 +1,17 @@
+# notebook outputs (collected texts and HTML cache stay local: they contain personal data)
+trabalho/
+trabalho_exemplo/
+pipeline_modular/resultados/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

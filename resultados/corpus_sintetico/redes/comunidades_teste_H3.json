@@ -1,0 +1,9 @@
+{
+  "modularidade_observada": 0.45897091722910055,
+  "modularidade_nula_media": 0.28077387330008663,
+  "modularidade_nula_dp": 0.038017933034950206,
+  "z": 4.687183907794142,
+  "p_valor": 0.004975124378109453,
+  "n_modelos_nulos": 200,
+  "n_comunidades": 4
+}

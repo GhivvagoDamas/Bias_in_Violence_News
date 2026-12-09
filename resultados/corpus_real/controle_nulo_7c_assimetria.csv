@@ -1,0 +1,25 @@
+atributo,perpetradora,perpetrador,diferenca,ic95,p,q_BH
+fen:fen_Feminicidio,0.045,0.045,0.0,"[-0.14, +0.14]",1.0,1.0
+fen:fen_Matricidio,0.045,0.045,0.0,"[-0.14, +0.14]",1.0,1.0
+fen:fen_MausTratosIntrafamiliar,0.545,0.545,0.0,"[-0.27, +0.32]",1.0,1.0
+fen:fen_ViolenciaDomesticaFamiliar,0.955,0.955,0.0,"[-0.14, +0.14]",1.0,1.0
+forma:forma_AbusoEmocional,0.091,0.091,0.0,"[-0.18, +0.18]",1.0,1.0
+forma:forma_Fisica,1.0,1.0,0.0,"[+0.00, +0.00]",1.0,1.0
+forma:forma_Negligencia,0.136,0.136,0.0,"[-0.18, +0.18]",1.0,1.0
+forma:forma_Patrimonial,0.045,0.045,0.0,"[-0.14, +0.14]",1.0,1.0
+forma:forma_Psicologica,0.136,0.136,0.0,"[-0.23, +0.23]",1.0,1.0
+mk:mk_DanoSemAgente,0.045,0.045,0.0,"[-0.14, +0.14]",1.0,1.0
+mk:mk_Demonizacao,0.045,0.045,0.0,"[-0.14, +0.14]",1.0,1.0
+mk:mk_MorteSemCausador,0.091,0.091,0.0,"[-0.18, +0.18]",1.0,1.0
+mk:mk_Passional,0.045,0.045,0.0,"[-0.09, +0.14]",1.0,1.0
+mk:mk_Simetrizacao,0.136,0.136,0.0,"[-0.23, +0.23]",1.0,1.0
+mk:mk_VerboAgentivo,0.364,0.364,0.0,"[-0.27, +0.27]",1.0,1.0
+tp:tp_Feminicidio,0.136,0.136,0.0,"[-0.18, +0.18]",1.0,1.0
+tp:tp_Homicidio,0.045,0.045,0.0,"[-0.14, +0.14]",1.0,1.0
+tp:tp_LesaoCorporal,0.091,0.091,0.0,"[-0.18, +0.18]",1.0,1.0
+tp:tp_Maustratos,0.136,0.136,0.0,"[-0.18, +0.18]",1.0,1.0
+vinc:vinculo_AfetivaIntima,0.318,0.318,0.0,"[-0.27, +0.27]",1.0,1.0
+vinc:vinculo_Ausente,0.045,0.045,0.0,"[-0.14, +0.14]",1.0,1.0
+vinc:vinculo_Familiar,0.636,0.636,0.0,"[-0.27, +0.27]",1.0,1.0
+vit:sexo_Feminino,0.5,0.5,0.0,"[-0.27, +0.32]",1.0,1.0
+vit:sexo_Masculino,0.5,0.5,0.0,"[-0.32, +0.27]",1.0,1.0

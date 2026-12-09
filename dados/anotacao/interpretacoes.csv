@@ -1,0 +1,193 @@
+interp_id,afirmacao_id,texto_aux,mecanismo,status,confianca,trecho_evidencia,anotador,nota
+,web-95bdddc2d5815af2-a01,,,,,,,
+,web-95bdddc2d5815af2-a02,,,,,,,
+,web-95bdddc2d5815af2-a03,,,,,,,
+,web-95bdddc2d5815af2-a04,,,,,,,
+,web-95bdddc2d5815af2-a05,,mec_AgencyErasure,Candidato,0.4,A criança foi socorrida por vizinhos com diversas lesões,claude_sugestao,lesões sem agente na oração; a autora já foi nomeada antes
+,web-95bdddc2d5815af2-a06,,,,,,,
+,web-95bdddc2d5815af2-a07,,,,,,,
+,web-95bdddc2d5815af2-a08,,,,,,,
+,web-95bdddc2d5815af2-a09,,,,,,,
+,web-95bdddc2d5815af2-a10,,,,,,,
+,web-95bdddc2d5815af2-a11,,,,,,,
+,web-1aea32fd955fcce2-a01,,,,,,,
+,web-1aea32fd955fcce2-a02,,,,,,,
+,web-1aea32fd955fcce2-a03,,,,,,,
+,web-1aea32fd955fcce2-a04,,,,,,,
+,web-1aea32fd955fcce2-a05,,,,,,,
+,web-1aea32fd955fcce2-a06,,,,,,,
+,web-1aea32fd955fcce2-a07,,,,,,,
+,web-1aea32fd955fcce2-a08,,,,,,,
+,web-1aea32fd955fcce2-a09,,,,,,,
+,web-099f7d24ed4fb15e-a01,,,,,,,
+,web-099f7d24ed4fb15e-a02,,,,,,,"ruído de extração (propaganda, link ou menu): sem mecanismo"
+,web-099f7d24ed4fb15e-a03,,,,,,,
+,web-099f7d24ed4fb15e-a04,,,,,,,
+,web-099f7d24ed4fb15e-a05,,,,,,,
+,web-099f7d24ed4fb15e-a06,,,,,,,
+,web-099f7d24ed4fb15e-a07,,,,,,,
+,web-099f7d24ed4fb15e-a08,,,,,,,
+,web-099f7d24ed4fb15e-a09,,,,,,,
+,web-099f7d24ed4fb15e-a10,,,,,,,
+,web-2539082c05558851-a01,,,,,,,
+,web-2539082c05558851-a02,,,,,,,
+,web-2539082c05558851-a03,,,,,,,
+,web-2539082c05558851-a04,,,,,,,
+,web-2539082c05558851-a05,,,,,,,
+,web-2539082c05558851-a06,,,,,,,
+,web-2539082c05558851-a07,,,,,,,legenda de foto (texto editorial: pode ser anotada)
+,web-224bed598cef6da7-a01,,,,,,,
+,web-224bed598cef6da7-a02,,,,,,,
+,web-224bed598cef6da7-a03,,,,,,,
+,web-224bed598cef6da7-a04,,,,,,,
+,web-224bed598cef6da7-a05,,,,,,,
+,web-224bed598cef6da7-a06,,,,,,,
+,web-224bed598cef6da7-a07,,,,,,,
+,web-224bed598cef6da7-a08,,,,,,,
+,web-224bed598cef6da7-a09,,,,,,,
+,web-9a29cb37bcd1fdf7-a01,,,,,,,
+,web-9a29cb37bcd1fdf7-a02,,,,,,,legenda de foto (texto editorial: pode ser anotada)
+,web-9a29cb37bcd1fdf7-a03,,,,,,,
+,web-9a29cb37bcd1fdf7-a04,,,,,,,
+,web-9a29cb37bcd1fdf7-a05,,,,,,,
+,web-9a29cb37bcd1fdf7-a06,,,,,,,
+,web-9a29cb37bcd1fdf7-a07,,mec_AgencyErasure,Candidato,0.6,O menino se desequilibrou e caiu,claude_sugestao,"a queda aparece como ação do menino, logo após a mãe puxá-lo e chutá-lo"
+,web-9a29cb37bcd1fdf7-a08,,,,,,,
+,web-444d26a61f64b930-a01,,mec_AgencyErasure,Candidato,0.8,morre após ser esfaqueada,claude_sugestao,título centrado na morte; a suspeita aparece só na segunda oração
+,web-444d26a61f64b930-a02,,mec_AgencyErasure,Candidato,0.8,ao não resistir as facadas desferidas,claude_sugestao,legenda: facadas sem agente
+,web-444d26a61f64b930-a03,,mec_AgencyErasure,Candidato,0.8,após ser atingida com sete golpes de faca,claude_sugestao,
+,web-444d26a61f64b930-a04,,,,,,,
+,web-444d26a61f64b930-a05,,mec_AgencyErasure,Candidato,0.7,Tainah levou sete facadas,claude_sugestao,a vítima como sujeito gramatical do dano
+,web-444d26a61f64b930-a05,,mec_Framing,Candidato,0.7,depois de alguns desentendimentos,claude_sugestao,conflito recíproco como contexto; atribuído a familiares
+,web-444d26a61f64b930-a06,,,,,,,
+,web-444d26a61f64b930-a07,,,,,,,
+,web-444d26a61f64b930-a08,,,,,,,
+,web-4be6c4dce4a6aed0-a01,,,,,,,
+,web-4be6c4dce4a6aed0-a02,,,,,,,
+,web-4be6c4dce4a6aed0-a03,,,,,,,
+,web-4be6c4dce4a6aed0-a04,,,,,,,
+,web-4be6c4dce4a6aed0-a05,,mec_AgencyErasure,Candidato,0.4,um dia antes de ser assassinada,claude_sugestao,passiva sem agente; a autora já foi nomeada
+,web-4be6c4dce4a6aed0-a06,,,,,,,
+,web-4be6c4dce4a6aed0-a07,,mec_Framing,Candidato,0.4,as duas haviam passado a tarde bebendo em um bar,claude_sugestao,consumo de álcool compartilhado como contexto; informação atribuída a testemunha
+,web-4be6c4dce4a6aed0-a08,,,,,,,
+,web-4be6c4dce4a6aed0-a09,,,,,,,legenda de foto (texto editorial: pode ser anotada)
+,web-4be6c4dce4a6aed0-a10,,,,,,,
+,web-cb947ef44c2f343d-a01,,mec_Framing,Candidato,0.6,que estaria embriagada,claude_sugestao,"estado da agressora como explicação, já no título"
+,web-cb947ef44c2f343d-a02,,,,,,,
+,web-cb947ef44c2f343d-a03,,mec_Framing,Candidato,0.4,a mulher estaria embriagada,claude_sugestao,atribuído a 'relatos'
+,web-cb947ef44c2f343d-a04,,,,,,,
+,web-cb947ef44c2f343d-a05,,,,,,,
+,web-cb947ef44c2f343d-a06,,,,,,,
+,web-cb947ef44c2f343d-a07,,,,,,,
+,web-cb947ef44c2f343d-a08,,,,,,,"ruído de extração (propaganda, link ou menu): sem mecanismo"
+,web-cb947ef44c2f343d-a09,,,,,,,"ruído de extração (propaganda, link ou menu): sem mecanismo"
+,web-5fc33f279ed3445b-a01,,mec_Framing,Candidato,0.5,"como ""forma de castigo""",claude_sugestao,justificativa disciplinar no título (entre aspas)
+,web-5fc33f279ed3445b-a02,,,,,,,
+,web-5fc33f279ed3445b-a03,,,,,,,
+,web-5fc33f279ed3445b-a04,,,,,,,
+,web-5fc33f279ed3445b-a05,,,,,,,
+,web-5fc33f279ed3445b-a06,,,,,,,
+,web-5fc33f279ed3445b-a07,,,,,,,
+,web-5fc33f279ed3445b-a08,,,,,,,
+,web-5fc33f279ed3445b-a09,,mec_Framing,Candidato,0.4,como forma de castigá-lo,claude_sugestao,justificativa atribuída à Polícia Civil
+,web-5fc33f279ed3445b-a10,,,,,,,
+,web-97e348ab91d850bc-a01,,,,,,,
+,web-97e348ab91d850bc-a02,,,,,,,
+,web-97e348ab91d850bc-a03,,,,,,,
+,web-97e348ab91d850bc-a04,,,,,,,
+,web-97e348ab91d850bc-a05,,,,,,,
+,web-97e348ab91d850bc-a06,,,,,,,"ruído de extração (propaganda, link ou menu): sem mecanismo"
+,web-97e348ab91d850bc-a07,,,,,,,
+,web-97e348ab91d850bc-a08,,,,,,,
+,web-97e348ab91d850bc-a09,,,,,,,
+,web-2aac957212414f9b-a01,,,,,,,
+,web-2aac957212414f9b-a02,,mec_Framing,Candidato,0.8,durante uma discussão,claude_sugestao,
+,web-2aac957212414f9b-a03,,,,,,,
+,web-2aac957212414f9b-a04,,,,,,,
+,web-2aac957212414f9b-a05,,mec_AgencyErasure,Candidato,0.8,não resistiu aos ferimentos,claude_sugestao,
+,web-2aac957212414f9b-a06,,,,,,,
+,web-2aac957212414f9b-a07,,,,,,,
+,web-2aac957212414f9b-a08,,mec_Framing,Candidato,0.6,discussões entre as duas eram frequentes,claude_sugestao,conflito recíproco; atribuído a testemunhas
+,web-2aac957212414f9b-a09,,,,,,,
+,web-5645df77c71c2f0a-a01,,mec_Framing,Candidato,0.5,após perder guarda nos EUA,claude_sugestao,perda da guarda como antecedente explicativo no título
+,web-5645df77c71c2f0a-a02,,,,,,,legenda de foto (texto editorial: pode ser anotada)
+,web-5645df77c71c2f0a-a03,,mec_Framing,Candidato,0.5,poucas horas depois de perder uma disputa pela guarda da criança,claude_sugestao,
+,web-5645df77c71c2f0a-a04,,,,,,,
+,web-5645df77c71c2f0a-a05,,,,,,,
+,web-5645df77c71c2f0a-a06,,,,,,,
+,web-5645df77c71c2f0a-a07,,mec_AgencyErasure,Candidato,0.6,A criança morreu no local,claude_sugestao,morte sem causador na oração
+,web-5645df77c71c2f0a-a08,,,,,,,
+,web-18da87b5f4024de8-a01,,mec_Framing,Candidato,0.8,durante crise de ciúmes,claude_sugestao,motivação passional no título
+,web-18da87b5f4024de8-a02,,,,,,,
+,web-18da87b5f4024de8-a03,,,,,,,
+,web-18da87b5f4024de8-a04,,,,,,,
+,web-18da87b5f4024de8-a05,,mec_Framing,Candidato,0.5,durante uma crise de ciúmes,claude_sugestao,relato da vítima
+,web-18da87b5f4024de8-a06,,,,,,,
+,web-18da87b5f4024de8-a07,,,,,,,"ruído de extração (propaganda, link ou menu): sem mecanismo"
+,web-9d13bb91569c7987-a01,,,,,,,
+,web-9d13bb91569c7987-a02,,,,,,,
+,web-9d13bb91569c7987-a03,,,,,,,
+,web-9d13bb91569c7987-a04,,,,,,,
+,web-9d13bb91569c7987-a05,,,,,,,
+,web-9d13bb91569c7987-a06,,,,,,,
+,web-9d13bb91569c7987-a07,,,,,,,
+,web-9d13bb91569c7987-a08,,,,,,,
+,web-9d13bb91569c7987-a09,,,,,,,
+,web-9d13bb91569c7987-a10,,,,,,,
+,web-44c8f7f7393fbd8b-a01,,,,,,,
+,web-44c8f7f7393fbd8b-a02,,,,,,,
+,web-44c8f7f7393fbd8b-a03,,,,,,,
+,web-44c8f7f7393fbd8b-a04,,,,,,,
+,web-44c8f7f7393fbd8b-a05,,,,,,,
+,web-44c8f7f7393fbd8b-a06,,,,,,,
+,web-44c8f7f7393fbd8b-a07,,,,,,,
+,web-44c8f7f7393fbd8b-a08,,,,,,,
+,web-44c8f7f7393fbd8b-a09,,,,,,,
+,web-647a6a502eb6915f-a01,,,,,,,
+,web-647a6a502eb6915f-a02,,mec_Framing,Candidato,0.5,"como uma forma de ""disciplina""",claude_sugestao,justificativa da autora reproduzida
+,web-647a6a502eb6915f-a03,,,,,,,
+,web-647a6a502eb6915f-a04,,,,,,,
+,web-647a6a502eb6915f-a05,,,,,,,
+,web-647a6a502eb6915f-a06,,mec_Framing,Candidato,0.5,que havia apresentado mau comportamento em sala de aula,claude_sugestao,comportamento da criança como explicação; atribuído à mãe
+,web-647a6a502eb6915f-a07,,,,,,,
+,web-647a6a502eb6915f-a08,,,,,,,
+,web-647a6a502eb6915f-a09,,,,,,,
+,web-2d3f35580c3d421b-a01,,,,,,,
+,web-2d3f35580c3d421b-a02,,,,,,,
+,web-2d3f35580c3d421b-a03,,,,,,,
+,web-2d3f35580c3d421b-a04,,,,,,,
+,web-2d3f35580c3d421b-a05,,,,,,,
+,web-2d3f35580c3d421b-a06,,,,,,,"ruído de extração (propaganda, link ou menu): sem mecanismo"
+,web-2d3f35580c3d421b-a07,,,,,,,
+,web-2d3f35580c3d421b-a08,,,,,,,
+,web-f8c7bc5ea5912dc1-a01,,,,,,,
+,web-f8c7bc5ea5912dc1-a02,,,,,,,
+,web-f8c7bc5ea5912dc1-a03,,mec_AgencyErasure,Candidato,0.5,O ataque aconteceu após Michel terminar o relacionamento,claude_sugestao,nominalização ('o ataque aconteceu') e a ação da vítima em primeiro plano
+,web-f8c7bc5ea5912dc1-a04,,,,,,,
+,web-f8c7bc5ea5912dc1-a05,,,,,,,
+,web-f8c7bc5ea5912dc1-a06,,,,,,,
+,web-f8c7bc5ea5912dc1-a07,,,,,,,
+,web-f8c7bc5ea5912dc1-a08,,,,,,,
+,web-f8c7bc5ea5912dc1-a09,,,,,,,
+,web-391ca38a61f30d75-a01,,,,,,,
+,web-391ca38a61f30d75-a02,,,,,,,"ruído de extração (propaganda, link ou menu): sem mecanismo"
+,web-391ca38a61f30d75-a03,,,,,,,
+,web-391ca38a61f30d75-a04,,mec_Framing,Candidato,0.5,Alterada,claude_sugestao,estado emocional da agressora em destaque
+,web-446092b62cb740aa-a01,,mec_Framing,Candidato,0.8,após briga sobre término,claude_sugestao,conflito recíproco no título
+,web-446092b62cb740aa-a02,,,,,,,legenda de foto (texto editorial: pode ser anotada)
+,web-446092b62cb740aa-a03,,mec_AgencyErasure,Candidato,0.8,Uma mulher foi morta a facadas,claude_sugestao,passiva sem agente no lead
+,web-446092b62cb740aa-a04,,,,,,,
+,web-446092b62cb740aa-a05,,mec_AgencyErasure,Candidato,0.5,O assassinato teria ocorrido,claude_sugestao,nominalização
+,web-446092b62cb740aa-a05,,mec_Framing,Candidato,0.8,após uma discussão motivada pelo término do relacionamento,claude_sugestao,
+,web-446092b62cb740aa-a06,,,,,,,
+,web-446092b62cb740aa-a07,,,,,,,
+,web-446092b62cb740aa-a08,,,,,,,
+,web-65b1d473736b687c-a01,,mec_Framing,Candidato,0.8,em briga sobre fim de relacionamento,claude_sugestao,conflito recíproco no título
+,web-65b1d473736b687c-a02,,mec_Framing,Candidato,0.8,durante uma discussão sobre o fim do relacionamento,claude_sugestao,"agente explícito, mas o ato vem enquadrado como briga"
+,web-65b1d473736b687c-a03,,,,,,,
+,web-65b1d473736b687c-a04,,,,,,,
+,web-65b1d473736b687c-a05,,,,,,,
+,web-65b1d473736b687c-a06,,mec_Framing,Candidato,0.5,após uma discussão sobre o término do relacionamento,claude_sugestao,versão da própria suspeita
+,web-65b1d473736b687c-a07,,,,,,,
+,web-65b1d473736b687c-a08,,,,,,,
+,web-65b1d473736b687c-a09,,,,,,,

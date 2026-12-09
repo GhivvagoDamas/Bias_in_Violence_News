@@ -1,0 +1,21 @@
+# CHECAGEM (rodar após o raciocínio): algum indivíduo pertence a duas classes declaradas
+# disjuntas? Resultado esperado: vazio. Use também o HermiT/Protégé para a consistência completa.
+PREFIX bias: <https://w3id.org/bias-discourse/0.3/>
+PREFIX bd:   <https://w3id.org/bias-discourse/0.3/dados/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT DISTINCT ?x ?c1 ?c2
+WHERE {
+  {
+    ?ad a owl:AllDisjointClasses ; owl:members ?lista .
+    ?lista rdf:rest*/rdf:first ?c1 .
+    ?lista rdf:rest*/rdf:first ?c2 .
+    FILTER (STR(?c1) < STR(?c2))
+  } UNION {
+    ?c1 owl:disjointWith ?c2 .
+  }
+  ?x a ?c1 , ?c2 .
+}

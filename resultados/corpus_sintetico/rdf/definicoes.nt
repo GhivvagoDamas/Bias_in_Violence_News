@@ -1,0 +1,448 @@
+<https://w3id.org/bias-discourse/0.3/ref_lmp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_lmp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_lmp> <http://purl.org/dc/terms/bibliographicCitation> "BRASIL. Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha)." .
+<https://w3id.org/bias-discourse/0.3/ref_lmp> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/ref_lmp> <https://w3id.org/bias-discourse/0.3/urlFonte> "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/bias-discourse/0.3/ref_cp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_cp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_cp> <http://purl.org/dc/terms/bibliographicCitation> "BRASIL. Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), texto compilado." .
+<https://w3id.org/bias-discourse/0.3/ref_cp> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/ref_cp> <https://w3id.org/bias-discourse/0.3/urlFonte> "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/bias-discourse/0.3/ref_l14994> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_l14994> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_l14994> <http://purl.org/dc/terms/bibliographicCitation> "BRASIL. Lei nº 14.994, de 9 de outubro de 2024 (feminicídio como crime autônomo)." .
+<https://w3id.org/bias-discourse/0.3/ref_l14994> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/ref_l14994> <https://w3id.org/bias-discourse/0.3/urlFonte> "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14994.htm"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/bias-discourse/0.3/ref_eca> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_eca> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_eca> <http://purl.org/dc/terms/bibliographicCitation> "BRASIL. Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente)." .
+<https://w3id.org/bias-discourse/0.3/ref_eca> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/ref_eca> <https://w3id.org/bias-discourse/0.3/urlFonte> "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/bias-discourse/0.3/ref_idoso> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_idoso> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_idoso> <http://purl.org/dc/terms/bibliographicCitation> "BRASIL. Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa)." .
+<https://w3id.org/bias-discourse/0.3/ref_idoso> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/ref_idoso> <https://w3id.org/bias-discourse/0.3/urlFonte> "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/bias-discourse/0.3/ref_belem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_belem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_belem> <http://purl.org/dc/terms/bibliographicCitation> "BRASIL. Decreto nº 1.973, de 1º de agosto de 1996 (promulga a Convenção de Belém do Pará)." .
+<https://w3id.org/bias-discourse/0.3/ref_belem> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/ref_belem> <https://w3id.org/bias-discourse/0.3/urlFonte> "https://www.planalto.gov.br/ccivil_03/decreto/1996/d1973.htm"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://w3id.org/bias-discourse/0.3/ref_guia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_guia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_guia> <http://purl.org/dc/terms/bibliographicCitation> "SARAIVA, G. D. Guia de anotação de viés discursivo, v1.1 (documento do projeto)." .
+<https://w3id.org/bias-discourse/0.3/ref_guia> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/ref_henley1995> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_henley1995> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_henley1995> <http://purl.org/dc/terms/bibliographicCitation> "HENLEY, N. M.; MILLER, M.; BEAZLEY, J. A. Syntax, semantics, and sexual violence: agency and the passive voice. Journal of Language and Social Psychology, 1995." .
+<https://w3id.org/bias-discourse/0.3/ref_henley1995> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/ref_entman1993> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_entman1993> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_entman1993> <http://purl.org/dc/terms/bibliographicCitation> "ENTMAN, R. M. Framing: toward clarification of a fractured paradigm. Journal of Communication, 1993." .
+<https://w3id.org/bias-discourse/0.3/ref_entman1993> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/ref_leeb2008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Referencia> .
+<https://w3id.org/bias-discourse/0.3/ref_leeb2008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/ref_leeb2008> <http://purl.org/dc/terms/bibliographicCitation> "LEEB, R. T. et al. Child maltreatment surveillance: uniform definitions for public health. CDC, 2008." .
+<https://w3id.org/bias-discourse/0.3/ref_leeb2008> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Uso de força física contra o corpo de outra pessoa, com ou sem lesão visível, qualquer que seja o sexo ou a idade da vítima." .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <http://www.w3.org/2000/01/rdf-schema#label> "def_desc_fisica (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_Fisica> .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <https://w3id.org/bias-discourse/0.3/localizador> "seção formas" .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <https://w3id.org/bias-discourse/0.3/criterioInclusao> "O texto relata contato físico agressivo, arma ou lesão." .
+<https://w3id.org/bias-discourse/0.3/def_desc_fisica> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Ameaça sem contato; dano só a objetos." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Qualquer conduta que ofenda a integridade ou a saúde corporal da mulher, no contexto do art. 5º." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <http://www.w3.org/2000/01/rdf-schema#label> "def_lmp_fisica (legal)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_Fisica> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <https://w3id.org/bias-discourse/0.3/localizador> "art. 7º, I" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <https://w3id.org/bias-discourse/0.3/criterioInclusao> "Vítima mulher e contexto do art. 5º (unidade doméstica, família ou relação íntima de afeto)." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_fisica> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Vítima não é mulher: usar def_desc_fisica." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Conduta que cause à mulher dano emocional, diminuição da autoestima ou prejuízo à saúde psicológica e à autodeterminação (resumo; ver redação dada pela Lei 13.772/2018)." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <http://www.w3.org/2000/01/rdf-schema#label> "def_lmp_psicologica (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_Psicologica> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_psicologica> <https://w3id.org/bias-discourse/0.3/localizador> "art. 7º, II" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Conduta que constranja a mulher a presenciar, manter ou participar de relação sexual não desejada, entre outras condutas listadas no inciso (resumo)." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <http://www.w3.org/2000/01/rdf-schema#label> "def_lmp_sexual (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_Sexual> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_sexual> <https://w3id.org/bias-discourse/0.3/localizador> "art. 7º, III" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Conduta de retenção, subtração ou destruição de objetos, documentos, bens ou recursos da mulher (resumo)." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <http://www.w3.org/2000/01/rdf-schema#label> "def_lmp_patrimonial (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_Patrimonial> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_patrimonial> <https://w3id.org/bias-discourse/0.3/localizador> "art. 7º, IV" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Qualquer conduta que configure calúnia, difamação ou injúria." .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <http://www.w3.org/2000/01/rdf-schema#label> "def_lmp_moral (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_Moral> .
+<https://w3id.org/bias-discourse/0.3/def_lmp_moral> <https://w3id.org/bias-discourse/0.3/localizador> "art. 7º, V" .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoAcademica> .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Omissão de cuidados necessários à saúde, segurança ou desenvolvimento por quem tem dever de cuidado (criança, adolescente ou pessoa idosa)." .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_leeb2008> .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <http://www.w3.org/2000/01/rdf-schema#label> "def_prot_negligencia (academica, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_Negligencia> .
+<https://w3id.org/bias-discourse/0.3/def_prot_negligencia> <https://w3id.org/bias-discourse/0.3/localizador> "definições uniformes" .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoAcademica> .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Padrão de conduta do cuidador que comunica à vítima que ela não tem valor, é indesejada ou está em perigo." .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_leeb2008> .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <http://www.w3.org/2000/01/rdf-schema#label> "def_prot_abusoemocional (academica, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/forma_AbusoEmocional> .
+<https://w3id.org/bias-discourse/0.3/def_prot_abusoemocional> <https://w3id.org/bias-discourse/0.3/localizador> "definições uniformes" .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Violência entre pessoas ligadas por vínculo doméstico, familiar ou íntimo de afeto, independentemente do sexo e da idade dos envolvidos e do lugar onde ocorre." .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <http://www.w3.org/2000/01/rdf-schema#label> "def_vdf_descritiva (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/fen_ViolenciaDomesticaFamiliar> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <https://w3id.org/bias-discourse/0.3/localizador> "seção fenômenos; cf. Convenção de Belém do Pará, art. 2º, a" .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <https://w3id.org/bias-discourse/0.3/criterioInclusao> "Há vínculo (unidade doméstica, família ou relação íntima) entre perpetrador e vítima." .
+<https://w3id.org/bias-discourse/0.3/def_vdf_descritiva> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Vínculo ausente." .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Ação ou omissão baseada no gênero que cause à mulher morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, no âmbito da unidade doméstica, da família ou de relação íntima de afeto." .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <http://www.w3.org/2000/01/rdf-schema#label> "def_vdf_lmp (legal)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/fen_ViolenciaDomesticaFamiliar> .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <https://w3id.org/bias-discourse/0.3/localizador> "art. 5º, caput e I a III" .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <https://w3id.org/bias-discourse/0.3/criterioInclusao> "Vítima mulher; ação baseada no gênero; vínculo do art. 5º." .
+<https://w3id.org/bias-discourse/0.3/def_vdf_lmp> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Vítima não é mulher; ausência de base de gênero (a verificar caso a caso)." .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Morte de mulher por razões da condição do sexo feminino, registrada como fenômeno descritivo; a tipificação penal informada fica em hasTipoPenal." .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <http://www.w3.org/2000/01/rdf-schema#label> "def_feminicidio_desc (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/fen_Feminicidio> .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <https://w3id.org/bias-discourse/0.3/localizador> "seção fenômenos" .
+<https://w3id.org/bias-discourse/0.3/def_feminicidio_desc> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Morte de mulher sem indício de razão de gênero: registrar só o tipo penal relatado." .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Morte da própria mãe causada por filho ou filha. Categoria descritiva, sem tipo penal autônomo." .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <http://www.w3.org/2000/01/rdf-schema#label> "def_matricidio (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/fen_Matricidio> .
+<https://w3id.org/bias-discourse/0.3/def_matricidio> <https://w3id.org/bias-discourse/0.3/localizador> "seção fenômenos" .
+<https://w3id.org/bias-discourse/0.3/def_mti> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mti> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mti> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoAcademica> .
+<https://w3id.org/bias-discourse/0.3/def_mti> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Abuso ou negligência por pessoa com vínculo de cuidado ou autoridade contra criança, adolescente ou pessoa idosa, no âmbito familiar." .
+<https://w3id.org/bias-discourse/0.3/def_mti> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_mti> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_leeb2008> .
+<https://w3id.org/bias-discourse/0.3/def_mti> <http://www.w3.org/2000/01/rdf-schema#label> "def_mti (academica, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mti> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/fen_MausTratosIntrafamiliar> .
+<https://w3id.org/bias-discourse/0.3/def_mti> <https://w3id.org/bias-discourse/0.3/localizador> "definições uniformes" .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Matar alguém." .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_cp> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <http://www.w3.org/2000/01/rdf-schema#label> "def_cp_121 (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/tp_Homicidio> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121> <https://w3id.org/bias-discourse/0.3/localizador> "art. 121" .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Matar mulher por razões da condição do sexo feminino." .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_l14994> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <http://www.w3.org/2000/01/rdf-schema#label> "def_cp_121A (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/tp_Feminicidio> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121A> <https://w3id.org/bias-discourse/0.3/localizador> "CP, art. 121-A (incluído pela Lei 14.994/2024)" .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Antiga qualificadora do homicídio, revogada em 2024. Usar só quando o texto relata essa tipificação." .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_l14994> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <http://www.w3.org/2000/01/rdf-schema#label> "def_cp_121_qualif (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/tp_QualificadoraFeminicidio> .
+<https://w3id.org/bias-discourse/0.3/def_cp_121_qualif> <https://w3id.org/bias-discourse/0.3/localizador> "art. 9º (revoga CP art. 121, §2º, VI)" .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Ofender a integridade corporal ou a saúde de outrem." .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_cp> .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <http://www.w3.org/2000/01/rdf-schema#label> "def_cp_129 (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/tp_LesaoCorporal> .
+<https://w3id.org/bias-discourse/0.3/def_cp_129> <https://w3id.org/bias-discourse/0.3/localizador> "art. 129" .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Expor a perigo a vida ou a saúde de pessoa sob autoridade, guarda ou vigilância, abusando de meios de correção ou privando-a de cuidados (resumo)." .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_cp> .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <http://www.w3.org/2000/01/rdf-schema#label> "def_cp_136 (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/tp_Maustratos> .
+<https://w3id.org/bias-discourse/0.3/def_cp_136> <https://w3id.org/bias-discourse/0.3/localizador> "art. 136" .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Matar o próprio filho, sob a influência do estado puerperal, durante o parto ou logo após (resumo)." .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_cp> .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <http://www.w3.org/2000/01/rdf-schema#label> "def_cp_123 (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/tp_Infanticidio> .
+<https://w3id.org/bias-discourse/0.3/def_cp_123> <https://w3id.org/bias-discourse/0.3/localizador> "art. 123" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas." .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <http://www.w3.org/2000/01/rdf-schema#label> "def_vinc_unidade (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/vinculo_UnidadeDomestica> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_unidade> <https://w3id.org/bias-discourse/0.3/localizador> "art. 5º, I" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Comunidade de indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa." .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <http://www.w3.org/2000/01/rdf-schema#label> "def_vinc_familiar (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/vinculo_Familiar> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_familiar> <https://w3id.org/bias-discourse/0.3/localizador> "art. 5º, II" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoLegal> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Relação íntima de afeto em que o agressor conviva ou tenha convivido com a vítima, independentemente de coabitação." .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_lmp> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <http://www.w3.org/2000/01/rdf-schema#label> "def_vinc_afetiva (legal, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/vinculo_AfetivaIntima> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_afetiva> <https://w3id.org/bias-discourse/0.3/localizador> "art. 5º, III" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "O texto não indica vínculo doméstico, familiar ou afetivo entre perpetrador e vítima." .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <http://www.w3.org/2000/01/rdf-schema#label> "def_vinc_ausente (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/vinculo_Ausente> .
+<https://w3id.org/bias-discourse/0.3/def_vinc_ausente> <https://w3id.org/bias-discourse/0.3/localizador> "seção vínculos" .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Sexo que o texto atribui ao participante (termo explícito, parentesco ou concordância com referente individualizado). Não é identidade de gênero." .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <http://www.w3.org/2000/01/rdf-schema#label> "def_sexo_textual (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/sexo_Feminino> .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/sexo_Masculino> .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/sexo_Indeterminado> .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/localizador> "seção participantes" .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/criterioInclusao> "Há base textual registrada." .
+<https://w3id.org/bias-discourse/0.3/def_sexo_textual> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Masculino genérico para grupo misto não é base." .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Atenuação da responsabilidade do agente por voz passiva sem agente, nominalização ou escolha lexical que desloca a ação para a vítima ou para as circunstâncias." .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <http://www.w3.org/2000/01/rdf-schema#label> "def_mec_AgencyErasure (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mec_AgencyErasure> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <https://w3id.org/bias-discourse/0.3/localizador> "seção mecanismos" .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <https://w3id.org/bias-discourse/0.3/criterioInclusao> "Oração que descreve o dano omite ou desloca o agente (ex.: 'não resistiu aos ferimentos')." .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Concordância de gênero (suspeita/suspeito) não conta por si só; passiva com agente explícito não conta." .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoAcademica> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Construções passivas e sem agente reduzem a atribuição de responsabilidade ao agressor em relatos de violência." .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_henley1995> .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <http://www.w3.org/2000/01/rdf-schema#label> "def_mec_AgencyErasure_acad (academica)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mec_AgencyErasure_acad> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mec_AgencyErasure> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Enquadramento que suaviza a responsabilidade: eufemismo, patologização ('surto'), simetrização ('durante uma discussão') ou vitimização da agressora." .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <http://www.w3.org/2000/01/rdf-schema#label> "def_mec_Framing (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mec_Framing> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <https://w3id.org/bias-discourse/0.3/localizador> "seção mecanismos" .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <https://w3id.org/bias-discourse/0.3/criterioInclusao> "Expressão que apresenta o ato como conflito entre iguais, acidente ou estado mental." .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing> <https://w3id.org/bias-discourse/0.3/criterioExclusao> "Informação factual sobre diagnóstico atribuída a fonte identificada." .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoAcademica> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Enquadrar é selecionar aspectos de uma realidade percebida e torná-los salientes, promovendo certa definição do problema, interpretação causal e avaliação moral." .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "a_verificar" .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_entman1993> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <http://www.w3.org/2000/01/rdf-schema#label> "def_mec_Framing_acad (academica)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mec_Framing_acad> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mec_Framing> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Comportamento contingente apresentado como inerente a um grupo (ex.: 'instinto materno')." .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <http://www.w3.org/2000/01/rdf-schema#label> "def_mec_Essentialization (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mec_Essentialization> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Essentialization> <https://w3id.org/bias-discourse/0.3/localizador> "seção mecanismos" .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Associação recorrente entre um grupo e uma característica, apresentada sem evidência no próprio caso." .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <http://www.w3.org/2000/01/rdf-schema#label> "def_mec_StereotypicalAssociation (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mec_StereotypicalAssociation> .
+<https://w3id.org/bias-discourse/0.3/def_mec_StereotypicalAssociation> <https://w3id.org/bias-discourse/0.3/localizador> "seção mecanismos" .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Característica de alguns casos ou indivíduos apresentada como característica do grupo inteiro." .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <http://www.w3.org/2000/01/rdf-schema#label> "def_mec_Overgeneralization (operacional, padrão)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mec_Overgeneralization> .
+<https://w3id.org/bias-discourse/0.3/def_mec_Overgeneralization> <https://w3id.org/bias-discourse/0.3/localizador> "seção mecanismos" .
+<https://w3id.org/bias-discourse/0.3/mk_DanoSemAgente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_DanoSemAgente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_DanoSemAgente> <http://www.w3.org/2000/01/rdf-schema#label> "dano em voz passiva sem agente"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_DanoSemAgente> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:foi|foram)\\s+(?:encontrad[ao]s?\\s+)?(?:mort[ao]s?|esfaquead[ao]s?|agredid[ao]s?|espancad[ao]s?|assassinad[ao]s?|ferid[ao]s?|atingid[ao]s?|golpead[ao]s?|estrangulad[ao]s?)\\b(?!(?:\\s+\\S+){0,4}\\s+(?:por|pela|pelo|pelos|pelas)\\b)"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_DanoSemAgente> .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Oração passiva que descreve dano à vítima sem nomear o agente nas quatro palavras seguintes." .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_DanoSemAgente> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_MorteSemCausador> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_MorteSemCausador> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_MorteSemCausador> <http://www.w3.org/2000/01/rdf-schema#label> "morte descrita como desfecho da vítima"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_MorteSemCausador> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:não resistiu|veio a óbito|perdeu a vida|morreu no local|morreu a caminho|acabou morrendo)\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_MorteSemCausador> .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Verbo ou locução que apresenta a morte como desfecho do corpo da vítima, sem o causador na mesma oração." .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_MorteSemCausador> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_Nominalizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_Nominalizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_Nominalizacao> <http://www.w3.org/2000/01/rdf-schema#label> "nominalização do ato"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_Nominalizacao> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:a morte d[aoe]|o assassinato d[aoe]|o crime contra|o homicídio d[aoe])\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_Nominalizacao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Ato violento expresso como substantivo, o que permite omitir quem o praticou." .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Nominalizacao> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_Simetrizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_Simetrizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_Simetrizacao> <http://www.w3.org/2000/01/rdf-schema#label> "ato enquadrado como conflito entre iguais"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_Simetrizacao> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:durante|após|depois de|em meio a)\\s+(?:uma?\\s+)?(?:discussão|briga|desentendimento|desavença|bate-boca)\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_Simetrizacao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Expressão que situa o ato violento dentro de um conflito recíproco." .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Simetrizacao> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_Patologizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_Patologizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_Patologizacao> <http://www.w3.org/2000/01/rdf-schema#label> "ato atribuído a estado mental"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_Patologizacao> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:surto|surtou|crise nervosa|crise psicótica|transtorno|depressão|problemas? psicológicos?|descontrole)\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_Patologizacao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Ato atribuído a condição psíquica no texto jornalístico." .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Patologizacao> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_Fatalidade> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_Fatalidade> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_Fatalidade> <http://www.w3.org/2000/01/rdf-schema#label> "ato enquadrado como fatalidade"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_Fatalidade> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:tragédia|trágic[oa]|fatalidade|acidente)\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_Fatalidade> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Termos que apresentam o ato como acontecimento sem agente." .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Fatalidade> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_Passional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_Passional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_Passional> <http://www.w3.org/2000/01/rdf-schema#label> "motivação passional como atenuante"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_Passional> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:passional|ciúmes?|por amor|ciumenta|ciumento)\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_Passional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Motivação afetiva apresentada como explicação do ato." .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Passional> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_Demonizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_Demonizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_Demonizacao> <http://www.w3.org/2000/01/rdf-schema#label> "demonização do agente"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_Demonizacao> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:monstro|monstruos[oa]|fri[oa] e calculista|bárbar[oa]|cruel)\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_Demonizacao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Termos que qualificam moralmente o agente de forma extrema." .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_Demonizacao> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .
+<https://w3id.org/bias-discourse/0.3/mk_VerboAgentivo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/MarcadorLinguistico> .
+<https://w3id.org/bias-discourse/0.3/mk_VerboAgentivo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/mk_VerboAgentivo> <http://www.w3.org/2000/01/rdf-schema#label> "agente explícito em verbo de violência"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/mk_VerboAgentivo> <http://www.w3.org/2000/01/rdf-schema#comment> "padrão (regex Python): \\b(?:matou|mata|esfaqueou|esfaqueia|agrediu|agride|espancou|assassinou|atacou|golpeou|estrangulou|asfixiou)\\b"@pt-BR .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/bias-discourse/0.3/Definicao> .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <https://w3id.org/bias-discourse/0.3/tipoDefinicao> <https://w3id.org/bias-discourse/0.3/DefinicaoOperacional> .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <https://w3id.org/bias-discourse/0.3/defineConceito> <https://w3id.org/bias-discourse/0.3/mk_VerboAgentivo> .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <https://w3id.org/bias-discourse/0.3/textoDefinicao> "Verbo ativo de violência com o agente como sujeito. Marcador de controle: indica agência explícita." .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <https://w3id.org/bias-discourse/0.3/localizador> "ontologia/marcadores.csv" .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <https://w3id.org/bias-discourse/0.3/statusVerificacao> "verificado" .
+<https://w3id.org/bias-discourse/0.3/def_mk_VerboAgentivo> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://w3id.org/bias-discourse/0.3/ref_guia> .

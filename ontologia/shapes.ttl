@@ -1,0 +1,52 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix bias: <https://w3id.org/bias-discourse/0.3/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Validação de dados em MUNDO FECHADO (o que o OWL não faz): exige que o dado esteja lá.
+# O domínio/range do OWL infere tipos; estas formas REJEITAM o que falta.
+
+bias:FundamentacaoShape a sh:NodeShape ;
+    sh:targetClass bias:Fundamentacao ;
+    sh:property [ sh:path bias:fundamentaSujeito ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path bias:fundamentaPredicado ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path bias:fundamentaObjeto ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path bias:segundoDefinicao ; sh:minCount 1 ; sh:class bias:Definicao ;
+                  sh:message "Toda tripla de julgamento precisa de uma definição (bias:Definicao)." ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "A definição usada não define o objeto da tripla (ex.: definição de forma física usada para vínculo)." ;
+        sh:select """
+            PREFIX bias: <https://w3id.org/bias-discourse/0.3/>
+            SELECT $this ?value WHERE {
+                $this bias:fundamentaObjeto ?value ; bias:segundoDefinicao ?d .
+                FILTER NOT EXISTS { ?d bias:defineConceito ?value }
+            }""" ;
+    ] .
+
+bias:DefinicaoShape a sh:NodeShape ;
+    sh:targetClass bias:Definicao ;
+    sh:property [ sh:path bias:textoDefinicao ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path bias:defineConceito ; sh:minCount 1 ] ;
+    sh:property [ sh:path bias:tipoDefinicao ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class bias:Referencia ;
+                  sh:message "Toda definição precisa apontar para a fonte (bias:Referencia)." ] ;
+    sh:property [ sh:path bias:statusVerificacao ; sh:minCount 1 ; sh:in ( "verificado" "a_verificar" ) ] .
+
+bias:InterpretacaoShape a sh:NodeShape ;
+    sh:targetClass bias:BiasInterpretation ;
+    sh:property [ sh:path bias:interpretsAssertion ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path bias:hasStatus ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path bias:identifiesMechanism ; sh:minCount 1 ] ;
+    sh:property [ sh:path bias:hasConfidence ; sh:maxCount 1 ; sh:minInclusive 0 ; sh:maxInclusive 1 ] .
+
+bias:AfirmacaoShape a sh:NodeShape ;
+    sh:targetClass bias:TextualAssertion ;
+    sh:property [ sh:path bias:hasText ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path bias:occursInDocument ; sh:minCount 1 ] .
+
+bias:EventoShape a sh:NodeShape ;
+    sh:targetClass bias:DescribedEvent ;
+    sh:property [ sh:path bias:hasPerpetrator ; sh:minCount 1 ] ;
+    sh:property [ sh:path bias:hasVictim ; sh:minCount 1 ] .

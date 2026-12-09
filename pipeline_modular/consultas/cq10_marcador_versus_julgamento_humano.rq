@@ -1,0 +1,19 @@
+# CQ10 Para cada marcador automático: em quantas afirmações aparece e em quantas delas há
+# mecanismo CONFIRMADO por anotador? (marcador é indício; o julgamento é humano)
+PREFIX bias: <https://w3id.org/bias-discourse/0.3/>
+PREFIX bd:   <https://w3id.org/bias-discourse/0.3/dados/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?marcador (COUNT(DISTINCT ?af) AS ?n_afirmacoes) (COUNT(DISTINCT ?af_conf) AS ?n_com_mecanismo_confirmado)
+WHERE {
+  ?af bias:temMarcador ?marcador .
+  OPTIONAL {
+    ?i bias:interpretsAssertion ?af ; bias:hasStatus bias:Confirmado .
+    BIND (?af AS ?af_conf)
+  }
+}
+GROUP BY ?marcador
+ORDER BY DESC(?n_afirmacoes)

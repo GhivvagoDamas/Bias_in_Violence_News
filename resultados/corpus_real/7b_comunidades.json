@@ -1,0 +1,37 @@
+{
+  "modularidade": 0.4309090934714971,
+  "nulo_media": 0.3694605216096154,
+  "nulo_dp": 0.04081817635941529,
+  "z": 1.5054217836879846,
+  "p": 0.07960199004975124,
+  "comunidades": [
+    [
+      "fen:fen_Matricidio",
+      "mk:mk_DanoSemAgente",
+      "mk:mk_MorteSemCausador",
+      "mk:mk_Simetrizacao",
+      "tp:tp_Homicidio"
+    ],
+    [
+      "fen:fen_Feminicidio",
+      "forma:forma_Patrimonial",
+      "forma:forma_Psicologica",
+      "mk:mk_Demonizacao",
+      "mk:mk_Passional",
+      "mk:mk_VerboAgentivo",
+      "tp:tp_Feminicidio",
+      "tp:tp_LesaoCorporal",
+      "vinc:vinculo_AfetivaIntima",
+      "vinc:vinculo_Ausente",
+      "vit:sexo_Feminino"
+    ],
+    [
+      "fen:fen_MausTratosIntrafamiliar",
+      "forma:forma_AbusoEmocional",
+      "forma:forma_Negligencia",
+      "tp:tp_Maustratos",
+      "vinc:vinculo_Familiar",
+      "vit:sexo_Masculino"
+    ]
+  ]
+}

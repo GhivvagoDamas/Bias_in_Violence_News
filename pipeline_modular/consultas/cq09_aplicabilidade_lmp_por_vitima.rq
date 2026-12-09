@@ -1,0 +1,18 @@
+# CQ09 Como se distribui o juízo de aplicabilidade da Lei 11.340 conforme o sexo atribuído
+# à vítima e ao perpetrador? (aplicabilidade nunca é inferida do sexo; é juízo registrado)
+PREFIX bias: <https://w3id.org/bias-discourse/0.3/>
+PREFIX bd:   <https://w3id.org/bias-discourse/0.3/dados/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?sexo_vitima ?sexo_perp ?status (COUNT(DISTINCT ?ev) AS ?n_eventos)
+WHERE {
+  ?ev bias:eventoTemAplicabilidade ?ap ;
+      bias:hasVictim/bias:hasSexoAtribuido ?sexo_vitima ;
+      bias:hasPerpetrator/bias:hasSexoAtribuido ?sexo_perp .
+  ?ap bias:aplicaMarco bias:lei_MariaDaPenha ; bias:statusAplicabilidade ?status .
+}
+GROUP BY ?sexo_vitima ?sexo_perp ?status
+ORDER BY ?sexo_vitima ?sexo_perp

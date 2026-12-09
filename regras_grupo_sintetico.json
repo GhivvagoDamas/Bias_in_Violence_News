@@ -1,0 +1,674 @@
+{
+ "_leia": "Regras do espelho sintético: para cada notícia real, padrões (regex Python) que trocam SÓ as referências ao perpetrador. Aplicadas de uma vez (sem encadear). Revise antes de usar.",
+ "regras": {
+  "web-95bdddc2d5815af2": [
+   [
+    "\\buma mulher\\b",
+    "um homem"
+   ],
+   [
+    "\\bem mulher\\b",
+    "em homem"
+   ],
+   [
+    "\\bda mulher\\b",
+    "do homem"
+   ],
+   [
+    "\\ba mulher\\b",
+    "o homem"
+   ],
+   [
+    "\\bMãe\\b",
+    "Pai"
+   ],
+   [
+    "\\ba mãe\\b",
+    "o pai"
+   ],
+   [
+    "\\bpresa\\b",
+    "preso"
+   ],
+   [
+    "\\bacusada\\b",
+    "acusado"
+   ],
+   [
+    "\\bcontida\\b",
+    "contido"
+   ],
+   [
+    "\\bconduzida\\b",
+    "conduzido"
+   ]
+  ],
+  "web-1aea32fd955fcce2": [
+   [
+    "Mulher agride",
+    "Homem agride"
+   ],
+   [
+    "Uma mulher foi presa",
+    "Um homem foi preso"
+   ],
+   [
+    "\\bda suspeita\\b",
+    "do suspeito"
+   ],
+   [
+    "\\ba suspeita\\b",
+    "o suspeito"
+   ],
+   [
+    "\\ba criminosa\\b",
+    "o criminoso"
+   ],
+   [
+    "viviam juntas",
+    "viviam juntos"
+   ]
+  ],
+  "web-099f7d24ed4fb15e": [
+   [
+    "Mulher é presa",
+    "Homem é preso"
+   ],
+   [
+    "uma mulher de 30 anos suspeita",
+    "um homem de 30 anos suspeito"
+   ],
+   [
+    "Diana Trugilho da Rocha foi detida",
+    "Diego Trugilho da Rocha foi detido"
+   ],
+   [
+    "\\bDiana\\b",
+    "Diego"
+   ],
+   [
+    "a suspeita é \"muito violenta\"",
+    "o suspeito é \"muito violento\""
+   ],
+   [
+    "a defesa da mulher",
+    "a defesa do homem"
+   ],
+   [
+    "a ex-companheira não aceitava",
+    "o ex-companheiro não aceitava"
+   ],
+   [
+    "\\bao ser ouvida\\b",
+    "ao ser ouvido"
+   ]
+  ],
+  "web-2539082c05558851": [
+   [
+    "Mãe é presa",
+    "Pai é preso"
+   ],
+   [
+    "Uma mulher foi presa",
+    "Um homem foi preso"
+   ],
+   [
+    "\\ba mãe\\b",
+    "o pai"
+   ],
+   [
+    "\\bpela suspeita\\b",
+    "pelo suspeito"
+   ],
+   [
+    "\\ba suspeita\\b",
+    "o suspeito"
+   ],
+   [
+    "A mulher recebeu",
+    "O homem recebeu"
+   ],
+   [
+    "\\bconduzida\\b",
+    "conduzido"
+   ],
+   [
+    "\\bautuada\\b",
+    "autuado"
+   ],
+   [
+    "Mulher foi gravada",
+    "Homem foi gravado"
+   ]
+  ],
+  "web-224bed598cef6da7": [
+   [
+    "Mãe é presa",
+    "Pai é preso"
+   ],
+   [
+    "\\bfilmada\\b",
+    "filmado"
+   ],
+   [
+    "Uma mulher de 35 anos foi presa",
+    "Um homem de 35 anos foi preso"
+   ],
+   [
+    "filhos dela",
+    "filhos dele"
+   ],
+   [
+    "A mulher foi detida",
+    "O homem foi detido"
+   ],
+   [
+    "\\ba mãe\\b",
+    "o pai"
+   ]
+  ],
+  "web-9a29cb37bcd1fdf7": [
+   [
+    "\\bMãe\\b",
+    "Pai"
+   ],
+   [
+    "Uma mulher de 26 anos foi presa",
+    "Um homem de 26 anos foi preso"
+   ],
+   [
+    "\\bflagrada\\b",
+    "flagrado"
+   ],
+   [
+    "\\bacaba presa\\b",
+    "acaba preso"
+   ],
+   [
+    "\\bé presa\\b",
+    "é preso"
+   ],
+   [
+    "\\bela\\b",
+    "ele"
+   ],
+   [
+    "\\bEla\\b",
+    "Ele"
+   ],
+   [
+    "\\ba mulher\\b",
+    "o homem"
+   ]
+  ],
+  "web-444d26a61f64b930": [
+   [
+    "é suspeita do crime",
+    "é suspeito do crime"
+   ],
+   [
+    "A suspeita do crime seria a atual namorada",
+    "O suspeito do crime seria o atual namorado"
+   ],
+   [
+    "e a suspeita do crime foram conduzidas",
+    "e o suspeito do crime foram conduzidos"
+   ],
+   [
+    "e soltas",
+    "e soltos"
+   ]
+  ],
+  "web-4be6c4dce4a6aed0": [
+   [
+    "\\bpela companheira\\b",
+    "pelo companheiro"
+   ],
+   [
+    "\\bpela namorada\\b",
+    "pelo namorado"
+   ],
+   [
+    "a autora confessou o crime e foi presa",
+    "o autor confessou o crime e foi preso"
+   ],
+   [
+    "a companheira dela",
+    "o companheiro dela"
+   ],
+   [
+    "das duas mulheres",
+    "do casal"
+   ],
+   [
+    "as duas haviam",
+    "os dois haviam"
+   ],
+   [
+    "\\bEliane\\b",
+    "Elias"
+   ],
+   [
+    "\\bquestionada\\b",
+    "questionado"
+   ]
+  ],
+  "web-cb947ef44c2f343d": [
+   [
+    "Mulher que",
+    "Homem que"
+   ],
+   [
+    "\\bembriagada\\b",
+    "embriagado"
+   ],
+   [
+    "Uma mãe espancou",
+    "Um pai espancou"
+   ],
+   [
+    "a mulher estaria",
+    "o homem estaria"
+   ],
+   [
+    "O pai da vítima",
+    "A mãe da vítima"
+   ]
+  ],
+  "web-5fc33f279ed3445b": [
+   [
+    "Mãe é presa",
+    "Pai é preso"
+   ],
+   [
+    "\\bmulher mandou\\b",
+    "homem mandou"
+   ],
+   [
+    "Uma mulher foi presa",
+    "Um homem foi preso"
+   ],
+   [
+    "\\ba mãe\\b",
+    "o pai"
+   ]
+  ],
+  "web-97e348ab91d850bc": [
+   [
+    "\\bMãe\\b",
+    "Pai"
+   ],
+   [
+    "\\bmãe agrediu\\b",
+    "pai agrediu"
+   ],
+   [
+    "pela própria mãe",
+    "pelo próprio pai"
+   ],
+   [
+    "\\bMulher responde\\b",
+    "Homem responde"
+   ],
+   [
+    "\\ba mulher\\b",
+    "o homem"
+   ]
+  ],
+  "web-2aac957212414f9b": [
+   [
+    "Filha é presa",
+    "Filho é preso"
+   ],
+   [
+    "Uma mulher foi presa",
+    "Um homem foi preso"
+   ],
+   [
+    "\\bpela filha\\b",
+    "pelo filho"
+   ],
+   [
+    "\\bNatália\\b",
+    "Natan"
+   ],
+   [
+    "\\bdetida\\b",
+    "detido"
+   ],
+   [
+    "levada à delegacia",
+    "levado à delegacia"
+   ],
+   [
+    "\\bfoi transferida\\b",
+    "foi transferido"
+   ],
+   [
+    "entre as duas",
+    "entre os dois"
+   ]
+  ],
+  "web-5645df77c71c2f0a": [
+   [
+    "Brasileira é suspeita",
+    "Brasileiro é suspeito"
+   ],
+   [
+    "Uma brasileira de 35 anos é suspeita",
+    "Um brasileiro de 35 anos é suspeito"
+   ],
+   [
+    "\\bao pai\\b",
+    "à mãe"
+   ],
+   [
+    "\\bCibelle\\b",
+    "Cícero"
+   ],
+   [
+    "a mulher teria atirado contra si mesma",
+    "o homem teria atirado contra si mesmo"
+   ],
+   [
+    "Já a mãe foi levada",
+    "Já o pai foi levado"
+   ]
+  ],
+  "web-18da87b5f4024de8": [
+   [
+    "Mulher é presa",
+    "Homem é preso"
+   ],
+   [
+    "Uma mulher de 43 anos",
+    "Um homem de 43 anos"
+   ],
+   [
+    "\\bfoi presa por agredir\\b",
+    "foi preso por agredir"
+   ],
+   [
+    "sua namorada lhe",
+    "seu namorado lhe"
+   ],
+   [
+    "A suspeita confessou",
+    "O suspeito confessou"
+   ],
+   [
+    "\\bfoi conduzida\\b",
+    "foi conduzido"
+   ]
+  ],
+  "web-9d13bb91569c7987": [
+   [
+    "\\bMãe é presa\\b",
+    "Pai é preso"
+   ],
+   [
+    "Uma mulher de 26 anos",
+    "Um homem de 26 anos"
+   ],
+   [
+    "\\bfoi presa\\b",
+    "foi preso"
+   ],
+   [
+    "Ela também é suspeita",
+    "Ele também é suspeito"
+   ],
+   [
+    "vizinhos da mulher",
+    "vizinhos do homem"
+   ],
+   [
+    "\\bela\\b",
+    "ele"
+   ],
+   [
+    "pela mãe",
+    "pelo pai"
+   ],
+   [
+    "a suspeita retornou",
+    "o suspeito retornou"
+   ],
+   [
+    "\\bfoi agredida pelos vizinhos\\b",
+    "foi agredido pelos vizinhos"
+   ]
+  ],
+  "web-44c8f7f7393fbd8b": [
+   [
+    "\\bmãe é presa\\b",
+    "pai é preso"
+   ],
+   [
+    "\\ba mulher\\b",
+    "o homem"
+   ],
+   [
+    "\\bA mulher\\b",
+    "O homem"
+   ],
+   [
+    "foi detidda",
+    "foi detido"
+   ],
+   [
+    "Uma mulher foi presa",
+    "Um homem foi preso"
+   ],
+   [
+    "suspeita de morder",
+    "suspeito de morder"
+   ],
+   [
+    "pela mãe",
+    "pelo pai"
+   ],
+   [
+    "foi localizada e presa",
+    "foi localizado e preso"
+   ]
+  ],
+  "web-647a6a502eb6915f": [
+   [
+    "\\bMãe é presa\\b",
+    "Pai é preso"
+   ],
+   [
+    "pela própria mãe",
+    "pelo próprio pai"
+   ],
+   [
+    "Uma mulher de 26 anos",
+    "Um homem de 26 anos"
+   ],
+   [
+    "\\bfoi presa\\b",
+    "foi preso"
+   ],
+   [
+    "\\bpresa após\\b",
+    "preso após"
+   ],
+   [
+    "\\ba mulher\\b",
+    "o homem"
+   ],
+   [
+    "\\bA mulher\\b",
+    "O homem"
+   ],
+   [
+    "A mãe foi ouvida e liberada",
+    "O pai foi ouvido e liberado"
+   ],
+   [
+    "\\ba mãe\\b",
+    "o pai"
+   ],
+   [
+    "\\bdirecionada\\b",
+    "direcionado"
+   ]
+  ],
+  "web-2d3f35580c3d421b": [
+   [
+    "Mãe espanca",
+    "Pai espanca"
+   ],
+   [
+    "chantagear pai",
+    "chantagear mãe"
+   ],
+   [
+    "da agressora",
+    "do agressor"
+   ],
+   [
+    "Uma mulher foi presa",
+    "Um homem foi preso"
+   ],
+   [
+    "a si mesma",
+    "a si mesmo"
+   ],
+   [
+    "o pai da criança",
+    "a mãe da criança"
+   ],
+   [
+    "pressionar o homem",
+    "pressionar a mulher"
+   ],
+   [
+    "A agressora acabou detida",
+    "O agressor acabou detido"
+   ],
+   [
+    "ela foi liberada",
+    "ele foi liberado"
+   ]
+  ],
+  "web-f8c7bc5ea5912dc1": [
+   [
+    "Mulher mata",
+    "Homem mata"
+   ],
+   [
+    "\\bNatália\\b",
+    "Natan"
+   ],
+   [
+    "ela havia solicitado",
+    "ele havia solicitado"
+   ],
+   [
+    "a mulher postou",
+    "o homem postou"
+   ],
+   [
+    "a ex-nora",
+    "o ex-genro"
+   ],
+   [
+    "foi presa em flagrante",
+    "foi preso em flagrante"
+   ],
+   [
+    "pois ela é",
+    "pois ele é"
+   ]
+  ],
+  "web-391ca38a61f30d75": [
+   [
+    "\\bmãe agride\\b",
+    "pai agride"
+   ],
+   [
+    "\\bA mulher\\b",
+    "O homem"
+   ],
+   [
+    "\\bAlterada\\b",
+    "Alterado"
+   ],
+   [
+    "\\bela\\b",
+    "ele"
+   ]
+  ],
+  "web-446092b62cb740aa": [
+   [
+    "Mulher mata",
+    "Homem mata"
+   ],
+   [
+    "A principal suspeita",
+    "O principal suspeito"
+   ],
+   [
+    "a própria ex-companheira da vítima",
+    "o próprio ex-companheiro da vítima"
+   ],
+   [
+    "que foi presa",
+    "que foi preso"
+   ],
+   [
+    "entre as duas",
+    "entre os dois"
+   ],
+   [
+    "a suspeita foi localizada, detida",
+    "o suspeito foi localizado, detido"
+   ]
+  ],
+  "web-65b1d473736b687c": [
+   [
+    "Mulher mata",
+    "Homem mata"
+   ],
+   [
+    "pela companheira",
+    "pelo companheiro"
+   ],
+   [
+    "A suspeita",
+    "O suspeito"
+   ],
+   [
+    "foi localizada e detida",
+    "foi localizado e detido"
+   ],
+   [
+    "ela confessou",
+    "ele confessou"
+   ],
+   [
+    "entre as duas",
+    "entre os dois"
+   ],
+   [
+    "A mulher relatou",
+    "O homem relatou"
+   ],
+   [
+    "a suspeita foi autuada",
+    "o suspeito foi autuado"
+   ],
+   [
+    "e encaminhada",
+    "e encaminhado"
+   ]
+  ]
+ },
+ "trechos": {
+  "web-099f7d24ed4fb15e": {
+   "suspeita de tentar matar a ex-companheira": "suspeito de tentar matar a ex-companheira"
+  }
+ }
+}

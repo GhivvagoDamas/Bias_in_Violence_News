@@ -1,0 +1,12 @@
+# Passos 1-5, 7, 8 e 10
+numpy>=1.24
+networkx>=3.0
+scikit-learn>=1.3
+matplotlib>=3.7
+# Passo 6 (Web Semântica): SPARQL, raciocínio OWL RL e SHACL
+rdflib>=7.0
+owlrl>=6.0
+pyshacl>=0.25
+# Notebook (opcional)
+jupyterlab>=4.0
+pandas>=2.0

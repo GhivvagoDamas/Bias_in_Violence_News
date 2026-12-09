@@ -1,0 +1,11 @@
+ref_id,citacao,tipo,url,status
+ref_lmp,"BRASIL. Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha).",lei,https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm,verificado
+ref_cp,"BRASIL. Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), texto compilado.",lei,https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm,a_verificar
+ref_l14994,"BRASIL. Lei nº 14.994, de 9 de outubro de 2024 (feminicídio como crime autônomo).",lei,https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14994.htm,verificado
+ref_eca,"BRASIL. Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).",lei,https://www.planalto.gov.br/ccivil_03/leis/l8069.htm,a_verificar
+ref_idoso,"BRASIL. Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa).",lei,https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm,a_verificar
+ref_belem,"BRASIL. Decreto nº 1.973, de 1º de agosto de 1996 (promulga a Convenção de Belém do Pará).",lei,https://www.planalto.gov.br/ccivil_03/decreto/1996/d1973.htm,a_verificar
+ref_guia,"SARAIVA, G. D. Guia de anotação de viés discursivo, v1.1 (documento do projeto).",guia,,verificado
+ref_henley1995,"HENLEY, N. M.; MILLER, M.; BEAZLEY, J. A. Syntax, semantics, and sexual violence: agency and the passive voice. Journal of Language and Social Psychology, 1995.",artigo,,a_verificar
+ref_entman1993,"ENTMAN, R. M. Framing: toward clarification of a fractured paradigm. Journal of Communication, 1993.",artigo,,a_verificar
+ref_leeb2008,"LEEB, R. T. et al. Child maltreatment surveillance: uniform definitions for public health. CDC, 2008.",relatorio,,a_verificar

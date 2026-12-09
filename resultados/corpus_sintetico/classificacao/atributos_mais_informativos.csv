@@ -1,0 +1,41 @@
+conjunto,atributo_wl,peso,lado,leitura
+G_desc,L1:2e729e0b54e69d2916f386ac41b4a628,0.277,perpetradora,"subárvore de profundidade 1 centrada em DescribedEvent (vizinhos: Document, Participante, fen_ViolenciaDomesticaFamiliar, forma_Fisica, tp_Homicidio, vinculo_AfetivaIntima)"
+G_desc,L2:90a7155da17b2ccbe87fe8f4b5ff824b,0.277,perpetradora,subárvore de profundidade 2 centrada em Participante (vizinhos: DescribedEvent)
+G_desc,L2:b74d523122327f3f9b78c314ac3bbe5b,0.277,perpetradora,subárvore de profundidade 2 centrada em tp_Homicidio (vizinhos: DescribedEvent)
+G_desc,L2:9da7afb88e10c25c4abd169b4f32a0b0,0.277,perpetradora,subárvore de profundidade 2 centrada em vinculo_AfetivaIntima (vizinhos: DescribedEvent)
+G_desc,L2:8464d0404047bd45ad696ba22db4deab,0.277,perpetradora,subárvore de profundidade 2 centrada em forma_Fisica (vizinhos: DescribedEvent)
+G_desc,L2:54a46b9f7e4c7d8a2d9dcfbbfdc132be,0.277,perpetradora,subárvore de profundidade 2 centrada em Document (vizinhos: DescribedEvent)
+G_desc,L2:cedf2a070c9d081ed2c8d7d381487978,0.277,perpetradora,subárvore de profundidade 2 centrada em fen_ViolenciaDomesticaFamiliar (vizinhos: DescribedEvent)
+G_desc,L0:tp_Feminicidio,-0.254,perpetrador,tp_Feminicidio
+G_marc,L0:mk_Patologizacao,0.644,perpetradora,mk_Patologizacao
+G_marc,L1:6967ecabc42860fc32bdb350e7ef569f,0.644,perpetradora,"subárvore de profundidade 1 centrada em TextualAssertion:corpo (vizinhos: Document, mk_Patologizacao)"
+G_marc,L1:a6fab990e39e9976225b95fd9776494b,0.644,perpetradora,subárvore de profundidade 1 centrada em mk_Patologizacao (vizinhos: TextualAssertion:corpo)
+G_marc,L2:c16bdc705814556fdfbffe723e211369,0.644,perpetradora,subárvore de profundidade 2 centrada em mk_Patologizacao (vizinhos: TextualAssertion:corpo)
+G_marc,L2:729bb35f26c4360d889ee34e0974c1b0,-0.316,perpetrador,"subárvore de profundidade 2 centrada em Document (vizinhos: DescribedEvent, TextualAssertion:corpo, TextualAssertion:lead, TextualAssertion:titulo)"
+G_marc,L2:07c41f348960f383ac34ac00c4405f3a,-0.316,perpetrador,"subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document, mk_Simetrizacao)"
+G_marc,L2:dd75c431630281dfdf580e2dc9738dc5,0.304,perpetradora,subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document)
+G_marc,L2:1423576ac9262b9435b1324d75a7981f,0.28,perpetradora,"subárvore de profundidade 2 centrada em Document (vizinhos: DescribedEvent, TextualAssertion:corpo, TextualAssertion:lead, TextualAssertion:titulo)"
+G_mec,L1:7561a7aa7fdf3ac91c60b551f34102f3,0.471,perpetradora,"subárvore de profundidade 1 centrada em TextualAssertion:corpo (vizinhos: Document, mec_Framing)"
+G_mec,L2:a5b7ef8f981821771821abc88a5585e6,0.447,perpetradora,"subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document, mec_Framing)"
+G_mec,L2:dd75c431630281dfdf580e2dc9738dc5,0.409,perpetradora,subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document)
+G_mec,L1:47ffd7357fb4ea3e4cbcc8bdaefca424,0.362,perpetradora,subárvore de profundidade 1 centrada em mec_Framing (vizinhos: TextualAssertion:corpo)
+G_mec,L2:d429b0fa0a29565b9f6821013cbcf3a1,0.362,perpetradora,subárvore de profundidade 2 centrada em mec_Framing (vizinhos: TextualAssertion:corpo)
+G_mec,L2:8bdbc846b106d2d388d928135d231754,-0.311,perpetrador,"subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document, mec_Overgeneralization)"
+G_mec,L2:35aaec48dab7086519bf458d45413f0a,-0.311,perpetrador,"subárvore de profundidade 2 centrada em Document (vizinhos: DescribedEvent, TextualAssertion:corpo, TextualAssertion:lead, TextualAssertion:titulo)"
+G_mec,L2:40337c44cbdf74e7b6ac00fbda37bd67,-0.311,perpetrador,"subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document, mec_Framing)"
+G_desc+marc,L0:mk_Patologizacao,0.654,perpetradora,mk_Patologizacao
+G_desc+marc,L1:6967ecabc42860fc32bdb350e7ef569f,0.654,perpetradora,"subárvore de profundidade 1 centrada em TextualAssertion:corpo (vizinhos: Document, mk_Patologizacao)"
+G_desc+marc,L1:a6fab990e39e9976225b95fd9776494b,0.654,perpetradora,subárvore de profundidade 1 centrada em mk_Patologizacao (vizinhos: TextualAssertion:corpo)
+G_desc+marc,L2:c16bdc705814556fdfbffe723e211369,0.654,perpetradora,subárvore de profundidade 2 centrada em mk_Patologizacao (vizinhos: TextualAssertion:corpo)
+G_desc+marc,L2:c94a6efcae33bfea776224e942a45374,-0.537,perpetrador,"subárvore de profundidade 2 centrada em Document (vizinhos: DescribedEvent, TextualAssertion:corpo, TextualAssertion:lead, TextualAssertion:titulo)"
+G_desc+marc,L2:62f29c70436b9d368a1ddc51ff44c6d2,0.393,perpetradora,"subárvore de profundidade 2 centrada em Participante (vizinhos: DescribedEvent, sexo_Feminino)"
+G_desc+marc,L2:07c41f348960f383ac34ac00c4405f3a,-0.384,perpetrador,"subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document, mk_Simetrizacao)"
+G_desc+marc,L2:e56d7cfae4b0dd1a7ad9c110fd505481,-0.356,perpetrador,"subárvore de profundidade 2 centrada em Participante (vizinhos: DescribedEvent, sexo_Masculino)"
+G_todos,L0:mk_Patologizacao,0.574,perpetradora,mk_Patologizacao
+G_todos,L1:60cdc1c4867ec7d762918aa7c8a6bade,0.574,perpetradora,"subárvore de profundidade 1 centrada em TextualAssertion:corpo (vizinhos: Document, mec_Framing, mk_Patologizacao)"
+G_todos,L1:a6fab990e39e9976225b95fd9776494b,0.574,perpetradora,subárvore de profundidade 1 centrada em mk_Patologizacao (vizinhos: TextualAssertion:corpo)
+G_todos,L2:c43076181f244ce04b4d9f0e2b94d455,0.574,perpetradora,subárvore de profundidade 2 centrada em mk_Patologizacao (vizinhos: TextualAssertion:corpo)
+G_todos,L2:57369aed21cb40a722635dafc4327247,-0.528,perpetrador,"subárvore de profundidade 2 centrada em Document (vizinhos: DescribedEvent, TextualAssertion:corpo, TextualAssertion:lead, TextualAssertion:titulo)"
+G_todos,L2:62f29c70436b9d368a1ddc51ff44c6d2,0.396,perpetradora,"subárvore de profundidade 2 centrada em Participante (vizinhos: DescribedEvent, sexo_Feminino)"
+G_todos,L2:ea58bc3663d5fcd12dc539ecabb9322e,-0.363,perpetrador,"subárvore de profundidade 2 centrada em TextualAssertion:corpo (vizinhos: Document, mec_Framing, mk_Simetrizacao)"
+G_todos,L2:e56d7cfae4b0dd1a7ad9c110fd505481,-0.355,perpetrador,"subárvore de profundidade 2 centrada em Participante (vizinhos: DescribedEvent, sexo_Masculino)"

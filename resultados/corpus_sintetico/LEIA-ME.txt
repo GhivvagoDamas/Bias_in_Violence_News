@@ -1,0 +1,4 @@
+Saídas do pipeline rodado sobre o corpus SINTÉTICO (python run_all.py --exemplo --llm).
+Servem para ver o formato de cada arquivo. NÃO são resultados de pesquisa:
+os textos são gerados por modelo de frase, a anotação é simulada, a assimetria foi
+plantada de propósito e o passo do LLM rodou em modo mock.
