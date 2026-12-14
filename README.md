@@ -32,7 +32,7 @@ Two corpora are used. The synthetic one validates the pipeline against effects o
 | Perpetrator sex (as attributed by the text) | 29 female, 19 male | 22 female |
 | Assertions | 265 | 190 |
 | Grounding nodes | 588 | 200 |
-| Instance triples | 8,563 | 3,686 |
+| Instance triples | 8,563 | 3,647 |
 | Annotators | 2, simulated | 1 (the author) |
 
 **What is in this repository:** the URL list (`urls.csv`), the collection log, the human annotations (`dados/anotacao/`, without the auxiliary full-text columns), the ontology tables and the results. **What is not:** the collected texts and HTML, which stay in the local `trabalho/` folder and can be collected again from the URLs.

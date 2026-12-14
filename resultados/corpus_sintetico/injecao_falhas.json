@@ -1,0 +1,74 @@
+[
+  {
+    "falha": "F0",
+    "descricao": "nenhuma (grafo original)",
+    "injecao": "—",
+    "shacl_conforme": true,
+    "shacl_violacoes": 0,
+    "cq03_linhas": 0,
+    "disjuncoes_linhas": 0,
+    "detectada_shacl": false,
+    "detectada_cq03": false,
+    "detectada_owl_rl": false
+  },
+  {
+    "falha": "F1",
+    "descricao": "fundamentação sem definição",
+    "injecao": "removida a definição de bd:fund_06283ea62ecc",
+    "shacl_conforme": false,
+    "shacl_violacoes": 1,
+    "cq03_linhas": 1,
+    "disjuncoes_linhas": 0,
+    "detectada_shacl": true,
+    "detectada_cq03": true,
+    "detectada_owl_rl": false
+  },
+  {
+    "falha": "F2",
+    "descricao": "definição de outro conceito",
+    "injecao": "bd:fund_06283ea62ecc passa a usar bias:def_vinc_familiar",
+    "shacl_conforme": false,
+    "shacl_violacoes": 1,
+    "cq03_linhas": 0,
+    "disjuncoes_linhas": 0,
+    "detectada_shacl": true,
+    "detectada_cq03": false,
+    "detectada_owl_rl": false
+  },
+  {
+    "falha": "F3",
+    "descricao": "tripla sem fundamentação",
+    "injecao": "bd:ev_sint-001-e1 hasForma forma_Psicologica, sem fundamentação",
+    "shacl_conforme": true,
+    "shacl_violacoes": 0,
+    "cq03_linhas": 1,
+    "disjuncoes_linhas": 0,
+    "detectada_shacl": false,
+    "detectada_cq03": true,
+    "detectada_owl_rl": false
+  },
+  {
+    "falha": "F4",
+    "descricao": "propriedade de interpretação em evento",
+    "injecao": "bd:ev_sint-001-e1 hasPhenomenonType (domínio: BiasInterpretation)",
+    "shacl_conforme": true,
+    "shacl_violacoes": 0,
+    "cq03_linhas": 0,
+    "disjuncoes_linhas": 1,
+    "detectada_shacl": false,
+    "detectada_cq03": false,
+    "detectada_owl_rl": true
+  },
+  {
+    "falha": "F5",
+    "descricao": "tipo penal declarado como fenômeno",
+    "injecao": "bias:tp_Homicidio declarado também como bias:ViolenciaDescrita (fenômeno)",
+    "shacl_conforme": true,
+    "shacl_violacoes": 0,
+    "cq03_linhas": 0,
+    "disjuncoes_linhas": 1,
+    "detectada_shacl": false,
+    "detectada_cq03": false,
+    "detectada_owl_rl": true
+  }
+]

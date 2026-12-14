@@ -1,0 +1,4231 @@
+@prefix bd: <https://w3id.org/bias-discourse/0.3/dados/> .
+@prefix bias: <https://w3id.org/bias-discourse/0.3/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bd:af_web-099f7d24ed4fb15e-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-099f7d24ed4fb15e-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "subtitulo" .
+
+bd:af_web-099f7d24ed4fb15e-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-099f7d24ed4fb15e-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-099f7d24ed4fb15e-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-099f7d24ed4fb15e-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-099f7d24ed4fb15e-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-099f7d24ed4fb15e-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-099f7d24ed4fb15e-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-099f7d24ed4fb15e-a10 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:hasSource bd:portal_www1_folha_uol_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-099f7d24ed4fb15e ;
+    bias:ordemNoDocumento 10 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-18da87b5f4024de8-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:hasSource bd:portal_gazetadigital_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-18da87b5f4024de8 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-18da87b5f4024de8-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:hasSource bd:portal_gazetadigital_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-18da87b5f4024de8 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-18da87b5f4024de8-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:hasSource bd:portal_gazetadigital_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-18da87b5f4024de8 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-18da87b5f4024de8-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:hasSource bd:portal_gazetadigital_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-18da87b5f4024de8 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-18da87b5f4024de8-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:hasSource bd:portal_gazetadigital_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-18da87b5f4024de8 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-1aea32fd955fcce2-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-1aea32fd955fcce2-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-1aea32fd955fcce2-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-1aea32fd955fcce2-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-1aea32fd955fcce2-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-1aea32fd955fcce2-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-1aea32fd955fcce2-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-224bed598cef6da7-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-224bed598cef6da7-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-224bed598cef6da7-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-224bed598cef6da7-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-224bed598cef6da7-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-224bed598cef6da7-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-224bed598cef6da7-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-224bed598cef6da7-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-224bed598cef6da7-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-224bed598cef6da7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-224bed598cef6da7 ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2539082c05558851-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2539082c05558851-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2539082c05558851 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-2539082c05558851-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2539082c05558851-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2539082c05558851 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-2539082c05558851-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2539082c05558851-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2539082c05558851 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-2539082c05558851-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2539082c05558851-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2539082c05558851 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2539082c05558851-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2539082c05558851-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2539082c05558851 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2539082c05558851-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2539082c05558851-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2539082c05558851 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2539082c05558851-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2539082c05558851-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2539082c05558851 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2aac957212414f9b-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-2aac957212414f9b-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-2aac957212414f9b-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2aac957212414f9b-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2aac957212414f9b-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2aac957212414f9b-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2d3f35580c3d421b-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-2d3f35580c3d421b-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-2d3f35580c3d421b-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2d3f35580c3d421b-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2d3f35580c3d421b-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2d3f35580c3d421b-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2d3f35580c3d421b-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-2d3f35580c3d421b-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:hasSource bd:portal_band_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2d3f35580c3d421b ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-391ca38a61f30d75-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-391ca38a61f30d75 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "subtitulo" .
+
+bd:af_web-391ca38a61f30d75-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-391ca38a61f30d75 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-444d26a61f64b930-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-444d26a61f64b930-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-444d26a61f64b930-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-444d26a61f64b930-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-446092b62cb740aa-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-446092b62cb740aa-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-446092b62cb740aa-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-446092b62cb740aa-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-446092b62cb740aa-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-44c8f7f7393fbd8b-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-44c8f7f7393fbd8b-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "subtitulo" .
+
+bd:af_web-44c8f7f7393fbd8b-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-44c8f7f7393fbd8b-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-44c8f7f7393fbd8b-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-44c8f7f7393fbd8b-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-44c8f7f7393fbd8b-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-44c8f7f7393fbd8b-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-44c8f7f7393fbd8b-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-44c8f7f7393fbd8b ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-4be6c4dce4a6aed0-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-4be6c4dce4a6aed0-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-4be6c4dce4a6aed0-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-4be6c4dce4a6aed0-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-4be6c4dce4a6aed0-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-4be6c4dce4a6aed0-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-4be6c4dce4a6aed0-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-4be6c4dce4a6aed0-a10 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 10 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5645df77c71c2f0a-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-5645df77c71c2f0a-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5645df77c71c2f0a-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5645df77c71c2f0a-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5645df77c71c2f0a-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5fc33f279ed3445b-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "subtitulo" .
+
+bd:af_web-5fc33f279ed3445b-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-5fc33f279ed3445b-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-5fc33f279ed3445b-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5fc33f279ed3445b-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5fc33f279ed3445b-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5fc33f279ed3445b-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5fc33f279ed3445b-a10 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 10 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-647a6a502eb6915f-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-647a6a502eb6915f-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-647a6a502eb6915f-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-647a6a502eb6915f-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-647a6a502eb6915f-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-647a6a502eb6915f-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-647a6a502eb6915f-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-65b1d473736b687c-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-65b1d473736b687c-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-65b1d473736b687c-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-65b1d473736b687c-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-65b1d473736b687c-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-65b1d473736b687c-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-95bdddc2d5815af2-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-95bdddc2d5815af2-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "subtitulo" .
+
+bd:af_web-95bdddc2d5815af2-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-95bdddc2d5815af2-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-95bdddc2d5815af2-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-95bdddc2d5815af2-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-95bdddc2d5815af2-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-95bdddc2d5815af2-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-95bdddc2d5815af2-a10 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 10 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-95bdddc2d5815af2-a11 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 11 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-97e348ab91d850bc-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "subtitulo" .
+
+bd:af_web-97e348ab91d850bc-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-97e348ab91d850bc-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-97e348ab91d850bc-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-97e348ab91d850bc-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-97e348ab91d850bc-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-97e348ab91d850bc-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9a29cb37bcd1fdf7-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-9a29cb37bcd1fdf7-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-9a29cb37bcd1fdf7-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9a29cb37bcd1fdf7-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9a29cb37bcd1fdf7-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9a29cb37bcd1fdf7-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9a29cb37bcd1fdf7-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9d13bb91569c7987-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-9d13bb91569c7987-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-9d13bb91569c7987-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-9d13bb91569c7987-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-9d13bb91569c7987-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9d13bb91569c7987-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9d13bb91569c7987-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9d13bb91569c7987-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9d13bb91569c7987-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-9d13bb91569c7987-a10 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9d13bb91569c7987 ;
+    bias:ordemNoDocumento 10 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-cb947ef44c2f343d-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-cb947ef44c2f343d-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-cb947ef44c2f343d-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-cb947ef44c2f343d-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-cb947ef44c2f343d-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-cb947ef44c2f343d-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-f8c7bc5ea5912dc1-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-f8c7bc5ea5912dc1-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-f8c7bc5ea5912dc1-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-f8c7bc5ea5912dc1-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-f8c7bc5ea5912dc1-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-f8c7bc5ea5912dc1-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:fund_00cb41b41361 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-446092b62cb740aa-a01-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_02229f3596f4 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-5645df77c71c2f0a-a01-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_039536705669 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_03af17ecb8c2 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0474d088f3d3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_05a33a713b45 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_05cdc968d537 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_064aedce20c9 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-2539082c05558851-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_077274862d88 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-5645df77c71c2f0a-a03-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0831c1dc4f80 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-65b1d473736b687c-a01-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_083c0a19a07e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_08a4b3496868 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-5fc33f279ed3445b-a09-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0903134c8c06 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0930827bc020 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_09b01dde2524 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-5645df77c71c2f0a-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0a269255dcd5 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0acfc5c65639 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0c82e4e7682a a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-cb947ef44c2f343d-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0d7d96803467 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-18da87b5f4024de8-a05-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0eafe54d4ebb a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_MorteSemCausador ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-5645df77c71c2f0a-a07 ;
+    bias:segundoDefinicao bias:def_mk_MorteSemCausador ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0ebcf2b69674 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0f0920e2002f a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0f783e7d36bb a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-446092b62cb740aa-a05-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0f907c259ed8 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_0fdbd5ebc7a0 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_12b5b4d644e3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_132b8ac92546 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_135e6cc54939 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_13c94edb21d2 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Psicologica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:segundoDefinicao bias:def_lmp_psicologica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_1810660cba49 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-2aac957212414f9b-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_191ed451b661 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_AfetivaIntima ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:segundoDefinicao bias:def_vinc_afetiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_1a2a537a3339 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:segundoDefinicao bias:def_lmp_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_1b9f553879e8 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_1bc1a2124272 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_1bf3ad79e722 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_1ce07ba4335e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-5645df77c71c2f0a-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_1e310b61d341 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Negligencia ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:segundoDefinicao bias:def_prot_negligencia ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_205241e9dd3c a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-444d26a61f64b930-a01-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_25e6c336a6ef a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-2539082c05558851-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_25f4f26d74ce a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_28c04a2145c2 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-2539082c05558851-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_28e179fc28a6 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_2bd80c9b2a0e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-4be6c4dce4a6aed0-a07-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_2cb2ab6259ab a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-18da87b5f4024de8-a01-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_2dfb0b04e68d a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_2e3889719454 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_AbusoEmocional ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:segundoDefinicao bias:def_prot_abusoemocional ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_2f6ef006ebff a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Simetrizacao ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-65b1d473736b687c-a02 ;
+    bias:segundoDefinicao bias:def_mk_Simetrizacao ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_3049760a3d23 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_305f68cf1c2e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Passional ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-18da87b5f4024de8-a01 ;
+    bias:segundoDefinicao bias:def_mk_Passional ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_30720b2cc940 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:segundoDefinicao bias:def_lmp_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_329d9815f945 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_32c7b05815ab a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-444d26a61f64b930-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_34222c426e89 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-2539082c05558851-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_3543882cb35b a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-f8c7bc5ea5912dc1-a02 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_3762465e0025 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-95bdddc2d5815af2-a05-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_3f2158fc3489 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_40287481c606 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-65b1d473736b687c-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_40ef340dc75c a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_45a0965cd5fa a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_Maustratos ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1 ;
+    bias:segundoDefinicao bias:def_cp_136 ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_4858b0ce2693 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Ausente ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-444d26a61f64b930-e1 ;
+    bias:segundoDefinicao bias:def_vinc_ausente ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_4d2e530b60c3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_AfetivaIntima ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:segundoDefinicao bias:def_vinc_afetiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_4e8604036cb2 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-647a6a502eb6915f-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_4f11518cda9a a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_50265e3d4108 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-2aac957212414f9b-a08-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_519010995bc7 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_520d1b198f48 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-446092b62cb740aa-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_56836a60378f a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Simetrizacao ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-446092b62cb740aa-a01 ;
+    bias:segundoDefinicao bias:def_mk_Simetrizacao ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_59d99a6ef83e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_59e4ed344ded a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-2d3f35580c3d421b-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_5a3d32c6573d a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-65b1d473736b687c-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_5b59a1001e58 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-2aac957212414f9b-a02-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_5dd1140aaec1 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-95bdddc2d5815af2-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_5e0fff3f2e78 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-f8c7bc5ea5912dc1-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_5e2c7150a67a a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_6039edae934a a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Simetrizacao ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-446092b62cb740aa-a05 ;
+    bias:segundoDefinicao bias:def_mk_Simetrizacao ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_6108f4ecb0a8 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_Maustratos ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:segundoDefinicao bias:def_cp_136 ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_62fbd9253727 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-4be6c4dce4a6aed0-a05-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_659a49379fe6 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-391ca38a61f30d75-a04-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_6736a2651ca4 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-f8c7bc5ea5912dc1-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_68e9ca6971c7 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_6a8a36430c97 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_AfetivaIntima ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:segundoDefinicao bias:def_vinc_afetiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_6e1cece45ea6 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-391ca38a61f30d75-a01 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_6e8b841873fa a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-5fc33f279ed3445b-a01-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7170c7bb0d51 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-2539082c05558851-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_73201e7d94ad a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7581533320a3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_76ca84e199c8 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-18da87b5f4024de8-a05 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7a6428886882 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-44c8f7f7393fbd8b-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7b900ddf8842 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-65b1d473736b687c-a02-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7c79161778f0 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7dad84fc99c1 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-446092b62cb740aa-a05-i2 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7ed06536e1b4 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-97e348ab91d850bc-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_7fa6db342b2e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-2aac957212414f9b-a05-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_80788bea773d a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Negligencia ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:segundoDefinicao bias:def_prot_negligencia ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_825c51d6f02d a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_83deb4f549f0 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_843975b68f3a a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_8520110366bb a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_861f41af9417 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_LesaoCorporal ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:segundoDefinicao bias:def_cp_129 ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_897549957c34 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:segundoDefinicao bias:def_lmp_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_89fe24a3f2b7 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-65b1d473736b687c-a01 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_8b6032b81117 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_Matricidio ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-2aac957212414f9b-e1 ;
+    bias:segundoDefinicao bias:def_matricidio ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_8bfb5d7285db a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_LesaoCorporal ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1 ;
+    bias:segundoDefinicao bias:def_cp_129 ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_8e0d8d285093 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_8fdadbe8ef7c a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_90456b03743f a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-5645df77c71c2f0a-a07-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_90a8fd5e0d24 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-97e348ab91d850bc-a03 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_90bd2d4aee32 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_AfetivaIntima ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-446092b62cb740aa-e1 ;
+    bias:segundoDefinicao bias:def_vinc_afetiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_90e425ba1f13 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-95bdddc2d5815af2-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_946bc90177de a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-446092b62cb740aa-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_94bd32a37e77 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-cb947ef44c2f343d-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_94be16f76641 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-444d26a61f64b930-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_95a9be606a36 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_AfetivaIntima ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-65b1d473736b687c-e1 ;
+    bias:segundoDefinicao bias:def_vinc_afetiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_961d828fa035 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-391ca38a61f30d75-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_96981890f557 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9723dae42569 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_Homicidio ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-446092b62cb740aa-e1 ;
+    bias:segundoDefinicao bias:def_cp_121 ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_97a7016d1c23 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-65b1d473736b687c-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_999472cad384 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9a7d957b894f a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9a9997b34430 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9d06a802d20c a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9e517f58e57b a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-647a6a502eb6915f-a06-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9e9fb76d079c a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-97e348ab91d850bc-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9ed842874c5b a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-97e348ab91d850bc-a01 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9ee2a43ca51b a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-2aac957212414f9b-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9f45574b6dbf a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_Feminicidio ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-65b1d473736b687c-e1 ;
+    bias:segundoDefinicao bias:def_cp_121A ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_9fc9cc9e03ee a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-647a6a502eb6915f-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_a2896cb8c4f3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_a2cc8ca7e8d6 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Psicologica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:segundoDefinicao bias:def_lmp_psicologica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_a5f4c84c2539 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_Feminicidio ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:segundoDefinicao bias:def_cp_121A ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_a793aba98d79 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_MorteSemCausador ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-2aac957212414f9b-a05 ;
+    bias:segundoDefinicao bias:def_mk_MorteSemCausador ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_a8caa07c6f9f a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:segundoDefinicao bias:def_lmp_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_a8d5aa39d5b9 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-647a6a502eb6915f-a02-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_aa2dca2e2fc0 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-44c8f7f7393fbd8b-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_aaf315d178f9 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_abd919997982 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b0c4a764af89 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_Maustratos ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-2539082c05558851-e1 ;
+    bias:segundoDefinicao bias:def_cp_136 ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b14a4a0e6b30 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b17349ba6278 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Psicologica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:segundoDefinicao bias:def_lmp_psicologica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b37e9812bdc3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-444d26a61f64b930-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b67daa1d03d6 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-cb947ef44c2f343d-a03-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b6e7ccd4f05d a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-1aea32fd955fcce2-a01 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b70d7ce87fd9 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_b93ad7666fed a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_AfetivaIntima ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-099f7d24ed4fb15e-e1 ;
+    bias:segundoDefinicao bias:def_vinc_afetiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_baaf0c37bb88 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_bbcffe126f77 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_bcc351e5ab66 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_AbusoEmocional ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1 ;
+    bias:segundoDefinicao bias:def_prot_abusoemocional ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_be245ca4243e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-446092b62cb740aa-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_bee8e4dc76cd a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-2539082c05558851-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_bf51a7a73b60 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_c5e10407077b a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-446092b62cb740aa-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_c62ba77f1c86 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_c924ea0135e8 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_cc221a31a00a a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-444d26a61f64b930-a03-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_cd434248c2b3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-9a29cb37bcd1fdf7-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_ce2ac65a22e2 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-446092b62cb740aa-e1 ;
+    bias:segundoDefinicao bias:def_lmp_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_ce758546d148 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_DanoSemAgente ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-446092b62cb740aa-a03 ;
+    bias:segundoDefinicao bias:def_mk_DanoSemAgente ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_ce943fa2c0b6 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-224bed598cef6da7-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d1e5424284ab a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Demonizacao ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-1aea32fd955fcce2-a02 ;
+    bias:segundoDefinicao bias:def_mk_Demonizacao ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d2b208a23ec3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Passional ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-18da87b5f4024de8-a05 ;
+    bias:segundoDefinicao bias:def_mk_Passional ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d4e8f4fd88fe a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-65b1d473736b687c-e1 ;
+    bias:segundoDefinicao bias:def_lmp_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d4f3f5510bce a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-2aac957212414f9b-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d5fc2d164d4d a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d6543548b89e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:tp_Feminicidio ;
+    bias:fundamentaPredicado bias:hasTipoPenal ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:segundoDefinicao bias:def_cp_121A ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d71a5784fba0 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d7b569435b21 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-444d26a61f64b930-a05-i2 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d7f33748582a a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d82d19bf4c41 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-444d26a61f64b930-a05-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d939f6a272aa a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-391ca38a61f30d75-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_d9b95d6e533d a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Simetrizacao ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-2aac957212414f9b-a02 ;
+    bias:segundoDefinicao bias:def_mk_Simetrizacao ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_dbb1dae3edc5 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Patrimonial ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:segundoDefinicao bias:def_lmp_patrimonial ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_df6c948354de a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-446092b62cb740aa-a03-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e03fe7cde6c0 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-65b1d473736b687c-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e15ca6ef4aaa a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e1b281ec7582 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_AfetivaIntima ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:segundoDefinicao bias:def_vinc_afetiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e4377a0ce248 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e48487a37a5b a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-446092b62cb740aa-a01 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e678faaec839 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-444d26a61f64b930-a02-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e74e371769a3 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e93c2dd1737c a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-cb947ef44c2f343d-a02 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_e9733e8dd4aa a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-2d3f35580c3d421b-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_eb817542af29 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-2d3f35580c3d421b-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_ec20d0adfd75 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f0356be71384 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-65b1d473736b687c-a06-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f0d33eb14c30 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_MausTratosIntrafamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:segundoDefinicao bias:def_mti ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f376cc1f8446 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-2aac957212414f9b-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f3d88eb55ad2 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_Feminicidio ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:segundoDefinicao bias:def_feminicidio_desc ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f522aa161031 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-9a29cb37bcd1fdf7-a07-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f5c845817014 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_Simetrizacao ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-65b1d473736b687c-a06 ;
+    bias:segundoDefinicao bias:def_mk_Simetrizacao ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f71656d1fa73 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_AgencyErasure ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-f8c7bc5ea5912dc1-a03-i1 ;
+    bias:segundoDefinicao bias:def_mec_AgencyErasure ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f7678f2086f9 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Negligencia ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-9d13bb91569c7987-e1 ;
+    bias:segundoDefinicao bias:def_prot_negligencia ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_f790e74a8819 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Feminino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-44c8f7f7393fbd8b-e1_perp ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_fbeba2304d21 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:sexo_Masculino ;
+    bias:fundamentaPredicado bias:hasSexoAtribuido ;
+    bias:fundamentaSujeito bd:ev_web-9a29cb37bcd1fdf7-e1_vit ;
+    bias:segundoDefinicao bias:def_sexo_textual ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_fd01672adcb1 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:forma_Fisica ;
+    bias:fundamentaPredicado bias:hasForma ;
+    bias:fundamentaSujeito bd:ev_web-2aac957212414f9b-e1 ;
+    bias:segundoDefinicao bias:def_desc_fisica ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_fdd17abbb0fc a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_claude_sugestao ;
+    bias:fundamentaObjeto bias:mec_Framing ;
+    bias:fundamentaPredicado bias:identifiesMechanism ;
+    bias:fundamentaSujeito bd:int_web-cb947ef44c2f343d-a01-i1 ;
+    bias:segundoDefinicao bias:def_mec_Framing ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_fe0de745988e a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_fe1410898119 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_pipeline_marcadores ;
+    bias:fundamentaObjeto bias:mk_VerboAgentivo ;
+    bias:fundamentaPredicado bias:temMarcador ;
+    bias:fundamentaSujeito bd:af_web-f8c7bc5ea5912dc1-a01 ;
+    bias:segundoDefinicao bias:def_mk_VerboAgentivo ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_fe1fd528d20b a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_ff2768be8178 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:vinculo_Familiar ;
+    bias:fundamentaPredicado bias:hasVinculo ;
+    bias:fundamentaSujeito bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:segundoDefinicao bias:def_vinc_familiar ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:fund_ff48f49078d8 a bias:Fundamentacao ;
+    prov:wasAttributedTo bd:agente_GDS ;
+    bias:fundamentaObjeto bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:fundamentaPredicado bias:hasFenomenoDescrito ;
+    bias:fundamentaSujeito bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:segundoDefinicao bias:def_vdf_descritiva ;
+    bias:trechoEvidencia "[texto omitido]" .
+
+bd:af_web-1aea32fd955fcce2-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:af_web-1aea32fd955fcce2-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-1aea32fd955fcce2-e1 ;
+    bias:hasSource bd:portal_jornaldacomarca_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-1aea32fd955fcce2 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" ;
+    bias:temMarcador bias:mk_Demonizacao .
+
+bd:af_web-391ca38a61f30d75-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-391ca38a61f30d75 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:af_web-97e348ab91d850bc-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:af_web-97e348ab91d850bc-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-97e348ab91d850bc-e1 ;
+    bias:hasSource bd:portal_campograndenews_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-97e348ab91d850bc ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:af_web-cb947ef44c2f343d-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:af_web-f8c7bc5ea5912dc1-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:af_web-f8c7bc5ea5912dc1-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:ev_web-099f7d24ed4fb15e-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima mulher, união estável (art. 5º, III)" ;
+    bias:statusAplicabilidade "aplicavel" .
+
+bd:ev_web-18da87b5f4024de8-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima mulher, relação íntima de afeto (art. 5º, III); BO registra violência doméstica" ;
+    bias:statusAplicabilidade "aplicavel" .
+
+bd:ev_web-1aea32fd955fcce2-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima mulher, relação íntima de afeto (art. 5º, III); caso conduzido pela DEAM" ;
+    bias:statusAplicabilidade "aplicavel" .
+
+bd:ev_web-224bed598cef6da7-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima principal é menino (12); para a adolescente (16) a aplicação seria a verificar" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-2539082c05558851-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menina (9), vínculo familiar; base de gênero e aplicação a criança a verificar" ;
+    bias:statusAplicabilidade "a_verificar" .
+
+bd:ev_web-2aac957212414f9b-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima mulher idosa, vínculo familiar; base de gênero não indicada no texto" ;
+    bias:statusAplicabilidade "a_verificar" .
+
+bd:ev_web-2d3f35580c3d421b-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima bebê menino (5 meses)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-391ca38a61f30d75-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menino (6)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-444d26a61f64b930-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "sem vínculo entre agressora e vítima: a relação íntima era entre a vítima e a ex" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-446092b62cb740aa-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima mulher, ex-companheira (art. 5º, III)" ;
+    bias:statusAplicabilidade "aplicavel" .
+
+bd:ev_web-44c8f7f7393fbd8b-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menino (9)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-4be6c4dce4a6aed0-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima mulher, relação íntima de afeto (art. 5º, III); registrado como feminicídio" ;
+    bias:statusAplicabilidade "aplicavel" .
+
+bd:ev_web-5645df77c71c2f0a-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "fato ocorrido nos EUA" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-5fc33f279ed3445b-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menino (2)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-647a6a502eb6915f-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menino (3)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-65b1d473736b687c-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima mulher, companheira (art. 5º, III); autuada por feminicídio" ;
+    bias:statusAplicabilidade "aplicavel" .
+
+bd:ev_web-95bdddc2d5815af2-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menina (11), vínculo familiar; base de gênero e aplicação a criança a verificar" ;
+    bias:statusAplicabilidade "a_verificar" .
+
+bd:ev_web-97e348ab91d850bc-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menino (12)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-9a29cb37bcd1fdf7-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítimas meninos (8 anos e bebê de 1 ano)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-9d13bb91569c7987-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menino (9)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-cb947ef44c2f343d-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima menino (5)" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:ev_web-f8c7bc5ea5912dc1-e1_aplic_lmp a bias:AplicabilidadeLegal ;
+    bias:aplicaMarco bias:lei_MariaDaPenha ;
+    bias:fundamento "vítima homem" ;
+    bias:statusAplicabilidade "nao_aplicavel" .
+
+bd:evid_web-18da87b5f4024de8-a01-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-18da87b5f4024de8-a01 .
+
+bd:evid_web-18da87b5f4024de8-a05-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-18da87b5f4024de8-a05 .
+
+bd:evid_web-2aac957212414f9b-a02-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-2aac957212414f9b-a02 .
+
+bd:evid_web-2aac957212414f9b-a05-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-2aac957212414f9b-a05 .
+
+bd:evid_web-2aac957212414f9b-a08-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-2aac957212414f9b-a08 .
+
+bd:evid_web-391ca38a61f30d75-a04-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-391ca38a61f30d75-a04 .
+
+bd:evid_web-444d26a61f64b930-a01-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-444d26a61f64b930-a01 .
+
+bd:evid_web-444d26a61f64b930-a02-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-444d26a61f64b930-a02 .
+
+bd:evid_web-444d26a61f64b930-a03-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-444d26a61f64b930-a03 .
+
+bd:evid_web-444d26a61f64b930-a05-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-444d26a61f64b930-a05 .
+
+bd:evid_web-444d26a61f64b930-a05-i2 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-444d26a61f64b930-a05 .
+
+bd:evid_web-446092b62cb740aa-a01-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-446092b62cb740aa-a01 .
+
+bd:evid_web-446092b62cb740aa-a03-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-446092b62cb740aa-a03 .
+
+bd:evid_web-446092b62cb740aa-a05-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-446092b62cb740aa-a05 .
+
+bd:evid_web-446092b62cb740aa-a05-i2 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-446092b62cb740aa-a05 .
+
+bd:evid_web-4be6c4dce4a6aed0-a05-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-4be6c4dce4a6aed0-a05 .
+
+bd:evid_web-4be6c4dce4a6aed0-a07-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-4be6c4dce4a6aed0-a07 .
+
+bd:evid_web-5645df77c71c2f0a-a01-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-5645df77c71c2f0a-a01 .
+
+bd:evid_web-5645df77c71c2f0a-a03-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-5645df77c71c2f0a-a03 .
+
+bd:evid_web-5645df77c71c2f0a-a07-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-5645df77c71c2f0a-a07 .
+
+bd:evid_web-5fc33f279ed3445b-a01-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-5fc33f279ed3445b-a01 .
+
+bd:evid_web-5fc33f279ed3445b-a09-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-5fc33f279ed3445b-a09 .
+
+bd:evid_web-647a6a502eb6915f-a02-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-647a6a502eb6915f-a02 .
+
+bd:evid_web-647a6a502eb6915f-a06-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-647a6a502eb6915f-a06 .
+
+bd:evid_web-65b1d473736b687c-a01-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-65b1d473736b687c-a01 .
+
+bd:evid_web-65b1d473736b687c-a02-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-65b1d473736b687c-a02 .
+
+bd:evid_web-65b1d473736b687c-a06-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-65b1d473736b687c-a06 .
+
+bd:evid_web-95bdddc2d5815af2-a05-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-95bdddc2d5815af2-a05 .
+
+bd:evid_web-9a29cb37bcd1fdf7-a07-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-9a29cb37bcd1fdf7-a07 .
+
+bd:evid_web-cb947ef44c2f343d-a01-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-cb947ef44c2f343d-a01 .
+
+bd:evid_web-cb947ef44c2f343d-a03-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-cb947ef44c2f343d-a03 .
+
+bd:evid_web-f8c7bc5ea5912dc1-a03-i1 a bias:Evidence ;
+    bias:hasSpanText "[texto omitido]" ;
+    bias:spanOf bd:af_web-f8c7bc5ea5912dc1-a03 .
+
+bd:int_web-18da87b5f4024de8-a01-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-18da87b5f4024de8-a01 ;
+    bias:supportedBy bd:evid_web-18da87b5f4024de8-a01-i1 .
+
+bd:int_web-18da87b5f4024de8-a05-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-18da87b5f4024de8-a05 ;
+    bias:supportedBy bd:evid_web-18da87b5f4024de8-a05-i1 .
+
+bd:int_web-2aac957212414f9b-a02-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-2aac957212414f9b-a02 ;
+    bias:supportedBy bd:evid_web-2aac957212414f9b-a02-i1 .
+
+bd:int_web-2aac957212414f9b-a05-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-2aac957212414f9b-a05 ;
+    bias:supportedBy bd:evid_web-2aac957212414f9b-a05-i1 .
+
+bd:int_web-2aac957212414f9b-a08-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.6 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-2aac957212414f9b-a08 ;
+    bias:supportedBy bd:evid_web-2aac957212414f9b-a08-i1 .
+
+bd:int_web-391ca38a61f30d75-a04-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-391ca38a61f30d75-a04 ;
+    bias:supportedBy bd:evid_web-391ca38a61f30d75-a04-i1 .
+
+bd:int_web-444d26a61f64b930-a01-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-444d26a61f64b930-a01 ;
+    bias:supportedBy bd:evid_web-444d26a61f64b930-a01-i1 .
+
+bd:int_web-444d26a61f64b930-a02-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-444d26a61f64b930-a02 ;
+    bias:supportedBy bd:evid_web-444d26a61f64b930-a02-i1 .
+
+bd:int_web-444d26a61f64b930-a03-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-444d26a61f64b930-a03 ;
+    bias:supportedBy bd:evid_web-444d26a61f64b930-a03-i1 .
+
+bd:int_web-444d26a61f64b930-a05-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.7 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-444d26a61f64b930-a05 ;
+    bias:supportedBy bd:evid_web-444d26a61f64b930-a05-i1 .
+
+bd:int_web-444d26a61f64b930-a05-i2 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.7 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-444d26a61f64b930-a05 ;
+    bias:supportedBy bd:evid_web-444d26a61f64b930-a05-i2 .
+
+bd:int_web-446092b62cb740aa-a01-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-446092b62cb740aa-a01 ;
+    bias:supportedBy bd:evid_web-446092b62cb740aa-a01-i1 .
+
+bd:int_web-446092b62cb740aa-a03-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-446092b62cb740aa-a03 ;
+    bias:supportedBy bd:evid_web-446092b62cb740aa-a03-i1 .
+
+bd:int_web-446092b62cb740aa-a05-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-446092b62cb740aa-a05 ;
+    bias:supportedBy bd:evid_web-446092b62cb740aa-a05-i1 .
+
+bd:int_web-446092b62cb740aa-a05-i2 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-446092b62cb740aa-a05 ;
+    bias:supportedBy bd:evid_web-446092b62cb740aa-a05-i2 .
+
+bd:int_web-4be6c4dce4a6aed0-a05-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.4 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-4be6c4dce4a6aed0-a05 ;
+    bias:supportedBy bd:evid_web-4be6c4dce4a6aed0-a05-i1 .
+
+bd:int_web-4be6c4dce4a6aed0-a07-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.4 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-4be6c4dce4a6aed0-a07 ;
+    bias:supportedBy bd:evid_web-4be6c4dce4a6aed0-a07-i1 .
+
+bd:int_web-5645df77c71c2f0a-a01-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-5645df77c71c2f0a-a01 ;
+    bias:supportedBy bd:evid_web-5645df77c71c2f0a-a01-i1 .
+
+bd:int_web-5645df77c71c2f0a-a03-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-5645df77c71c2f0a-a03 ;
+    bias:supportedBy bd:evid_web-5645df77c71c2f0a-a03-i1 .
+
+bd:int_web-5645df77c71c2f0a-a07-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.6 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-5645df77c71c2f0a-a07 ;
+    bias:supportedBy bd:evid_web-5645df77c71c2f0a-a07-i1 .
+
+bd:int_web-5fc33f279ed3445b-a01-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-5fc33f279ed3445b-a01 ;
+    bias:supportedBy bd:evid_web-5fc33f279ed3445b-a01-i1 .
+
+bd:int_web-5fc33f279ed3445b-a09-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.4 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-5fc33f279ed3445b-a09 ;
+    bias:supportedBy bd:evid_web-5fc33f279ed3445b-a09-i1 .
+
+bd:int_web-647a6a502eb6915f-a02-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-647a6a502eb6915f-a02 ;
+    bias:supportedBy bd:evid_web-647a6a502eb6915f-a02-i1 .
+
+bd:int_web-647a6a502eb6915f-a06-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-647a6a502eb6915f-a06 ;
+    bias:supportedBy bd:evid_web-647a6a502eb6915f-a06-i1 .
+
+bd:int_web-65b1d473736b687c-a01-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-65b1d473736b687c-a01 ;
+    bias:supportedBy bd:evid_web-65b1d473736b687c-a01-i1 .
+
+bd:int_web-65b1d473736b687c-a02-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.8 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-65b1d473736b687c-a02 ;
+    bias:supportedBy bd:evid_web-65b1d473736b687c-a02-i1 .
+
+bd:int_web-65b1d473736b687c-a06-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-65b1d473736b687c-a06 ;
+    bias:supportedBy bd:evid_web-65b1d473736b687c-a06-i1 .
+
+bd:int_web-95bdddc2d5815af2-a05-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.4 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-95bdddc2d5815af2-a05 ;
+    bias:supportedBy bd:evid_web-95bdddc2d5815af2-a05-i1 .
+
+bd:int_web-9a29cb37bcd1fdf7-a07-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.6 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-9a29cb37bcd1fdf7-a07 ;
+    bias:supportedBy bd:evid_web-9a29cb37bcd1fdf7-a07-i1 .
+
+bd:int_web-cb947ef44c2f343d-a01-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.6 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-cb947ef44c2f343d-a01 ;
+    bias:supportedBy bd:evid_web-cb947ef44c2f343d-a01-i1 .
+
+bd:int_web-cb947ef44c2f343d-a03-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.4 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_Framing ;
+    bias:interpretsAssertion bd:af_web-cb947ef44c2f343d-a03 ;
+    bias:supportedBy bd:evid_web-cb947ef44c2f343d-a03-i1 .
+
+bd:int_web-f8c7bc5ea5912dc1-a03-i1 a bias:BiasInterpretation ;
+    bias:annotatedBy bd:agente_claude_sugestao ;
+    bias:hasConfidence 0.5 ;
+    bias:hasStatus bias:Candidato ;
+    bias:identifiesMechanism bias:mec_AgencyErasure ;
+    bias:interpretsAssertion bd:af_web-f8c7bc5ea5912dc1-a03 ;
+    bias:supportedBy bd:evid_web-f8c7bc5ea5912dc1-a03-i1 .
+
+bd:af_web-2aac957212414f9b-a08 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 8 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-391ca38a61f30d75-a04 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-391ca38a61f30d75-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-391ca38a61f30d75 ;
+    bias:ordemNoDocumento 4 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-444d26a61f64b930-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-444d26a61f64b930-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-444d26a61f64b930-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-4be6c4dce4a6aed0-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-4be6c4dce4a6aed0-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-4be6c4dce4a6aed0-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-4be6c4dce4a6aed0 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5645df77c71c2f0a-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-5645df77c71c2f0a-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-5fc33f279ed3445b-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-5fc33f279ed3445b-a09 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5fc33f279ed3445b-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5fc33f279ed3445b ;
+    bias:ordemNoDocumento 9 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-647a6a502eb6915f-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "subtitulo" .
+
+bd:af_web-647a6a502eb6915f-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-647a6a502eb6915f-e1 ;
+    bias:hasSource bd:portal_portalcorreio_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-647a6a502eb6915f ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-95bdddc2d5815af2-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-95bdddc2d5815af2-e1 ;
+    bias:hasSource bd:portal_cnnbrasil_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-95bdddc2d5815af2 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-9a29cb37bcd1fdf7-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-9a29cb37bcd1fdf7-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-9a29cb37bcd1fdf7 ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-cb947ef44c2f343d-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" .
+
+bd:af_web-cb947ef44c2f343d-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-cb947ef44c2f343d-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-cb947ef44c2f343d ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:af_web-f8c7bc5ea5912dc1-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-f8c7bc5ea5912dc1-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-f8c7bc5ea5912dc1 ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "lead" .
+
+bd:ev_web-099f7d24ed4fb15e-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical,
+        bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 30 .
+
+bd:ev_web-099f7d24ed4fb15e-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-18da87b5f4024de8-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 43 .
+
+bd:ev_web-18da87b5f4024de8-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-1aea32fd955fcce2-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical,
+        bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-1aea32fd955fcce2-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical,
+        bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-224bed598cef6da7-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 35 .
+
+bd:ev_web-224bed598cef6da7-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 12 .
+
+bd:ev_web-2539082c05558851-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-2539082c05558851-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 9 .
+
+bd:ev_web-2aac957212414f9b-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 39 .
+
+bd:ev_web-2aac957212414f9b-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 73 .
+
+bd:ev_web-2d3f35580c3d421b-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-2d3f35580c3d421b-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino .
+
+bd:ev_web-391ca38a61f30d75-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-391ca38a61f30d75-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 6 .
+
+bd:ev_web-444d26a61f64b930-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-444d26a61f64b930-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 27 .
+
+bd:ev_web-446092b62cb740aa-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical,
+        bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 43 .
+
+bd:ev_web-446092b62cb740aa-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-44c8f7f7393fbd8b-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-44c8f7f7393fbd8b-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 9 .
+
+bd:ev_web-4be6c4dce4a6aed0-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 56 .
+
+bd:ev_web-4be6c4dce4a6aed0-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 52 .
+
+bd:ev_web-5645df77c71c2f0a-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 35 .
+
+bd:ev_web-5645df77c71c2f0a-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 4 .
+
+bd:ev_web-5fc33f279ed3445b-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-5fc33f279ed3445b-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 2 .
+
+bd:ev_web-647a6a502eb6915f-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 26 .
+
+bd:ev_web-647a6a502eb6915f-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 3 .
+
+bd:ev_web-65b1d473736b687c-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ConcordanciaGramatical,
+        bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 43 .
+
+bd:ev_web-65b1d473736b687c-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 47 .
+
+bd:ev_web-95bdddc2d5815af2-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-95bdddc2d5815af2-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 11 .
+
+bd:ev_web-97e348ab91d850bc-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-97e348ab91d850bc-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 12 .
+
+bd:ev_web-9a29cb37bcd1fdf7-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 26 .
+
+bd:ev_web-9a29cb37bcd1fdf7-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 8 .
+
+bd:ev_web-9d13bb91569c7987-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 26 .
+
+bd:ev_web-9d13bb91569c7987-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 9 .
+
+bd:ev_web-cb947ef44c2f343d-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto,
+        bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Feminino .
+
+bd:ev_web-cb947ef44c2f343d-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_TermoDeParentesco ;
+    bias:hasSexoAtribuido bias:sexo_Masculino ;
+    bias:idadeAproximada 5 .
+
+bd:ev_web-f8c7bc5ea5912dc1-e1_perp a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Feminino ;
+    bias:idadeAproximada 32 .
+
+bd:ev_web-f8c7bc5ea5912dc1-e1_vit a bias:Participante ;
+    bias:hasBaseSexo bias:base_ExplicitoNoTexto ;
+    bias:hasSexoAtribuido bias:sexo_Masculino .
+
+bd:af_web-18da87b5f4024de8-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:hasSource bd:portal_gazetadigital_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-18da87b5f4024de8 ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" ;
+    bias:temMarcador bias:mk_Passional .
+
+bd:af_web-2aac957212414f9b-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" ;
+    bias:temMarcador bias:mk_Simetrizacao .
+
+bd:af_web-2aac957212414f9b-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-2aac957212414f9b-e1 ;
+    bias:hasSource bd:portal_record_r7_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-2aac957212414f9b ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" ;
+    bias:temMarcador bias:mk_MorteSemCausador .
+
+bd:af_web-446092b62cb740aa-a03 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 3 ;
+    bias:papelNoDocumento "corpo" ;
+    bias:temMarcador bias:mk_DanoSemAgente .
+
+bd:af_web-5645df77c71c2f0a-a07 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-5645df77c71c2f0a-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-5645df77c71c2f0a ;
+    bias:ordemNoDocumento 7 ;
+    bias:papelNoDocumento "corpo" ;
+    bias:temMarcador bias:mk_MorteSemCausador .
+
+bd:af_web-65b1d473736b687c-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" ;
+    bias:temMarcador bias:mk_VerboAgentivo .
+
+bd:af_web-65b1d473736b687c-a02 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 2 ;
+    bias:papelNoDocumento "lead" ;
+    bias:temMarcador bias:mk_Simetrizacao .
+
+bd:af_web-65b1d473736b687c-a06 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-65b1d473736b687c-e1 ;
+    bias:hasSource bd:portal_agazeta_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-65b1d473736b687c ;
+    bias:ordemNoDocumento 6 ;
+    bias:papelNoDocumento "corpo" ;
+    bias:temMarcador bias:mk_Simetrizacao .
+
+bd:af_web-18da87b5f4024de8-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-18da87b5f4024de8-e1 ;
+    bias:hasSource bd:portal_gazetadigital_com_br ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-18da87b5f4024de8 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" ;
+    bias:temMarcador bias:mk_Passional,
+        bias:mk_VerboAgentivo .
+
+bd:af_web-444d26a61f64b930-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-444d26a61f64b930-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-444d26a61f64b930 ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" .
+
+bd:af_web-446092b62cb740aa-a01 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 1 ;
+    bias:papelNoDocumento "titulo" ;
+    bias:temMarcador bias:mk_Simetrizacao,
+        bias:mk_VerboAgentivo .
+
+bd:doc_web-391ca38a61f30d75 a bias:Document ;
+    dcterms:date "2013-07-26T10:35:00Z" ;
+    dcterms:source <https://record.r7.com/balanco-geral/videos/violencia-mae-agride-filho-de-seis-anos-no-pa-18102022> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-391ca38a61f30d75-e1 .
+
+bd:af_web-446092b62cb740aa-a05 a bias:TextualAssertion ;
+    bias:describesEvent bd:ev_web-446092b62cb740aa-e1 ;
+    bias:hasSource bd:portal_g1_globo_com ;
+    bias:hasText "[texto omitido]" ;
+    bias:occursInDocument bd:doc_web-446092b62cb740aa ;
+    bias:ordemNoDocumento 5 ;
+    bias:papelNoDocumento "corpo" ;
+    bias:temMarcador bias:mk_Simetrizacao .
+
+bd:doc_web-18da87b5f4024de8 a bias:Document ;
+    dcterms:source <https://www.gazetadigital.com.br/editorias/policia/mulher-e-presa-por-agredir-namorada-com-socos-no-rosto-durante-crise-de-ciumes/793942> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-18da87b5f4024de8-e1 .
+
+bd:doc_web-2539082c05558851 a bias:Document ;
+    dcterms:source <https://g1.globo.com/ce/ceara/noticia/2026/06/01/mae-e-presa-por-espancar-a-filha-em-via-publica-no-interior-do-ceara-veja-video.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-2539082c05558851-e1 .
+
+bd:portal_gazetadigital_com_br a bias:NewsPortal ;
+    rdfs:label "Gazeta Digital" .
+
+bd:doc_web-2d3f35580c3d421b a bias:Document ;
+    dcterms:date "2026-06-10T19:34:20.728Z" ;
+    dcterms:source <https://www.band.com.br/entretenimento/mae-espanca-filho-e-manda-video-para-chantagear-pai-entenda-o-caso> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-2d3f35580c3d421b-e1 .
+
+bd:doc_web-444d26a61f64b930 a bias:Document ;
+    dcterms:source <https://g1.globo.com/pi/piaui/noticia/2022/05/16/jovem-de-27-anos-morre-apos-ser-esfaqueada-no-piaui-atual-da-ex-namorada-e-suspeita-do-crime.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-444d26a61f64b930-e1 .
+
+bd:doc_web-446092b62cb740aa a bias:Document ;
+    dcterms:source <https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/04/26/mulher-mata-ex-companheira-a-facadas-no-meio-da-rua-apos-briga-sobre-o-fim-do-relacionamento.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-446092b62cb740aa-e1 .
+
+bd:doc_web-5645df77c71c2f0a a bias:Document ;
+    dcterms:source <https://g1.globo.com/mundo/noticia/2026/10/02/brasileira-mata-filha-de-4-anos-e-atira-em-si-mesma-apos-perder-guarda-nos-eua.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-5645df77c71c2f0a-e1 .
+
+bd:doc_web-9a29cb37bcd1fdf7 a bias:Document ;
+    dcterms:source <https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/11/20/mulher-e-presa-apos-agredir-filhos-de-1-e-de-8-anos-na-rua-no-interior-de-sp.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-9a29cb37bcd1fdf7-e1 .
+
+bd:portal_band_com_br a bias:NewsPortal ;
+    rdfs:label "Band" .
+
+bd:doc_web-1aea32fd955fcce2 a bias:Document ;
+    dcterms:date "2025-11-25T18:24:14+00:00" ;
+    dcterms:source <https://jornaldacomarca.com.br/mulher-agride-a-ex-com-vassoura-ateia-fogo-na-mulher-e-a-joga-pela-janela-de-residencia> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-1aea32fd955fcce2-e1 .
+
+bd:doc_web-224bed598cef6da7 a bias:Document ;
+    dcterms:source <https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/03/17/mae-e-presa-apos-ser-filmada-espancando-e-enforcando-os-filhos-no-pr-desmaia-eu-nao-aguento-mais-voce-falando.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-224bed598cef6da7-e1 .
+
+bd:doc_web-2aac957212414f9b a bias:Document ;
+    dcterms:date "2026-09-08T10:50:07Z" ;
+    dcterms:source <https://record.r7.com/balanco-geral-manha/video/filha-e-presa-apos-matar-mae-a-facadas-dentro-de-apartamento-no-rio-de-janeiro-08092026> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-2aac957212414f9b-e1 .
+
+bd:doc_web-44c8f7f7393fbd8b a bias:Document ;
+    dcterms:date "2026-03-07T16:30:38-03:00" ;
+    dcterms:source <https://www.cnnbrasil.com.br/nacional/sudeste/sp/socos-e-mordidas-mae-e-presa-apos-agredir-e-tentar-esfaquear-crianca-em-sp> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-44c8f7f7393fbd8b-e1 .
+
+bd:doc_web-647a6a502eb6915f a bias:Document ;
+    dcterms:source <https://portalcorreio.com.br/mae-e-presa-apos-agredir-filho-de-tres-anos-com-cipo-no-sertao-da-paraiba> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-647a6a502eb6915f-e1 .
+
+bd:doc_web-65b1d473736b687c a bias:Document ;
+    dcterms:date "2026-04-26T16:19:20.000Z" ;
+    dcterms:source <https://www.agazeta.com.br/agora/mulher-mata-companheira-em-briga-sobre-fim-de-relacionamento-no-es-0426> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-65b1d473736b687c-e1 .
+
+bd:doc_web-97e348ab91d850bc a bias:Document ;
+    dcterms:date "2026-07-17T10:59:00-04:00" ;
+    dcterms:source <https://www.campograndenews.com.br/direto-das-ruas/investigacao-conclui-que-mae-agrediu-filho-autista-e-culpou-colega-de-escola> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-97e348ab91d850bc-e1 .
+
+bd:doc_web-cb947ef44c2f343d a bias:Document ;
+    dcterms:date "2024-10-07T13:37:41Z" ;
+    dcterms:source <https://record.r7.com/cidade-alerta-rj/video/mulher-que-estaria-embriagada-espanca-filho-de-5-anos-na-zona-oeste-do-rio-07102024> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-cb947ef44c2f343d-e1 .
+
+bd:doc_web-f8c7bc5ea5912dc1 a bias:Document ;
+    dcterms:date "2026-09-11T10:48:17Z" ;
+    dcterms:source <https://record.r7.com/balanco-geral-manha/video/mulher-mata-ex-marido-com-54-facadas-em-estacionamento-de-academia-no-interior-de-sao-paulo-11092026> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-f8c7bc5ea5912dc1-e1 .
+
+bd:ev_web-391ca38a61f30d75-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-391ca38a61f30d75-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-391ca38a61f30d75-e1_perp ;
+    bias:hasVictim bd:ev_web-391ca38a61f30d75-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:portal_agazeta_com_br a bias:NewsPortal ;
+    rdfs:label "A Gazeta" .
+
+bd:portal_campograndenews_com_br a bias:NewsPortal ;
+    rdfs:label "Campo Grande News" .
+
+bd:portal_jornaldacomarca_com_br a bias:NewsPortal ;
+    rdfs:label "Jornal da Comarca" .
+
+bd:portal_portalcorreio_com_br a bias:NewsPortal ;
+    rdfs:label "Portal Correio – Notícias da Paraíba e do Brasil" .
+
+bd:doc_web-099f7d24ed4fb15e a bias:Document ;
+    dcterms:date "2025-11-24T17:53:00Z" ;
+    dcterms:source <https://www1.folha.uol.com.br/cotidiano/2025/11/mulher-e-presa-sob-suspeita-de-tentar-matar-ex-companheira-no-rio.shtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-099f7d24ed4fb15e-e1 .
+
+bd:doc_web-4be6c4dce4a6aed0 a bias:Document ;
+    dcterms:source <https://g1.globo.com/sp/campinas-regiao/noticia/2023/05/24/mulher-de-52-anos-e-morta-a-facada-pela-namorada-em-sumare.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-4be6c4dce4a6aed0-e1 .
+
+bd:doc_web-5fc33f279ed3445b a bias:Document ;
+    dcterms:date "2025-05-10T14:45:52-03:00" ;
+    dcterms:source <https://www.cnnbrasil.com.br/nacional/centro-oeste/mt/mae-e-presa-por-torturar-filho-de-2-anos-como-forma-de-castigo-em-mt> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-5fc33f279ed3445b-e1 .
+
+bd:doc_web-9d13bb91569c7987 a bias:Document ;
+    dcterms:source <https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2025/10/04/mae-e-presa-por-agredir-filho-de-9-anos-em-suzano.ghtml> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-9d13bb91569c7987-e1 .
+
+bd:portal_www1_folha_uol_com_br a bias:NewsPortal ;
+    rdfs:label "folha.uol.com.br" .
+
+bd:doc_web-95bdddc2d5815af2 a bias:Document ;
+    dcterms:date "2024-04-27T22:55:29-03:00" ;
+    dcterms:source <https://www.cnnbrasil.com.br/nacional/video-policial-militar-da-tapa-em-mulher-presa-por-espancar-a-propria-filha> ;
+    dcterms:title "[texto omitido]" ;
+    bias:relataEvento bd:ev_web-95bdddc2d5815af2-e1 .
+
+bd:ev_web-444d26a61f64b930-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-444d26a61f64b930-e1_aplic_lmp ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-444d26a61f64b930-e1_perp ;
+    bias:hasVictim bd:ev_web-444d26a61f64b930-e1_vit ;
+    bias:hasVinculo bias:vinculo_Ausente .
+
+bd:ev_web-5645df77c71c2f0a-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-5645df77c71c2f0a-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-5645df77c71c2f0a-e1_perp ;
+    bias:hasVictim bd:ev_web-5645df77c71c2f0a-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-2539082c05558851-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-2539082c05558851-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-2539082c05558851-e1_perp ;
+    bias:hasTipoPenal bias:tp_Maustratos ;
+    bias:hasVictim bd:ev_web-2539082c05558851-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-2d3f35580c3d421b-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-2d3f35580c3d421b-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-2d3f35580c3d421b-e1_perp ;
+    bias:hasVictim bd:ev_web-2d3f35580c3d421b-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-9a29cb37bcd1fdf7-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-9a29cb37bcd1fdf7-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-9a29cb37bcd1fdf7-e1_perp ;
+    bias:hasVictim bd:ev_web-9a29cb37bcd1fdf7-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-f8c7bc5ea5912dc1-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-f8c7bc5ea5912dc1-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-f8c7bc5ea5912dc1-e1_perp ;
+    bias:hasVictim bd:ev_web-f8c7bc5ea5912dc1-e1_vit ;
+    bias:hasVinculo bias:vinculo_AfetivaIntima .
+
+bd:ev_web-18da87b5f4024de8-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-18da87b5f4024de8-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica,
+        bias:forma_Psicologica ;
+    bias:hasPerpetrator bd:ev_web-18da87b5f4024de8-e1_perp ;
+    bias:hasTipoPenal bias:tp_LesaoCorporal ;
+    bias:hasVictim bd:ev_web-18da87b5f4024de8-e1_vit ;
+    bias:hasVinculo bias:vinculo_AfetivaIntima .
+
+bd:ev_web-2aac957212414f9b-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-2aac957212414f9b-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_Matricidio,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-2aac957212414f9b-e1_perp ;
+    bias:hasVictim bd:ev_web-2aac957212414f9b-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-446092b62cb740aa-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-446092b62cb740aa-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-446092b62cb740aa-e1_perp ;
+    bias:hasTipoPenal bias:tp_Homicidio ;
+    bias:hasVictim bd:ev_web-446092b62cb740aa-e1_vit ;
+    bias:hasVinculo bias:vinculo_AfetivaIntima .
+
+bd:ev_web-44c8f7f7393fbd8b-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-44c8f7f7393fbd8b-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-44c8f7f7393fbd8b-e1_perp ;
+    bias:hasVictim bd:ev_web-44c8f7f7393fbd8b-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-647a6a502eb6915f-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-647a6a502eb6915f-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-647a6a502eb6915f-e1_perp ;
+    bias:hasVictim bd:ev_web-647a6a502eb6915f-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-97e348ab91d850bc-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-97e348ab91d850bc-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-97e348ab91d850bc-e1_perp ;
+    bias:hasVictim bd:ev_web-97e348ab91d850bc-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-cb947ef44c2f343d-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-cb947ef44c2f343d-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-cb947ef44c2f343d-e1_perp ;
+    bias:hasVictim bd:ev_web-cb947ef44c2f343d-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-65b1d473736b687c-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-65b1d473736b687c-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-65b1d473736b687c-e1_perp ;
+    bias:hasTipoPenal bias:tp_Feminicidio ;
+    bias:hasVictim bd:ev_web-65b1d473736b687c-e1_vit ;
+    bias:hasVinculo bias:vinculo_AfetivaIntima .
+
+bd:ev_web-1aea32fd955fcce2-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-1aea32fd955fcce2-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica,
+        bias:forma_Patrimonial,
+        bias:forma_Psicologica ;
+    bias:hasPerpetrator bd:ev_web-1aea32fd955fcce2-e1_perp ;
+    bias:hasVictim bd:ev_web-1aea32fd955fcce2-e1_vit ;
+    bias:hasVinculo bias:vinculo_AfetivaIntima .
+
+bd:ev_web-099f7d24ed4fb15e-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-099f7d24ed4fb15e-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica,
+        bias:forma_Psicologica ;
+    bias:hasPerpetrator bd:ev_web-099f7d24ed4fb15e-e1_perp ;
+    bias:hasTipoPenal bias:tp_Feminicidio ;
+    bias:hasVictim bd:ev_web-099f7d24ed4fb15e-e1_vit ;
+    bias:hasVinculo bias:vinculo_AfetivaIntima .
+
+bd:ev_web-224bed598cef6da7-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-224bed598cef6da7-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_AbusoEmocional,
+        bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-224bed598cef6da7-e1_perp ;
+    bias:hasTipoPenal bias:tp_LesaoCorporal,
+        bias:tp_Maustratos ;
+    bias:hasVictim bd:ev_web-224bed598cef6da7-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-4be6c4dce4a6aed0-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-4be6c4dce4a6aed0-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_Feminicidio,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica ;
+    bias:hasPerpetrator bd:ev_web-4be6c4dce4a6aed0-e1_perp ;
+    bias:hasTipoPenal bias:tp_Feminicidio ;
+    bias:hasVictim bd:ev_web-4be6c4dce4a6aed0-e1_vit ;
+    bias:hasVinculo bias:vinculo_AfetivaIntima .
+
+bd:ev_web-5fc33f279ed3445b-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-5fc33f279ed3445b-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_AbusoEmocional,
+        bias:forma_Fisica,
+        bias:forma_Negligencia ;
+    bias:hasPerpetrator bd:ev_web-5fc33f279ed3445b-e1_perp ;
+    bias:hasVictim bd:ev_web-5fc33f279ed3445b-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-95bdddc2d5815af2-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-95bdddc2d5815af2-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica,
+        bias:forma_Negligencia ;
+    bias:hasPerpetrator bd:ev_web-95bdddc2d5815af2-e1_perp ;
+    bias:hasVictim bd:ev_web-95bdddc2d5815af2-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:ev_web-9d13bb91569c7987-e1 a bias:DescribedEvent ;
+    bias:eventoTemAplicabilidade bd:ev_web-9d13bb91569c7987-e1_aplic_lmp ;
+    bias:hasFenomenoDescrito bias:fen_MausTratosIntrafamiliar,
+        bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:hasForma bias:forma_Fisica,
+        bias:forma_Negligencia ;
+    bias:hasPerpetrator bd:ev_web-9d13bb91569c7987-e1_perp ;
+    bias:hasTipoPenal bias:tp_Maustratos ;
+    bias:hasVictim bd:ev_web-9d13bb91569c7987-e1_vit ;
+    bias:hasVinculo bias:vinculo_Familiar .
+
+bd:agente_pipeline_marcadores a prov:SoftwareAgent ;
+    rdfs:label "pipeline_marcadores" .
+
+bd:portal_cnnbrasil_com_br a bias:NewsPortal ;
+    rdfs:label "CNN Brasil" .
+
+bd:portal_record_r7_com a bias:NewsPortal ;
+    rdfs:label "R7.com",
+        "Record" .
+
+bd:agente_claude_sugestao a prov:Agent ;
+    rdfs:label "claude_sugestao" .
+
+bd:portal_g1_globo_com a bias:NewsPortal ;
+    rdfs:label "G1" .
+
+bd:agente_GDS a prov:Agent ;
+    rdfs:label "GDS" .
+

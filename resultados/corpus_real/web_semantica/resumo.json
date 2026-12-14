@@ -1,0 +1,25 @@
+{
+  "triplas_abox": 3647,
+  "nos_fundamentacao": 200,
+  "documentos": 22,
+  "afirmacoes": 190,
+  "eventos": 22,
+  "textos_omitidos": 444,
+  "shacl_conforme": true,
+  "shacl_conforme_grafo_completo": true,
+  "triplas_apos_owl_rl": 8281,
+  "linhas_por_consulta": {
+    "checagem_disjuncoes": 0,
+    "cq01_mecanismos_por_sexo_do_perpetrador": 0,
+    "cq02_definicao_de_cada_tripla": 179,
+    "cq03_triplas_sem_fundamentacao": 0,
+    "cq04_triplas_com_definicoes_concorrentes": 6,
+    "cq05_uso_de_cada_definicao": 40,
+    "cq06_interpretacoes_por_generalizacao_inferidas": 0,
+    "cq07_julgamentos_confirmados_com_fonte_a_verificar": 10,
+    "cq08_hasMechanism_derivado": 0,
+    "cq09_aplicabilidade_lmp_por_vitima": 4,
+    "cq10_marcador_versus_julgamento_humano": 6
+  },
+  "cq03_grafo_completo": 0
+}

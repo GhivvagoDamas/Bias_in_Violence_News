@@ -1,0 +1,7 @@
+falha,descricao,detectada_shacl,detectada_cq03,detectada_owl_rl,shacl_violacoes,cq03_linhas,disjuncoes_linhas,injecao
+F0,nenhuma (grafo original),False,False,False,0,0,0,—
+F1,fundamentação sem definição,True,True,False,1,1,0,removida a definição de bd:fund_06283ea62ecc
+F2,definição de outro conceito,True,False,False,1,0,0,bd:fund_06283ea62ecc passa a usar bias:def_vinc_familiar
+F3,tripla sem fundamentação,False,True,False,0,1,0,"bd:ev_sint-001-e1 hasForma forma_Psicologica, sem fundamentação"
+F4,propriedade de interpretação em evento,False,False,True,0,0,1,bd:ev_sint-001-e1 hasPhenomenonType (domínio: BiasInterpretation)
+F5,tipo penal declarado como fenômeno,False,False,True,0,0,1,bias:tp_Homicidio declarado também como bias:ViolenciaDescrita (fenômeno)

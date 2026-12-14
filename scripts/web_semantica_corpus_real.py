@@ -47,9 +47,13 @@ def main():
         redigido.bind(p, ns)
     sensiveis = {B.hasText, B.hasSpanText, B.trechoEvidencia, DCT.title}
     trocados = 0
+    portais = set(completo.subjects(RDF.type, B.NewsPortal))
     for s, p, o in completo:
         if p in sensiveis and isinstance(o, Literal):
             o = Literal(OMITIDO, datatype=o.datatype, lang=o.language)
+            trocados += 1
+        elif s in portais and p == rdflib.RDFS.label and " | " in str(o):
+            o = Literal(str(o).rsplit(" | ", 1)[1])   # rótulo do portal às vezes vem com o título da página
             trocados += 1
         redigido.add((s, p, o))
     SAIDA.mkdir(parents=True, exist_ok=True)

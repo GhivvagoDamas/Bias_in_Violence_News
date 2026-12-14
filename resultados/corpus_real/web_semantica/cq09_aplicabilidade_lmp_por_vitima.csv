@@ -1,0 +1,5 @@
+sexo_vitima,sexo_perp,status,n_eventos
+https://w3id.org/bias-discourse/0.3/sexo_Feminino,https://w3id.org/bias-discourse/0.3/sexo_Feminino,a_verificar,3
+https://w3id.org/bias-discourse/0.3/sexo_Feminino,https://w3id.org/bias-discourse/0.3/sexo_Feminino,nao_aplicavel,2
+https://w3id.org/bias-discourse/0.3/sexo_Feminino,https://w3id.org/bias-discourse/0.3/sexo_Feminino,aplicavel,6
+https://w3id.org/bias-discourse/0.3/sexo_Masculino,https://w3id.org/bias-discourse/0.3/sexo_Feminino,nao_aplicavel,11

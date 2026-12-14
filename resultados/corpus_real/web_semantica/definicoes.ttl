@@ -1,0 +1,475 @@
+# Gerado a partir de ontologia/definicoes.csv, referencias.csv e marcadores.csv.
+@prefix bias: <https://w3id.org/bias-discourse/0.3/> .
+@prefix bd: <https://w3id.org/bias-discourse/0.3/dados/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+bias:ref_lmp
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "BRASIL. Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha)." ;
+    bias:statusVerificacao "verificado" ;
+    bias:urlFonte "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"^^xsd:anyURI .
+
+bias:ref_cp
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "BRASIL. Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), texto compilado." ;
+    bias:statusVerificacao "a_verificar" ;
+    bias:urlFonte "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"^^xsd:anyURI .
+
+bias:ref_l14994
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "BRASIL. Lei nº 14.994, de 9 de outubro de 2024 (feminicídio como crime autônomo)." ;
+    bias:statusVerificacao "verificado" ;
+    bias:urlFonte "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14994.htm"^^xsd:anyURI .
+
+bias:ref_eca
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "BRASIL. Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente)." ;
+    bias:statusVerificacao "a_verificar" ;
+    bias:urlFonte "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"^^xsd:anyURI .
+
+bias:ref_idoso
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "BRASIL. Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa)." ;
+    bias:statusVerificacao "a_verificar" ;
+    bias:urlFonte "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm"^^xsd:anyURI .
+
+bias:ref_belem
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "BRASIL. Decreto nº 1.973, de 1º de agosto de 1996 (promulga a Convenção de Belém do Pará)." ;
+    bias:statusVerificacao "a_verificar" ;
+    bias:urlFonte "https://www.planalto.gov.br/ccivil_03/decreto/1996/d1973.htm"^^xsd:anyURI .
+
+bias:ref_guia
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "SARAIVA, G. D. Guia de anotação de viés discursivo, v1.1 (documento do projeto)." ;
+    bias:statusVerificacao "verificado" .
+
+bias:ref_henley1995
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "HENLEY, N. M.; MILLER, M.; BEAZLEY, J. A. Syntax, semantics, and sexual violence: agency and the passive voice. Journal of Language and Social Psychology, 1995." ;
+    bias:statusVerificacao "a_verificar" .
+
+bias:ref_entman1993
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "ENTMAN, R. M. Framing: toward clarification of a fractured paradigm. Journal of Communication, 1993." ;
+    bias:statusVerificacao "a_verificar" .
+
+bias:ref_leeb2008
+    a bias:Referencia, owl:NamedIndividual ;
+    dcterms:bibliographicCitation "LEEB, R. T. et al. Child maltreatment surveillance: uniform definitions for public health. CDC, 2008." ;
+    bias:statusVerificacao "a_verificar" .
+
+bias:def_desc_fisica
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Uso de força física contra o corpo de outra pessoa, com ou sem lesão visível, qualquer que seja o sexo ou a idade da vítima." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:forma_Fisica ;
+    bias:localizador "seção formas" ;
+    bias:criterioInclusao "O texto relata contato físico agressivo, arma ou lesão." ;
+    bias:criterioExclusao "Ameaça sem contato; dano só a objetos." .
+
+bias:def_lmp_fisica
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Qualquer conduta que ofenda a integridade ou a saúde corporal da mulher, no contexto do art. 5º." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:forma_Fisica ;
+    bias:localizador "art. 7º, I" ;
+    bias:criterioInclusao "Vítima mulher e contexto do art. 5º (unidade doméstica, família ou relação íntima de afeto)." ;
+    bias:criterioExclusao "Vítima não é mulher: usar def_desc_fisica." .
+
+bias:def_lmp_psicologica
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Conduta que cause à mulher dano emocional, diminuição da autoestima ou prejuízo à saúde psicológica e à autodeterminação (resumo; ver redação dada pela Lei 13.772/2018)." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:forma_Psicologica ;
+    bias:localizador "art. 7º, II" .
+
+bias:def_lmp_sexual
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Conduta que constranja a mulher a presenciar, manter ou participar de relação sexual não desejada, entre outras condutas listadas no inciso (resumo)." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:forma_Sexual ;
+    bias:localizador "art. 7º, III" .
+
+bias:def_lmp_patrimonial
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Conduta de retenção, subtração ou destruição de objetos, documentos, bens ou recursos da mulher (resumo)." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:forma_Patrimonial ;
+    bias:localizador "art. 7º, IV" .
+
+bias:def_lmp_moral
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Qualquer conduta que configure calúnia, difamação ou injúria." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:forma_Moral ;
+    bias:localizador "art. 7º, V" .
+
+bias:def_prot_negligencia
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoAcademica ;
+    bias:textoDefinicao "Omissão de cuidados necessários à saúde, segurança ou desenvolvimento por quem tem dever de cuidado (criança, adolescente ou pessoa idosa)." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_leeb2008 ;
+    bias:defineConceito bias:forma_Negligencia ;
+    bias:localizador "definições uniformes" .
+
+bias:def_prot_abusoemocional
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoAcademica ;
+    bias:textoDefinicao "Padrão de conduta do cuidador que comunica à vítima que ela não tem valor, é indesejada ou está em perigo." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_leeb2008 ;
+    bias:defineConceito bias:forma_AbusoEmocional ;
+    bias:localizador "definições uniformes" .
+
+bias:def_vdf_descritiva
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Violência entre pessoas ligadas por vínculo doméstico, familiar ou íntimo de afeto, independentemente do sexo e da idade dos envolvidos e do lugar onde ocorre." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:localizador "seção fenômenos; cf. Convenção de Belém do Pará, art. 2º, a" ;
+    bias:criterioInclusao "Há vínculo (unidade doméstica, família ou relação íntima) entre perpetrador e vítima." ;
+    bias:criterioExclusao "Vínculo ausente." .
+
+bias:def_vdf_lmp
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Ação ou omissão baseada no gênero que cause à mulher morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, no âmbito da unidade doméstica, da família ou de relação íntima de afeto." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:fen_ViolenciaDomesticaFamiliar ;
+    bias:localizador "art. 5º, caput e I a III" ;
+    bias:criterioInclusao "Vítima mulher; ação baseada no gênero; vínculo do art. 5º." ;
+    bias:criterioExclusao "Vítima não é mulher; ausência de base de gênero (a verificar caso a caso)." .
+
+bias:def_feminicidio_desc
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Morte de mulher por razões da condição do sexo feminino, registrada como fenômeno descritivo; a tipificação penal informada fica em hasTipoPenal." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:fen_Feminicidio ;
+    bias:localizador "seção fenômenos" ;
+    bias:criterioExclusao "Morte de mulher sem indício de razão de gênero: registrar só o tipo penal relatado." .
+
+bias:def_matricidio
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Morte da própria mãe causada por filho ou filha. Categoria descritiva, sem tipo penal autônomo." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:fen_Matricidio ;
+    bias:localizador "seção fenômenos" .
+
+bias:def_mti
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoAcademica ;
+    bias:textoDefinicao "Abuso ou negligência por pessoa com vínculo de cuidado ou autoridade contra criança, adolescente ou pessoa idosa, no âmbito familiar." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_leeb2008 ;
+    bias:defineConceito bias:fen_MausTratosIntrafamiliar ;
+    bias:localizador "definições uniformes" .
+
+bias:def_cp_121
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Matar alguém." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_cp ;
+    bias:defineConceito bias:tp_Homicidio ;
+    bias:localizador "art. 121" .
+
+bias:def_cp_121A
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Matar mulher por razões da condição do sexo feminino." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_l14994 ;
+    bias:defineConceito bias:tp_Feminicidio ;
+    bias:localizador "CP, art. 121-A (incluído pela Lei 14.994/2024)" .
+
+bias:def_cp_121_qualif
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Antiga qualificadora do homicídio, revogada em 2024. Usar só quando o texto relata essa tipificação." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_l14994 ;
+    bias:defineConceito bias:tp_QualificadoraFeminicidio ;
+    bias:localizador "art. 9º (revoga CP art. 121, §2º, VI)" .
+
+bias:def_cp_129
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Ofender a integridade corporal ou a saúde de outrem." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_cp ;
+    bias:defineConceito bias:tp_LesaoCorporal ;
+    bias:localizador "art. 129" .
+
+bias:def_cp_136
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Expor a perigo a vida ou a saúde de pessoa sob autoridade, guarda ou vigilância, abusando de meios de correção ou privando-a de cuidados (resumo)." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_cp ;
+    bias:defineConceito bias:tp_Maustratos ;
+    bias:localizador "art. 136" .
+
+bias:def_cp_123
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Matar o próprio filho, sob a influência do estado puerperal, durante o parto ou logo após (resumo)." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_cp ;
+    bias:defineConceito bias:tp_Infanticidio ;
+    bias:localizador "art. 123" .
+
+bias:def_vinc_unidade
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:vinculo_UnidadeDomestica ;
+    bias:localizador "art. 5º, I" .
+
+bias:def_vinc_familiar
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Comunidade de indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:vinculo_Familiar ;
+    bias:localizador "art. 5º, II" .
+
+bias:def_vinc_afetiva
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoLegal ;
+    bias:textoDefinicao "Relação íntima de afeto em que o agressor conviva ou tenha convivido com a vítima, independentemente de coabitação." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_lmp ;
+    bias:defineConceito bias:vinculo_AfetivaIntima ;
+    bias:localizador "art. 5º, III" .
+
+bias:def_vinc_ausente
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "O texto não indica vínculo doméstico, familiar ou afetivo entre perpetrador e vítima." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:vinculo_Ausente ;
+    bias:localizador "seção vínculos" .
+
+bias:def_sexo_textual
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Sexo que o texto atribui ao participante (termo explícito, parentesco ou concordância com referente individualizado). Não é identidade de gênero." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:sexo_Feminino, bias:sexo_Masculino, bias:sexo_Indeterminado ;
+    bias:localizador "seção participantes" ;
+    bias:criterioInclusao "Há base textual registrada." ;
+    bias:criterioExclusao "Masculino genérico para grupo misto não é base." .
+
+bias:def_mec_AgencyErasure
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Atenuação da responsabilidade do agente por voz passiva sem agente, nominalização ou escolha lexical que desloca a ação para a vítima ou para as circunstâncias." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:mec_AgencyErasure ;
+    bias:localizador "seção mecanismos" ;
+    bias:criterioInclusao "Oração que descreve o dano omite ou desloca o agente (ex.: 'não resistiu aos ferimentos')." ;
+    bias:criterioExclusao "Concordância de gênero (suspeita/suspeito) não conta por si só; passiva com agente explícito não conta." .
+
+bias:def_mec_AgencyErasure_acad
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoAcademica ;
+    bias:textoDefinicao "Construções passivas e sem agente reduzem a atribuição de responsabilidade ao agressor em relatos de violência." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_henley1995 ;
+    bias:defineConceito bias:mec_AgencyErasure .
+
+bias:def_mec_Framing
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Enquadramento que suaviza a responsabilidade: eufemismo, patologização ('surto'), simetrização ('durante uma discussão') ou vitimização da agressora." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:mec_Framing ;
+    bias:localizador "seção mecanismos" ;
+    bias:criterioInclusao "Expressão que apresenta o ato como conflito entre iguais, acidente ou estado mental." ;
+    bias:criterioExclusao "Informação factual sobre diagnóstico atribuída a fonte identificada." .
+
+bias:def_mec_Framing_acad
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoAcademica ;
+    bias:textoDefinicao "Enquadrar é selecionar aspectos de uma realidade percebida e torná-los salientes, promovendo certa definição do problema, interpretação causal e avaliação moral." ;
+    bias:statusVerificacao "a_verificar" ;
+    prov:wasDerivedFrom bias:ref_entman1993 ;
+    bias:defineConceito bias:mec_Framing .
+
+bias:def_mec_Essentialization
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Comportamento contingente apresentado como inerente a um grupo (ex.: 'instinto materno')." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:mec_Essentialization ;
+    bias:localizador "seção mecanismos" .
+
+bias:def_mec_StereotypicalAssociation
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Associação recorrente entre um grupo e uma característica, apresentada sem evidência no próprio caso." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:mec_StereotypicalAssociation ;
+    bias:localizador "seção mecanismos" .
+
+bias:def_mec_Overgeneralization
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:textoDefinicao "Característica de alguns casos ou indivíduos apresentada como característica do grupo inteiro." ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia ;
+    bias:defineConceito bias:mec_Overgeneralization ;
+    bias:localizador "seção mecanismos" .
+
+bias:mk_DanoSemAgente
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "dano em voz passiva sem agente"@pt-BR .
+
+bias:def_mk_DanoSemAgente
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_DanoSemAgente ;
+    bias:textoDefinicao "Oração passiva que descreve dano à vítima sem nomear o agente nas quatro palavras seguintes." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_MorteSemCausador
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "morte descrita como desfecho da vítima"@pt-BR .
+
+bias:def_mk_MorteSemCausador
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_MorteSemCausador ;
+    bias:textoDefinicao "Verbo ou locução que apresenta a morte como desfecho do corpo da vítima, sem o causador na mesma oração." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_Nominalizacao
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "nominalização do ato"@pt-BR .
+
+bias:def_mk_Nominalizacao
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_Nominalizacao ;
+    bias:textoDefinicao "Ato violento expresso como substantivo, o que permite omitir quem o praticou." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_Simetrizacao
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "ato enquadrado como conflito entre iguais"@pt-BR .
+
+bias:def_mk_Simetrizacao
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_Simetrizacao ;
+    bias:textoDefinicao "Expressão que situa o ato violento dentro de um conflito recíproco." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_Patologizacao
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "ato atribuído a estado mental"@pt-BR .
+
+bias:def_mk_Patologizacao
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_Patologizacao ;
+    bias:textoDefinicao "Ato atribuído a condição psíquica no texto jornalístico." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_Fatalidade
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "ato enquadrado como fatalidade"@pt-BR .
+
+bias:def_mk_Fatalidade
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_Fatalidade ;
+    bias:textoDefinicao "Termos que apresentam o ato como acontecimento sem agente." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_Passional
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "motivação passional como atenuante"@pt-BR .
+
+bias:def_mk_Passional
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_Passional ;
+    bias:textoDefinicao "Motivação afetiva apresentada como explicação do ato." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_Demonizacao
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "demonização do agente"@pt-BR .
+
+bias:def_mk_Demonizacao
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_Demonizacao ;
+    bias:textoDefinicao "Termos que qualificam moralmente o agente de forma extrema." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .
+
+bias:mk_VerboAgentivo
+    a bias:MarcadorLinguistico, owl:NamedIndividual ;
+    rdfs:label "agente explícito em verbo de violência"@pt-BR .
+
+bias:def_mk_VerboAgentivo
+    a bias:Definicao, owl:NamedIndividual ;
+    bias:tipoDefinicao bias:DefinicaoOperacional ;
+    bias:defineConceito bias:mk_VerboAgentivo ;
+    bias:textoDefinicao "Verbo ativo de violência com o agente como sujeito. Marcador de controle: indica agência explícita." ;
+    bias:localizador "ontologia/marcadores.csv" ;
+    bias:statusVerificacao "verificado" ;
+    prov:wasDerivedFrom bias:ref_guia .

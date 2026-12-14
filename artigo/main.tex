@@ -575,7 +575,7 @@ Eventos anotados & 48 & 22 ($\approx$20 casos) \\
 Interpretações de mecanismo & 139 (A) e 123 (B) & 32, todas candidatas \\
 Afirmações com marcador & 142 & 19 (21 ocorrências) \\
 Nós de fundamentação & 588 & 200 \\
-Triplas de instâncias & 8.563 & 3.686 \\
+Triplas de instâncias & 8.563 & 3.647 \\
 Anotadores & 2, simulados & 1 (o autor) \\
 \bottomrule
 \end{tabular}
@@ -983,7 +983,7 @@ Lei 11.340 & aplicável 6; a verificar 3; não aplicável 13 \\
 \end{tabular}
 \end{table}
 
-\textbf{RQ1: representação e rastreabilidade.} O passo~5 gerou 3.686 triplas de
+\textbf{RQ1: representação e rastreabilidade.} O passo~5 gerou 3.647 triplas de
 instâncias e 200 nós de fundamentação: 44 para sexo atribuído, 37 para formas,
 35 para fenômenos, 32 para mecanismos (candidatos), 22 para vínculos, 21 para
 marcadores e 9 para tipos penais. O grafo foi considerado conforme pelo SHACL.
@@ -997,9 +997,8 @@ além das definições do Código Penal para lesão corporal, maus-tratos e
 homicídio; essas são as prioridades de conferência.
 As saídas da validação e de todas as consultas, calculadas sobre uma versão do
 grafo em que os textos das afirmações e dos trechos foram omitidos, estão em
-\texttt{resultados/corpus\_real/web\_semantica/}.
-%% [[CONFERIR]] Rode scripts/web_semantica_corpus_real.py e confira CQ03 (esperado:
-%% vazio), CQ04, CQ05 e CQ07 contra os números deste parágrafo.
+\texttt{resultados/corpus\_real/web\_semantica/}. A CQ03 retornou vazio, e o
+fechamento OWL~2~RL levou o grafo a 8.281 triplas sem violar nenhuma disjunção.
 
 O uso de textos reais expôs três lacunas do vocabulário, registradas apenas em
 notas: a tentativa de feminicídio relatada em um depoimento, a tipificação como
