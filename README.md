@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Bias labels say *whether* a text is biased, but not *how* its meaning produces bias or *under which definition* that judgement holds. This repository implements a representation in which every judgement about a news report on violence is a **grounded triple**, linked to the definition that licenses it, the source of that definition, the textual evidence and the agent that asserted it. The representation is an OWL ontology that reuses PROV-O and SKOS, is validated with SHACL and is queried with SPARQL competency questions. The resulting graph is then analysed with community detection against a degree-preserving null model, asymmetry tests and graph classification. On a synthetic corpus of 48 reports with planted effects, five injected faults were all detected, each by a different verification layer, and modularity exceeded the null model ($Q = 0.46$ vs. $0.28$; $z = 4.69$). Applied to 22 real Brazilian news reports with female perpetrators, the pipeline produced a SHACL-conformant graph with 200 grounded triples; attribute communities did not exceed the null model ($Q = 0.43$ vs. $0.37$; $p = 0.08$) and mainly reflect the type of case. A synthetic comparison group that swaps only the perpetrator's sex confirmed that the pipeline introduces no spurious asymmetry.
+Bias labels say *whether* a text is biased, but not *how* its meaning produces bias or *under which definition* that judgement holds. This repository implements a representation in which every judgement about a news report on violence is a **grounded triple**, linked to the definition that licenses it, the source of that definition, the textual evidence and the agent that asserted it. The representation is an OWL ontology that reuses PROV-O and SKOS, is validated with SHACL and is queried with SPARQL competency questions. The resulting graph is then analysed with community detection against a degree-preserving null model, asymmetry tests and graph classification. On a synthetic corpus of 48 reports with planted effects, five injected faults were all detected, though no single verification layer detected all of them, and modularity exceeded the null model ($Q = 0.46$ vs. $0.28$; $z = 4.69$). Applied to 22 real Brazilian news reports with female perpetrators, the pipeline produced a SHACL-conformant graph with 200 grounded triples; attribute communities did not exceed the null model ($Q = 0.43$ vs. $0.37$; $p = 0.08$) and mainly reflect the type of case. A synthetic comparison group that swaps only the perpetrator's sex confirmed that the pipeline introduces no spurious asymmetry.
 
 This is the final project for **SCC0283 – Introduction to the Semantic Web** and **SCC5882 – Complex Networks for Computer Science** (ICMC/USP, 2026).
 
@@ -73,7 +73,24 @@ Two corpora are used. The synthetic one validates the pipeline against effects o
 > [!TIP]
 > Each step writes its outputs to disk, so you can stop and resume. Step 4 validates the annotation sheets against the ontology vocabulary and lists every problem by file, row and column before anything is converted to RDF.
 
-The modular script version used for the synthetic results in the paper is in `pipeline_modular/` (`python run_all.py --exemplo`).
+The modular script version used for the synthetic results in the paper is in `pipeline_modular/` (`python run_all.py --exemplo`). It is deterministic: rerunning it regenerates `resultados/corpus_sintetico/` byte for byte.
+
+## Reproducing the Semantic Web checks
+
+Two scripts in `scripts/` make the Semantic Web results checkable. Both need `pip install rdflib owlrl pyshacl`.
+
+| Script | What it does | Output |
+| --- | --- | --- |
+| `scripts/injecao_falhas.py` | Injects the five faults of Table 3 (F1–F5), one at a time, into copies of the synthetic graph, and records whether SHACL, CQ03 and OWL 2 RL + disjointness detect each one | `resultados/corpus_sintetico/injecao_falhas.{json,csv}` |
+| `scripts/web_semantica_corpus_real.py` | Takes the real-corpus graph built by the notebook, replaces the assertion texts, evidence excerpts and titles with `[texto omitido]`, and runs SHACL, OWL 2 RL and every competency query on it | `resultados/corpus_real/web_semantica/` (redacted graph, SHACL report, one CSV per query, `resumo.json`) |
+
+```bash
+python scripts/injecao_falhas.py
+python scripts/web_semantica_corpus_real.py      # after running the notebook on the real corpus
+```
+
+> [!NOTE]
+> The redacted real-corpus graph keeps every event, participant, grounding node, definition, IRI and URL; only the text literals are removed. Redaction does not change the validation or query results, and the script checks this for SHACL and CQ03.
 
 ## Repository Structure
 
@@ -94,8 +111,9 @@ Bias_in_Violence_News/
 │   ├── anotacao/                  # event and interpretation annotations (real corpus)
 │   └── log_coleta.csv             # collection log
 ├── resultados/
-│   ├── corpus_real/               # network, definitions, SHACL report and null-control results
+│   ├── corpus_real/               # network, definitions, SHACL report, null control and web_semantica/ (redacted graph + query outputs)
 │   └── corpus_sintetico/          # results of the synthetic validation run
+├── scripts/                       # fault injection (Table 3) and real-corpus Semantic Web checks
 ├── pipeline_modular/              # script version of the pipeline (p01–p10, SPARQL queries)
 ├── artigo/                        # LaTeX source of the paper (SBC template) and figures
 └── docs/                          # notebook guide and notes on the real-corpus update
@@ -121,7 +139,7 @@ Verification has three complementary layers: **OWL 2 RL** reasoning with disjoin
 
 | Check | Result |
 | --- | --- |
-| Injected faults detected (F1–F5) | 5 / 5; no single layer detects all |
+| Injected faults detected (F1–F5) | 5 / 5; no single layer detects all (`injecao_falhas.json`) |
 | SHACL conformance / triples without grounding (CQ03) | conforms / none |
 | Modularity vs. degree-preserving null model (200 networks) | $Q = 0.459$ vs. $0.281 \pm 0.038$; $z = 4.69$; $p = 0.005$ |
 | Planted asymmetries recovered | the large ones (agency erasure, pathologization, $q < 0.05$); not the 15 p.p. one |
@@ -130,7 +148,7 @@ Verification has three complementary layers: **OWL 2 RL** reasoning with disjoin
 
 | Check | Result |
 | --- | --- |
-| Grounded triples / SHACL | 200 / conforms |
+| Grounded triples / SHACL | 200 / conforms (`web_semantica/resumo.json`, `shacl.txt`) |
 | Definitions in use (CQ05) | 20 of 31 |
 | Triples under two competing definitions (CQ04) | 6 (descriptive vs. Law 11.340, art. 7, I) |
 | Triples relying on unverified definitions (CQ07) | 48 |

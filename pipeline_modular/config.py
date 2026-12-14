@@ -33,11 +33,12 @@ ANOTACAO_INTERPRETACOES_B = RAIZ / "dados" / "anotacao" / "interpretacoes_anotad
 STATUS_OURO = {"Confirmado"}
 
 # ---------------------------------------------------------------- ontologia
-ONTOLOGIA = RAIZ / "ontologia" / "bias_ontology_v0.5.ttl"
-DEFINICOES_CSV = RAIZ / "ontologia" / "definicoes.csv"
-REFERENCIAS_CSV = RAIZ / "ontologia" / "referencias.csv"
-MARCADORES_CSV = RAIZ / "ontologia" / "marcadores.csv"
-SHAPES = RAIZ / "ontologia" / "shapes.ttl"
+# A ontologia e suas tabelas ficam na raiz do repositório (../ontologia).
+ONTOLOGIA = RAIZ.parent / "ontologia" / "bias_ontology_v0.5.ttl"
+DEFINICOES_CSV = RAIZ.parent / "ontologia" / "definicoes.csv"
+REFERENCIAS_CSV = RAIZ.parent / "ontologia" / "referencias.csv"
+MARCADORES_CSV = RAIZ.parent / "ontologia" / "marcadores.csv"
+SHAPES = RAIZ.parent / "ontologia" / "shapes.ttl"
 CONSULTAS = RAIZ / "consultas"
 
 # ---------------------------------------------------------------- saídas

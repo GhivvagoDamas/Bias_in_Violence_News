@@ -38,7 +38,7 @@ ontology reusing PROV-O and SKOS, validated with SHACL and queried with SPARQL
 competency questions, and the resulting graph is analysed with community
 detection against a degree-preserving null model, asymmetry tests and graph
 classification. On a synthetic corpus of 48 reports with planted effects, five
-injected faults were all detected, each by a different verification layer;
+injected faults were all detected, but no single verification layer detected all of them;
 modularity exceeded the null model ($Q = 0.46$ vs.\ $0.28$; $z = 4.69$); and the
 analyses recovered the large planted framing asymmetries by perpetrator sex,
 but not a small one. Applied to 22 real Brazilian news reports with female
@@ -64,7 +64,7 @@ SKOS, validada com SHACL e consultada por perguntas de competência em SPARQL, e
 o grafo resultante é analisado com detecção de comunidades contra um modelo
 nulo que preserva os graus, testes de assimetria e classificação de grafos. Em
 um corpus sintético de 48 notícias com efeitos plantados, as cinco falhas
-injetadas foram detectadas, cada uma por uma camada de verificação diferente; a
+injetadas foram detectadas, mas nenhuma camada de verificação, sozinha, detectou todas; a
 modularidade superou o modelo nulo ($Q = 0{,}46$ contra $0{,}28$;
 $z = 4{,}69$); e as análises recuperaram as grandes assimetrias de enquadramento
 plantadas conforme o sexo do perpetrador, mas não uma pequena. Aplicado a 22
@@ -623,11 +623,12 @@ referência de origem.
 \textbf{Disponibilidade e cuidados.} A ontologia, as formas SHACL, as consultas,
 as tabelas de definições e o notebook acompanham este trabalho. As notícias
 reais contêm nomes de vítimas e suspeitos; por isso, o corpus não é
-redistribuído com os textos completos. São disponibilizados os identificadores,
+redistribuído com os textos completos. São disponibilizados o grafo RDF do
+corpus real com os textos omitidos, os identificadores,
 as URLs e as anotações, e os textos podem ser coletados novamente a partir das
 URLs. Os registros sintéticos do grupo de comparação são marcados como tais e
-mantidos em arquivo separado.
-%% [[CONFERIR]] Indique o repositório (URL) se o material for publicado.
+mantidos em arquivo separado. Todo o material está em
+\url{https://github.com/GhivvagoDamas/Bias_in_Violence_News}.
 
 \subsection{Unidades de análise e anotação}
 \label{sec:anotacao}
@@ -715,7 +716,10 @@ de violência com a definição de um vínculo; (F3) acrescentar uma tripla de
 julgamento sem fundamentação; (F4) usar em um evento a propriedade
 \texttt{hasPhenomenonType}, cujo domínio são as interpretações, erro presente
 em uma versão anterior da ontologia; e (F5) declarar um tipo penal como
-fenômeno.
+fenômeno. Uma falha conta como detectada quando o resultado da verificação muda
+em relação ao grafo original: o SHACL deixa de ser conforme ou a consulta passa
+a retornar linhas. O procedimento está em \texttt{scripts/injecao\_falhas.py},
+e o resultado, em \texttt{resultados/corpus\_sintetico/injecao\_falhas.json}.
 
 \subsection{Análises de Redes Complexas (RQ2 e RQ3)}
 \label{sec:redes}
@@ -991,7 +995,11 @@ definições ou referências ainda marcadas como ``a verificar'', sobretudo as d
 vínculo familiar (14), maus-tratos intrafamiliares (12) e vínculo afetivo (7),
 além das definições do Código Penal para lesão corporal, maus-tratos e
 homicídio; essas são as prioridades de conferência.
-%% [[CONFERIR]] CQ03 (esperado: vazio), CQ04, CQ05 e CQ07 em resultados/consultas/.
+As saídas da validação e de todas as consultas, calculadas sobre uma versão do
+grafo em que os textos das afirmações e dos trechos foram omitidos, estão em
+\texttt{resultados/corpus\_real/web\_semantica/}.
+%% [[CONFERIR]] Rode scripts/web_semantica_corpus_real.py e confira CQ03 (esperado:
+%% vazio), CQ04, CQ05 e CQ07 contra os números deste parágrafo.
 
 O uso de textos reais expôs três lacunas do vocabulário, registradas apenas em
 notas: a tentativa de feminicídio relatada em um depoimento, a tipificação como
